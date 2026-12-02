@@ -1,0 +1,156 @@
+\section{Alignment with the Galactic plane}\label{sec:plane}
+
+\subsection{Discovery (post hoc)}
+
+After the external-field test the quadrupole tensor was fitted without weights in each separation bin. $Q_{xx}-Q_{yy}$ is compatible with zero everywhere, but $Q_{zz}$ becomes negative with increasing separation.
+In physical separations (Table~\ref{tab:sep}, left columns): nothing below $10$\,kAU ($Q_{zz}=\QClose$ for 2 to 10\,kAU, \NClose{} pairs), but
+\[
+Q_{zz}=\QDisc\qquad(10\text{ to }80\,\mathrm{kAU},\ \NDisc\text{ pairs},\ \QDiscSig\,\sigma)
+\]
+above. The axis of the smallest eigenvalue of $Q$ lies at \AxisDisc, \AxisDiscPole$^\circ$ from the south Galactic pole (for an axis the opposite direction is equivalent). Within the plane there is no preferred
+direction ($Q_{xx}-Q_{yy}=\DxyDisc$).
+
+This value is \emph{not} a measurement with the stated significance in the strict sense: the separation range was chosen after the effect had been seen. It was therefore tested on new data.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{discovery catalogue ($d<1$\,kpc)} & \multicolumn{2}{c}{5\,kpc catalogue, $d>1$\,kpc only} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+separation $s$ (kAU) & pairs & $Q_{zz}$ & pairs & $Q_{zz}$ \\
+\midrule
+\tab{tab_sep.tex}
+\bottomrule
+\end{tabular}
+\caption{Alignment with the plane by physical separation ($R<0.1$, $\theta\ge8''$). Bold: the range of the discovery and of the pre-specified replication.}\label{tab:sep}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig_separation.pdf}
+\caption{$Q_{zz}$ as a function of separation for the discovery sample, the replication sample beyond 1\,kpc and the independently selected sample of Section~\ref{sec:independent}. The replication point at 8 to 10\,kAU is the control group of Section~\ref{sec:repl}.}\label{fig:sep}
+\end{figure}
+
+\subsection{Replication beyond 1\,kpc (pre-specified)}\label{sec:repl}
+
+The replication plan, written before the 5\,kpc catalogue was opened, specified: only pairs with $d>1$\,kpc, otherwise the same selection ($R<0.1$, $\theta\ge8''$, 10 to 80\,kAU), the same statistic $Q_{zz}$, the same code.
+One technical adjustment after the plan had been fixed must be mentioned: the 5\,kpc catalogue provides equatorial coordinates only, so that three lines of the frozen script were changed to compute the geometry of the pairs with the rotation matrix
+verified on the discovery catalogue (Section~\ref{sec:data}); selection, statistic and rule were not changed.
+Rule: \emph{confirmed} if $Q_{zz}$ is negative with at least 3 standard deviations and deviates by at most 2.5 standard deviations from the discovery value $-0.0105$; \emph{not confirmed} if compatible with zero (below 2 standard deviations) and more than
+2.5 standard deviations from the discovery value; otherwise \emph{undecided}.
+
+The result is
+\[
+Q_{zz}=\QRepl\qquad(\NRepl\text{ pairs}),
+\]
+\QReplSig{} standard deviations from zero (one-sided probability \ReplP) and \ReplDist{} from the discovery value. \emph{The rule for `confirmed' is met.}
+The axis of the smallest eigenvalue lies at \AxisRepl, \AxisReplPole$^\circ$ from the north Galactic pole, and $Q_{xx}-Q_{yy}=\DxyRepl$.
+
+Two secondary checks were named in advance. The pairs of the same catalogue within 1\,kpc give $Q_{zz}=\QInsideNew$ (\NInsideNew{} pairs) and thus reproduce the discovery value; \DiscInNew{} of the \NDisc{} discovery pairs are also contained in this catalogue.
+The control group with 8 to 10\,kAU beyond 1\,kpc gives $\QReplCtrl$ (\NReplCtrl{} pairs). It is not zero, but neither is it a useful null test: beyond 1\,kpc distances, and hence separations, are uncertain by up to 20 per cent,
+so that this narrow group is not cleanly separated from the target range.
+
+\subsection{Overall picture and size of the effect}
+
+Both samples together (5\,kpc catalogue, \NAll{} pairs) give $Q_{zz}=\QAll$ and $Q_{xx}-Q_{yy}=\DxyAll$; axis \AxisAll, $\chi^2=\ChiAll$ for five degrees of freedom.
+The formal significance of \QAllSig{} standard deviations includes the post hoc choice of the separation range in the discovery half; the clean number is that of the replication.
+The weighted mean of the discovery and replication samples, which share no star, is $Q_{zz}=\QMean$.
+
+By Section~\ref{sec:Q}, $Q_{zz}=-0.0100$ corresponds to a spatial amplitude $a=6\,Q_{zz}=\aAll$ (for $\gamma=1$; about $-0.05$ for the steeper separation distribution of the sample).
+Per unit solid angle there are then about \DensPole{} times the mean number of separation directions towards the Galactic poles and \DensPlane{} times in the plane.
+On the sky, for pairs with $|b|<30^\circ$: \FracAllPar{} pairs lie closer to the direction of the plane and \FracAllPerp{} closer to its normal, i.e.\ $\FracAllPct$ per cent against 50 per cent for isotropy.
+Equation~\eqref{eq:frac} predicts \FracExpected\ per cent for the measured tensor. Separately: discovery $\FracDiscPct$ per cent, replication $\FracReplPct$ per cent; control with 2 to 8\,kAU $\FracCtrlPct$ per cent.
+
+\subsection{Checks for systematic effects}\label{sec:sys}
+
+All checks in this subsection are post hoc; the list of splits for the discovery catalogue was contained in the supplementary plan.
+\begin{itemize}
+\item \textit{Chance pairs} show nothing: $Q_{zz}=\ChanceQ$ for \ChanceN{} pairs from the catalogue with displaced positions in the range $x=2.5$ to 8 (further ranges in Table~\ref{tab:chance}). The analysis and the sky distribution do not produce the effect.
+\item \textit{Error bars.} If the separation vectors of the \NAll{} pairs are rotated randomly at their real sky positions (\NullN{} realisations), $Q_{zz}$ scatters with \NullScatter{} about \NullMean; the formal error is \NullFormal.
+The extreme values are \NullMin{} and \NullMax; the measurement lies \NullSig{} standard deviations from zero.
+\item \textit{Scanning pattern of Gaia.} An effect of the scanning direction would be aligned with the ecliptic or the celestial equator. The means $\langle X\rangle$ along these axes vanish (Table~\ref{tab:axes});
+the largest deviation, along the celestial pole in the replication sample, is \XCelReplSig{} standard deviations. This argument is not sufficient by itself: for unrelated pairs closer than $15''$ the scanning pattern has a component along the Galactic plane (Section~\ref{sec:close}). The direct test is the one with unrelated pairs of stars in Section~\ref{sec:optical}.
+\item \textit{Minimum angular separation.} The effect does not change if only pairs of larger angular separation are used (Table~\ref{tab:angle}); it is not tied to the resolution limit.
+\item \textit{Individual sky regions.} Leaving out one of 48 equal-area sky regions at a time (sample $x=1.5$ to 8, $Q_{zz}=\QWideX$) leaves $Q_{zz}$ between \JackMin{} and \JackMax; the jackknife error is \JackErr{} (formal \JackFormal).
+The four quadrants in longitude give \Quadrants.
+\item \textit{Direction of proper motion.} Stellar motions are themselves aligned with the plane. If the separation vector were coupled to the proper motion (for instance through the selection of bound pairs) a spurious effect could arise.
+The coupling is weak ($\langle\cos2\psi_\mu\rangle=\CosPm$ relative to the proper motion, $\CosNorth$ relative to Galactic north), and pairs whose proper motion is closer to the plane show the same effect
+as pairs whose proper motion is closer to its normal: $\QPmPar$ and $\QPmPerp$. Relative to the motion with respect to the local standard of rest a deviation of \CosLsrWideSig{} standard deviations is found for $x=2.5$ to 8 ($\CosLsrWide$); it is one of several checks and is merely recorded here.
+\item \textit{Sub-samples of the full catalogue} (Table~\ref{tab:sub}): $Q_{zz}$ is negative in \SubNegative{} of the \SubCount{} sub-samples defined by height above the plane, distance, Galactic latitude and chance-alignment probability. The effect is present even 500 to 1000\,pc above the plane ($\QHigh$).
+\item \textit{Bound pairs.} In the discovery catalogue the pairs with well-measured, small relative velocity ($\tilde v<1.2$; \KinBoundN{} pairs with $x\ge1.5$) show the effect as well: $\KinBoundQzz$.
+\item \textit{Different search method, published catalogue.} The catalogue of \citet{PittordisSutherland2023} was constructed with different selection rules but contains only stars within 300\,pc at $|b|>15^\circ$. With the pre-specified selection (10 to 50\,kAU, $\tilde v<2.5$)
+$Q_{zz}=\QPSTest$ (\NPSTest{} pairs), without the velocity cut $\QPSNoCut$ (\NPSNoCut{} pairs), control with 2 to 8\,kAU $\QPSCtrl$. This does not contradict the finding (the threshold for a contradiction named in advance was $+0.008$), but because of the large error it does not confirm it either.
+\item \textit{Different search method, own selection.} Section~\ref{sec:independent} repeats the measurement on pairs selected directly from the Gaia DR3 source table.
+\end{itemize}
+
+\begin{table}[htbp]
+\begin{minipage}[t]{0.53\textwidth}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}crrr@{}}
+\toprule
+$x$ & pairs & $Q_{zz}$ & $Q_{xx}-Q_{yy}$ \\
+\midrule
+\tab{tab_chance.tex}
+\bottomrule
+\end{tabular}
+\caption{Chance pairs.}\label{tab:chance}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.43\textwidth}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+angular separation & pairs & $Q_{zz}$ \\
+\midrule
+\tab{tab_angle.tex}
+\bottomrule
+\end{tabular}
+\caption{Discovery sample with a stricter minimum angular separation.}\label{tab:angle}
+\end{minipage}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{$\langle X\rangle$ along the axis towards the} \\
+\cmidrule(lr){2-4}
+Sample & Galactic pole & ecliptic pole & celestial pole \\
+\midrule
+\tab{tab_axes.tex}
+\bottomrule
+\end{tabular}
+\caption{Test for the scanning pattern of Gaia. Ecliptic pole at \EclPole.}\label{tab:axes}
+\end{table}
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}[t]{@{}lrr@{}}
+\toprule
+Sub-sample & pairs & $Q_{zz}$ \\
+\midrule
+\tab{tab_sub_a.tex}
+\bottomrule
+\end{tabular}\hspace{1.4cm}%
+\begin{tabular}[t]{@{}lrr@{}}
+\toprule
+Sub-sample & pairs & $Q_{zz}$ \\
+\midrule
+\tab{tab_sub_b.tex}
+\bottomrule
+\end{tabular}
+\caption{5\,kpc catalogue, separations 10 to 80\,kAU: $Q_{zz}$ in sub-samples. $z$: height above the Galactic plane; $b$: Galactic latitude; $R$: chance-alignment probability from the catalogue.}\label{tab:sub}
+\end{table}
+
+\subsection{What does the effect depend on? (exploratory)}\label{sec:dep}
+
+\textit{Separation and mass.} The fit \eqref{eq:reg} to the pairs with 7 to 80\,kAU gives, in the discovery catalogue (\RegEN{} pairs),
+$\alpha=\RegEa$, $\beta=\RegEb$, $\kappa_M=\RegEc$, and in the 5\,kpc catalogue (\RegGN{} pairs) $\alpha=\RegGa$, $\beta=\RegGb$, $\kappa_M=\RegGc$.
+The effect grows with separation and shows no detectable dependence on mass. A dependence on the internal acceleration alone is off by \RegESigAcc{} and \RegGSigAcc{} standard deviations, respectively,
+one on the binding energy per unit mass alone by \RegESigEnergy{} and \RegGSigEnergy. These are indications, not decisions.
+
+\textit{Age.} As a proxy for age we use the velocity perpendicular to the line of sight relative to the local standard of rest (old stars are faster). The effect decreases weakly with it
+(trend \AgeTrendSig{} standard deviations); kinematically young pairs show $\QYoung$, old ones $\QOld$. At fixed separation no difference is discernible.
+
+\textit{Mass.} In the range $x=2.5$ to 8, pairs below one solar mass show $\QMassLow$ and pairs above 1.4 solar masses $\QMassHigh$ (difference \MassSig{} standard deviations).
+At fixed $x$, lighter pairs have smaller physical separations, which fits the dependence on separation.

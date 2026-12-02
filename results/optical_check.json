@@ -1,0 +1,7 @@
+{
+ "passed": true,
+ "n_primaries": 100,
+ "n_pairs": 937,
+ "max_diff_q": 2.992397996059992e-16,
+ "max_rel_diff_cov": 2.979166881166379e-14
+}

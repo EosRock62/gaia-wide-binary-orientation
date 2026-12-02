@@ -1,0 +1,7 @@
+fraction of pairs with a usable velocity (error < 0.5 v_c) for x>=1.5: 0.25044697925184684
+  x>=1.5, error<0.5, vtilde<1.2 (bound)              N= 13614  Q_xx-Q_yy = -0.0164 ± 0.0111   Q_zz = -0.0132 ± 0.0049   A_x = +0.12 ± 0.16
+  x>=1.5, error<0.5, vtilde>=1.2                     N=  4456  Q_xx-Q_yy = +0.0381 ± 0.0190   Q_zz = -0.0191 ± 0.0088   A_x = +0.83 ± 0.29
+  x>=2.5, error<0.5, vtilde<1.2 (bound)              N=  5418  Q_xx-Q_yy = -0.0253 ± 0.0176   Q_zz = -0.0268 ± 0.0078   A_x = +0.25 ± 0.23
+  x>=2.5, error>=0.5 (velocity unusable)             N= 20682  Q_xx-Q_yy = +0.0072 ± 0.0083   Q_zz = -0.0142 ± 0.0043   A_x = +0.31 ± 0.12
+  x>=1.5, all                                        N= 72151  Q_xx-Q_yy = -0.0016 ± 0.0046   Q_zz = -0.0114 ± 0.0022   A_x = +0.21 ± 0.07
+quality sample x>=1.5, d<300pc, error<0.3: N = 4341  fraction vtilde<1.41 (may be bound): 0.8963372494816862  quantiles of vtilde 16/50/84/95%: [0.34 0.7  1.21 1.77]

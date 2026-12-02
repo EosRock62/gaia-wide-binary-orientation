@@ -1,0 +1,75 @@
+=== T1 sense of rotation: dipole of the angular-momentum directions (d_z > 0: against Galactic rotation) ===
+  x 0.1-0.6: N= 40929  d_x = -0.0077 ± 0.0167   d_y = -0.0233 ± 0.0161   d_z = -0.0562 ± 0.0188   (fraction with positive sense on the sky: 0.5038)
+  x 0.6-1.5: N= 37714  d_x = +0.0020 ± 0.0172   d_y = +0.0133 ± 0.0160   d_z = +0.0109 ± 0.0214   (fraction with positive sense on the sky: 0.5014)
+  x 1.5-8.0: N= 12865  d_x = +0.0199 ± 0.0302   d_y = +0.0109 ± 0.0277   d_z = +0.0230 ± 0.0350   (fraction with positive sense on the sky: 0.5005)
+  all separations: N=91508  d_z = -0.0200 ± 0.0131
+  x 1.5-8 with S/N >= 3: N=6181  d_z = +0.0099 ± 0.0508
+  x 1.5-8 with S/N >= 5: N=2198  d_z = +0.0850 ± 0.0831
+
+=== T2 orbital planes: slope of sin^2(gamma) against P2(sin b)  (positive: orbital planes preferentially parallel to the plane) ===
+  x 0.1-0.6, S/N >= 3: N= 46038  slope = -0.0001 ± 0.0039   (mean sin^2 gamma = 0.492)
+  x 0.1-0.6, S/N >= 6: N= 28247  slope = -0.0007 ± 0.0050   (mean sin^2 gamma = 0.487)
+  x 0.6-1.5, S/N >= 3: N= 38058  slope = -0.0000 ± 0.0046   (mean sin^2 gamma = 0.502)
+  x 0.6-1.5, S/N >= 6: N= 11867  slope = -0.0063 ± 0.0080   (mean sin^2 gamma = 0.498)
+  x 1.5-8.0, S/N >= 3: N= 12275  slope = -0.0112 ± 0.0078   (mean sin^2 gamma = 0.500)
+  x 1.5-8.0, S/N >= 6: N=  3117  slope = +0.0123 ± 0.0153   (mean sin^2 gamma = 0.499)
+
+=== T3 alignment of the separation vectors with the Galactic plane (Q_zz < 0: preferentially parallel to the plane) ===
+ (a) by physical separation [1000 AU]:
+  s 2-5 kAU                                  N= 75483  Q_zz = +0.0013 ± 0.0022   Q_xx-Q_yy = +0.0031 ± 0.0044
+  s 5-10 kAU                                 N=109690  Q_zz = +0.0008 ± 0.0018   Q_xx-Q_yy = +0.0059 ± 0.0038
+  s 10-20 kAU                                N= 65708  Q_zz = -0.0083 ± 0.0023   Q_xx-Q_yy = -0.0103 ± 0.0049
+  s 20-40 kAU                                N= 23092  Q_zz = -0.0159 ± 0.0039   Q_xx-Q_yy = +0.0068 ± 0.0082
+  s 40-80 kAU                                N=  5865  Q_zz = -0.0145 ± 0.0078   Q_xx-Q_yy = +0.0077 ± 0.0160
+  s 80-200 kAU                               N=   949  Q_zz = +0.0096 ± 0.0196   Q_xx-Q_yy = +0.0259 ± 0.0391
+ (b) by scaled separation, extended:
+  x 8-12                                     N=  1192  Q_zz = +0.0235 ± 0.0178   Q_xx-Q_yy = +0.0352 ± 0.0343
+  x 12-20                                    N=   344  Q_zz = -0.0055 ± 0.0350   Q_xx-Q_yy = +0.0356 ± 0.0602
+  x 20-40                                    N=    27  (too small)
+ --- sub-samples for x 1.5-2.5 ---
+  x1.5: v_tan < 23 km/s (rather young)       N= 14786  Q_zz = -0.0118 ± 0.0046   Q_xx-Q_yy = -0.0165 ± 0.0109
+  x1.5: v_tan 23-44 km/s                     N= 14831  Q_zz = -0.0040 ± 0.0049   Q_xx-Q_yy = -0.0043 ± 0.0103
+  x1.5: v_tan > 44 km/s (rather old)         N= 14786  Q_zz = -0.0062 ± 0.0052   Q_xx-Q_yy = +0.0046 ± 0.0098
+  x1.5: |z| < 113 pc                         N= 14786  Q_zz = -0.0047 ± 0.0041   Q_xx-Q_yy = -0.0051 ± 0.0145
+  x1.5: |z| 113-265 pc                       N= 14831  Q_zz = -0.0068 ± 0.0047   Q_xx-Q_yy = +0.0102 ± 0.0108
+  x1.5: |z| > 265 pc                         N= 14786  Q_zz = -0.0183 ± 0.0067   Q_xx-Q_yy = -0.0133 ± 0.0081
+  x1.5: mass < 1.0                           N= 12627  Q_zz = -0.0019 ± 0.0055   Q_xx-Q_yy = +0.0027 ± 0.0105
+  x1.5: mass 1.0-1.4                         N= 14349  Q_zz = -0.0151 ± 0.0050   Q_xx-Q_yy = -0.0212 ± 0.0103
+  x1.5: mass > 1.4                           N= 17427  Q_zz = -0.0062 ± 0.0043   Q_xx-Q_yy = +0.0031 ± 0.0099
+  x1.5: main sequence + main sequence only   N= 43599  Q_zz = -0.0087 ± 0.0028   Q_xx-Q_yy = -0.0068 ± 0.0060
+  x1.5: with a white dwarf                   N=   516  Q_zz = +0.0689 ± 0.0287   Q_xx-Q_yy = +0.0995 ± 0.0500
+  x1.5: R < 0.001                            N=  8505  Q_zz = +0.0026 ± 0.0075   Q_xx-Q_yy = -0.0044 ± 0.0116
+  x1.5: R 0.001-0.01                         N= 14946  Q_zz = -0.0046 ± 0.0047   Q_xx-Q_yy = +0.0041 ± 0.0105
+  x1.5: R 0.01-0.1                           N= 20952  Q_zz = -0.0132 ± 0.0039   Q_xx-Q_yy = -0.0121 ± 0.0091
+  x1.5: d < 300 pc                           N=  6496  Q_zz = -0.0007 ± 0.0076   Q_xx-Q_yy = +0.0177 ± 0.0146
+  x1.5: d 300-600 pc                         N= 19141  Q_zz = -0.0129 ± 0.0043   Q_xx-Q_yy = -0.0097 ± 0.0088
+  x1.5: d > 600 pc                           N= 18766  Q_zz = -0.0057 ± 0.0042   Q_xx-Q_yy = -0.0091 ± 0.0095
+  x1.5: |b| < 20                             N= 20544  Q_zz = -0.0060 ± 0.0035   Q_xx-Q_yy = +0.0014 ± 0.0128
+  x1.5: |b| 20-45                            N= 15674  Q_zz = -0.0101 ± 0.0051   Q_xx-Q_yy = -0.0119 ± 0.0097
+  x1.5: |b| > 45                             N=  8185  Q_zz = -0.0300 ± 0.0165   Q_xx-Q_yy = -0.0014 ± 0.0092
+ --- sub-samples for x 2.5-8.0 ---
+  x2.5: v_tan < 23 km/s (rather young)       N=  9240  Q_zz = -0.0245 ± 0.0059   Q_xx-Q_yy = +0.0233 ± 0.0138
+  x2.5: v_tan 23-44 km/s                     N=  9268  Q_zz = -0.0143 ± 0.0063   Q_xx-Q_yy = -0.0255 ± 0.0126
+  x2.5: v_tan > 44 km/s (rather old)         N=  9240  Q_zz = -0.0115 ± 0.0068   Q_xx-Q_yy = +0.0163 ± 0.0119
+  x2.5: |z| < 108 pc                         N=  9240  Q_zz = -0.0203 ± 0.0052   Q_xx-Q_yy = -0.0103 ± 0.0179
+  x2.5: |z| 108-258 pc                       N=  9268  Q_zz = -0.0159 ± 0.0062   Q_xx-Q_yy = +0.0035 ± 0.0133
+  x2.5: |z| > 258 pc                         N=  9240  Q_zz = -0.0130 ± 0.0088   Q_xx-Q_yy = +0.0076 ± 0.0101
+  x2.5: mass < 1.0                           N=  7231  Q_zz = -0.0008 ± 0.0075   Q_xx-Q_yy = +0.0022 ± 0.0136
+  x2.5: mass 1.0-1.4                         N=  8279  Q_zz = -0.0209 ± 0.0068   Q_xx-Q_yy = -0.0107 ± 0.0131
+  x2.5: mass > 1.4                           N= 12238  Q_zz = -0.0230 ± 0.0052   Q_xx-Q_yy = +0.0147 ± 0.0116
+  x2.5: main sequence + main sequence only   N= 27353  Q_zz = -0.0172 ± 0.0036   Q_xx-Q_yy = +0.0034 ± 0.0074
+  x2.5: with a white dwarf                   N=   274  (too small)
+  x2.5: R < 0.001                            N=  2733  Q_zz = -0.0151 ± 0.0141   Q_xx-Q_yy = +0.0142 ± 0.0196
+  x2.5: R 0.001-0.01                         N=  8407  Q_zz = -0.0156 ± 0.0066   Q_xx-Q_yy = -0.0098 ± 0.0132
+  x2.5: R 0.01-0.1                           N= 16608  Q_zz = -0.0183 ± 0.0046   Q_xx-Q_yy = +0.0081 ± 0.0098
+  x2.5: d < 300 pc                           N=  5574  Q_zz = -0.0053 ± 0.0083   Q_xx-Q_yy = -0.0138 ± 0.0157
+  x2.5: d 300-600 pc                         N= 12157  Q_zz = -0.0256 ± 0.0055   Q_xx-Q_yy = +0.0106 ± 0.0109
+  x2.5: d > 600 pc                           N= 10017  Q_zz = -0.0138 ± 0.0059   Q_xx-Q_yy = +0.0040 ± 0.0126
+  x2.5: |b| < 20                             N= 12107  Q_zz = -0.0195 ± 0.0045   Q_xx-Q_yy = -0.0020 ± 0.0167
+  x2.5: |b| 20-45                            N=  9794  Q_zz = -0.0121 ± 0.0065   Q_xx-Q_yy = +0.0068 ± 0.0123
+  x2.5: |b| > 45                             N=  5847  Q_zz = -0.0252 ± 0.0197   Q_xx-Q_yy = +0.0029 ± 0.0109
+ (c) chance pairs (shifted catalogue) for comparison:
+  chance pairs x 1.5-2.5: N=  3831  Q_zz = -0.0038 ± 0.0084   Q_xx-Q_yy = -0.0506 ± 0.0253
+  chance pairs x 2.5-8.0: N= 44360  Q_zz = -0.0021 ± 0.0025   Q_xx-Q_yy = -0.0017 ± 0.0074
+  chance pairs x 8-20: N=217986  Q_zz = -0.0005 ± 0.0011   Q_xx-Q_yy = -0.0023 ± 0.0033
+  chance pairs x 20-40: N=237736  Q_zz = +0.0007 ± 0.0011   Q_xx-Q_yy = -0.0041 ± 0.0030

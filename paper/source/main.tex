@@ -1,0 +1,121 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,bm}
+\usepackage{booktabs,array,tabularx}
+\usepackage{graphicx}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage[left=2.5cm,right=2.5cm,top=2.6cm,bottom=2.8cm]{geometry}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{placeins}
+\usepackage{float}
+\usepackage[round,sort]{natbib}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The widest Gaia binaries are aligned with the Galactic plane, without the centre-ward alignment predicted by the MOND external-field effect},
+  pdfauthor={Baran Dindar}, pdfsubject={Astrophysics}, pdfkeywords={gravitation; binaries: visual; Galaxy: kinematics and dynamics; astrometry; methods: statistical}}
+\usepackage{orcidlink}
+
+\sisetup{group-digits=integer, group-separator={,}, group-minimum-digits=4, retain-explicit-plus=true}
+\input{numbers.tex}
+\makeatletter\newcommand{\tab}[1]{\@@input #1 }\makeatother
+
+\newtheoremstyle{prop}{8pt}{8pt}{\itshape}{}{\bfseries}{.}{0.5em}{}
+\theoremstyle{prop}
+\newtheorem{prop}{Proposition}
+\newtheorem{cor}{Corollary}
+
+\newcommand{\n}{\hat{\bm n}}
+\newcommand{\s}{\hat{\bm s}}
+\newcommand{\e}{\hat{\bm e}}
+\newcommand{\rh}{\hat{\bm r}}
+\newcommand{\zh}{\hat{\bm z}}
+\newcommand{\E}{\operatorname{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Msun}{M_\odot}
+\DeclareRobustCommand{\file}[1]{{\small\path{#1}}}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 2pt}
+\setlength{\bibsep}{2pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small B.~Dindar}
+\fancyhead[R]{\small Orientation of Gaia wide binaries}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@fpsep}{22pt plus 6pt}\setlength{\@fpbot}{0pt plus 1fil}\makeatother
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries The widest Gaia binaries are aligned with the Galactic plane,\\[3pt] without the centre-ward alignment predicted\\[3pt] by the MOND external-field effect\par}
+\vspace{14pt}
+{\large Baran Dindar\,\orcidlink{0009-0009-0980-9950}\par}
+\vspace{4pt}
+{\normalsize Independent researcher, Bielefeld, Germany\par}
+\vspace{8pt}
+{\normalsize Version 1.2 --- 24 November 2026\par}
+\end{center}
+
+\vspace{2pt}
+\begin{abstract}
+\noindent
+The projected separation vectors of the widest binaries in the Gaia catalogues are not oriented at random: pairs with projected separations of 10 to 80\,kAU lie preferentially parallel to the Galactic plane.
+In the catalogue of El-Badry et al.\ the component of the orientation quadrupole perpendicular to the plane is $Q_{zz}=\QDisc$ for \NDisc{} pairs within 1\,kpc. This was found after the fact; two tests with rules fixed in advance confirm it:
+\NRepl{} pairs beyond 1\,kpc that share no star with the discovery sample give $Q_{zz}=\QRepl$, and \IndNMain{} pairs selected from the Gaia DR3 source table with a different procedure, validated by an injection test, give $Q_{zz}=\IndQ$.
+In a third pre-specified test, \OptN{} pairs of unrelated stars, which pass through the same detection and measurement and are weighted to the angular separations, magnitudes and latitudes of the binaries, show no alignment ($Q_{zz}=\OptQ$).
+Closer unrelated pairs reveal an orientation pattern of the Gaia measurement which, below $4''$, has a component along the Galactic plane; it is absent beyond $15''$, and the \CloseBinFifteenN{} binaries with larger angular separations show the alignment undiminished ($\CloseBinFifteenGal$).
+Chance pairs, closer pairs and other axes show nothing. The effect is small: near the Galactic plane about 51 of 100 pairs lie closer to the plane than to its normal.
+Models with the Galactic tide, stellar fly-bys and encounters with molecular clouds produce an alignment of this kind, but only at one fifth to one half of the observed strength. The origin of the alignment is open.
+The alignment was found in a test of modified gravity that requires neither velocities nor accurate masses. In the MOND field theories QUMOND and AQUAL the external field of the Milky Way makes the two-body potential anisotropic,
+so that the separation vectors of wide binaries should align statistically with the direction of the Galactic centre. We compute this prediction from a multipole solution of the QUMOND field equation, including a direct solution of the two-body problem,
+and from orbit integrations, and cross-check it with the analytic AQUAL limit. With sample, statistic and decision rule fixed before the orientations were inspected, \NSone{} pairs give an amplitude $A=\Ax$ relative to the prediction
+(Newtonian gravity: 0; computed MOND variants: \VarMin{} to \VarMax), and $Q_{xx}-Q_{yy}=\WDxy$ against a predicted $+0.060$. The predicted alignment is absent.
+An analysis plan for Gaia DR4 is fixed in this paper.
+\end{abstract}
+
+\vspace{2pt}
+\noindent\textbf{Key words:} gravitation -- binaries: visual -- Galaxy: kinematics and dynamics -- astrometry -- methods: statistical
+
+{\setlength{\parskip}{0pt}\tableofcontents}
+
+\FloatBarrier
+\input{sec_intro.tex}
+\FloatBarrier
+\input{sec_method.tex}
+\FloatBarrier
+\input{sec_prediction_a.tex}
+\input{sec_prediction_b.tex}
+\FloatBarrier
+\input{sec_data.tex}
+\FloatBarrier
+\input{sec_mondtest.tex}
+\FloatBarrier
+\input{sec_plane.tex}
+\FloatBarrier
+\input{sec_independent.tex}
+\FloatBarrier
+\input{sec_optical.tex}
+\FloatBarrier
+\input{sec_models_a.tex}
+\input{sec_models_b.tex}
+\input{sec_models_c.tex}
+\FloatBarrier
+\input{sec_discussion.tex}
+\FloatBarrier
+\input{sec_dr4.tex}
+\FloatBarrier
+\input{sec_end.tex}
+\appendix
+\FloatBarrier
+\input{appendix.tex}
+\FloatBarrier
+\input{refs.tex}
+
+\end{document}

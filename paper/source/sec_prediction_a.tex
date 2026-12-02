@@ -1,0 +1,102 @@
+\section{The prediction of the MOND field theories}\label{sec:prediction}
+
+\subsection{Field equation and external field}
+
+In QUMOND \citep{Milgrom2010} the potential $\Phi$ follows from the Newtonian field $\bm g_N$ of the masses,
+\begin{equation}\label{eq:qumond}
+\nabla\cdot\bm g=\nabla\cdot\left[\nu\!\left(|\bm g_N|/a_0\right)\bm g_N\right],\qquad \bm g=-\nabla\Phi .
+\end{equation}
+We use the simple interpolating function $\nu(y)=\tfrac12+\sqrt{\tfrac14+1/y}$ \citep{FamaeyBinney2005} and, as a check, $\nu(y)=1/(1-e^{-\sqrt y})$ \citep{McGaugh2016}.
+Units: $GM=1$, $a_0=1$; lengths in $r_M=\sqrt{GM/a_0}$, velocities in $v_M=(GMa_0)^{1/4}$, times in $t_M=r_M/v_M$.
+
+The binary resides in the field of the Milky Way, $g_e=\num{1.785}\,a_0$ towards the Galactic centre, which corresponds to a circular velocity of 233\,km\,s$^{-1}$ at 8.2\,kpc.
+The Newtonian part $g_{Ne}$ of this field follows from $\nu(g_{Ne})\,g_{Ne}=g_e$. For a point mass at the origin, with the field axis $\zh'$ towards the Galactic centre and $\mu=\cos\vartheta=\rh\cdot\zh'$,
+\begin{equation}
+\bm g_N=g_{Ne}\,\zh'-\frac{\rh}{r^2},\qquad y^2=|\bm g_N|^2=g_{Ne}^2+r^{-4}-2g_{Ne}\,\mu\,r^{-2}.
+\end{equation}
+The external field is characterised by $\nu_e=\nu(g_{Ne})$ and $K_e=\dd\ln\nu/\dd\ln y$ at $y=g_{Ne}$ (Table~\ref{tab:ext}). For the simple function, $g_{Ne}=g_e^2/(1+g_e)$, $\nu_e=(1+g_e)/g_e$ and $K_e=-1/(2+g_e)$ in closed form.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Interpolating function & $g_{Ne}/a_0$ & $\nu_e$ & $K_e$ & $\nu_e(1+K_e/3)$ \\
+\midrule
+simple & \gNeS & \nueS & \KeS & \BoostS \\
+McGaugh et al. & \gNeM & \nueM & \KeM & \BoostM \\
+\bottomrule
+\end{tabular}
+\caption{Parameters of the external field for $g_e=\num{1.785}\,a_0$.}\label{tab:ext}
+\end{table}
+
+\subsection{Solution for a point mass}\label{sec:pointmass}
+
+We decompose $\bm g=\nu_e g_{Ne}\,\zh'+\bm g_i$ with the internal field $\bm g_i=-\rh/r^2+\bm g_\mathrm{ph}$, $\bm g_\mathrm{ph}=-\nabla\Phi_\mathrm{ph}$. Close to the mass $\nu\to1$, so the point mass appears unmodified.
+Equation~\eqref{eq:qumond} yields a Poisson equation for the remainder, with the `phantom density' as source:
+\begin{equation}
+\nabla^2\Phi_\mathrm{ph}=q:=-\nabla\nu\cdot\bm g_N=-\nu'(y)\,\frac{\nabla(y^2)\cdot\bm g_N}{2y},
+\end{equation}
+\begin{equation}
+\nabla(y^2)\cdot\bm g_N=\left(-4r^{-5}+4g_{Ne}\,\mu\,r^{-3}\right)\left(g_{Ne}\,\mu-r^{-2}\right)-2g_{Ne}^2\,(1-\mu^2)\,r^{-3}.
+\end{equation}
+The source is expanded in Legendre polynomials,
+\begin{equation}
+q(r,\mu)=\sum_l q_l(r)P_l(\mu),\qquad q_l(r)=\frac{2l+1}{2}\int_{-1}^1q(r,\mu)\,P_l(\mu)\,\dd\mu ,
+\end{equation}
+using Gauss--Legendre quadrature (768 nodes) and $l\le60$. The solution is
+\begin{equation}\label{eq:legendre}
+\Phi_\mathrm{ph}=\sum_l\Phi_l(r)P_l(\mu),\qquad \Phi_l(r)=-\frac{\mathcal A_l(r)+\mathcal B_l(r)}{2l+1},\qquad \frac{\dd\Phi_l}{\dd r}=\frac{(l+1)\mathcal A_l-l\,\mathcal B_l}{(2l+1)\,r},
+\end{equation}
+\begin{equation}
+\mathcal A_l(r)=r^{-(l+1)}\!\int_0^r q_l(r')\,r'^{\,l+2}\,\dd r',\qquad \mathcal B_l(r)=r^{l}\!\int_r^\infty q_l(r')\,r'^{\,1-l}\,\dd r' .
+\end{equation}
+The radial integrals are evaluated on a logarithmic grid (6000 points between $10^{-3}$ and $10^4\,r_M$) with the trapezoidal rule as a recursion. The contributions from outside the grid are analytic:
+inside, the simple function gives $\nu\approx1+r^2$, hence $q\approx2/r$ and $\mathcal A_0(r_\mathrm{min})=r_\mathrm{min}$ (negligible for the second function); outside, the asymptotic form of the next subsection applies,
+$q_2\approx-2\nu_eK_e/r^3$ and $\mathcal B_2(r_\mathrm{max})=-2\nu_eK_e/(3r_\mathrm{max})$.
+We store tables $R(r,\mu)$ and $T(r,\mu)$ with
+\begin{equation}\label{eq:RT}
+g_r=-\frac{R}{r^2},\qquad g_\vartheta=\frac{T\sin\vartheta}{r^2},\qquad \bm a=\left(-R+T\mu\right)\frac{\bm r}{r^3}-\frac{T}{r^2}\,\zh' ,
+\end{equation}
+where the Cartesian form follows from $\hat{\bm\vartheta}=(\mu\,\rh-\zh')/\sin\vartheta$. Newtonian gravity corresponds to $R=1$, $T=0$.
+
+\subsection{Asymptotic form and anisotropy}
+
+For $r\gg r_M$ the field of the mass is a small perturbation of the external field: $|\bm g_N|\approx g_{Ne}+\bm g_{N1}\cdot\zh'$ with $\bm g_{N1}=-\rh/r^2$, hence
+$\nu\,\bm g_N\approx\text{const}+\nu_e\left[\bm g_{N1}+K_e\,(\bm g_{N1}\cdot\zh')\,\zh'\right]$. The field equation becomes linear, $\nabla^2\Phi=\nu_eK_e\,\partial_{z'}(z'/r^3)=-2\nu_eK_eP_2(\mu)/r^3$ outside the mass, with the solution
+\begin{equation}\label{eq:asym}
+\Phi(r,\vartheta)=-\frac{GM\,\nu_e}{r}\left[1+\frac{K_e}{2}\sin^2\!\vartheta\right],
+\end{equation}
+as known from the literature \citep{Milgrom2010,BanikZhao2018}. As a check, $\tfrac12K_e\sin^2\!\vartheta=\tfrac13K_e(1-P_2)$ and $\nabla^2(P_2/r)=-6P_2/r^3$. Since $K_e<0$ the potential is deeper along the field axis ($\vartheta=0$) than
+perpendicular to it, in the ratio $1:(1+K_e/2)=1:\EqAxisS$. The radial attraction is $\nu_e=\nueS$ times the Newtonian value along the axis, $\nu_e(1+K_e/2)$ times perpendicular to it, and
+$\nu_e(1+K_e/3)=\BoostS$ times on average over all directions (Fig.~\ref{fig:field}). The last value gives the well-known increase of orbital velocities by $\sqrt{\num{1.4228}}-1\approx19$ per cent.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig_field.pdf}
+\caption{Radial attraction of a point mass in QUMOND in the external field of the Milky Way, divided by the Newtonian value (simple interpolating function). Along the axis the mean of both directions is shown.
+The kink at $r\approx0.94\,r_M$ belongs to the point on the axis where the external and the internal Newtonian fields cancel.}\label{fig:field}
+\end{figure}
+
+\subsection{Checks of the field solution}\label{sec:fieldchecks}
+
+\begin{itemize}
+\item \textit{Asymptotic form.} The tables approach the analytic values of \eqref{eq:asym} (Table~\ref{tab:asym}). On the axis the approach is only as $1/r$, because a dipole component of the phantom density contributes (dipole moment \PhantomDipole);
+it cancels in the mean of the two axis directions.
+\item \textit{Total phantom mass.} $\int q_0r^2\dd r=\PhantomNum$; analytically $\nu_e(1+K_e/3)-1=\PhantomAna$.
+\item \textit{No self-force.} The force of the phantom density on the point mass, $\tfrac13\int q_1\,\dd r$, must vanish (momentum conservation). Numerically: \SelfForce{} in units of $a_0$.
+\item \textit{Convergence.} Doubling $l_\mathrm{max}$, the number of angular nodes and the number of radial points changes $R$ and $T$ at nine test points by at most \ConvMax{} (Table~\ref{tab:conv} in Appendix~\ref{sec:fieldtab}). The exception is the neighbourhood of the point
+$r=0.935\,r_M$ on the axis where $\bm g_N=0$: there the field is singular and the expansion does not converge (changes of up to \ConvSing{} in $T$). $T$ is therefore limited to $|T|\le5$ in the orbit integrations.
+\item \textit{Independent re-derivation.} The three-dimensional solver of Section~\ref{sec:twobody}, which uses a different decomposition of the source, reproduces $R$ and $T$ for a single mass to within \TwoBodySingleMaxR{} and \TwoBodySingleMaxT.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}rccc@{}}
+\toprule
+$r/r_M$ & $R$ on the axis & $R$ at the equator & $T$ at $\mu=0.5$ \\
+\midrule
+\tab{tab_asymptotic.tex}
+\bottomrule
+\end{tabular}
+\caption{Approach of the field tables to the analytic asymptotic form.}\label{tab:asym}
+\end{table}

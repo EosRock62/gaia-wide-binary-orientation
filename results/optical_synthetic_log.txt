@@ -1,0 +1,4 @@
+synthetic sky: 12000000 stars at uniformly distributed random positions; parallaxes, proper motions and magnitudes drawn from the star table
+1. uniform sky: optical pairs 23729839; Q_zz = -0.00009 +/- 0.00013; chi^2 of the five components 1.24 (limit 20.5): passed   [8 s]
+2. injected pairs with Q_zz = -0.20: 2921209 of 39996059 optical pairs; expected Q_zz = -0.01460, measured -0.01464 +/- 0.00010 (-0.41 sigma); chi^2 of the five components against the expectation 3.53 (limit 20.5): passed   [8 s]
+SYNTHETIC SKY: PASSED

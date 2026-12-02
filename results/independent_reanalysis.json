@@ -1,0 +1,723 @@
+{
+ "results": {
+  "S1_amp": {
+   "x (Galactic centre)": [
+    0.1847358935354277,
+    0.06128229655869613
+   ],
+   "y (rotation)": [
+    0.19255634844393352,
+    0.0658676981720873
+   ],
+   "z (north Galactic pole)": [
+    -0.2898338287310326,
+    0.05565433553764171
+   ]
+  },
+  "S1_bins": [
+   {
+    "bin": [
+     0.1,
+     0.3
+    ],
+    "n": 18295,
+    "X": [
+     [
+      -0.002246271299104037,
+      0.0018903114276868805
+     ],
+     [
+      -0.0008419240962009463,
+      0.00186706987837895
+     ],
+     [
+      0.003088195395304984,
+      0.0019711102415338974
+     ]
+    ]
+   },
+   {
+    "bin": [
+     0.3,
+     0.6
+    ],
+    "n": 58314,
+    "X": [
+     [
+      -0.0006624240435118765,
+      0.0010452461692198513
+     ],
+     [
+      -0.0011498871115817333,
+      0.0010172764048293858
+     ],
+     [
+      0.00181231115509361,
+      0.0011466613115704456
+     ]
+    ]
+   },
+   {
+    "bin": [
+     0.6,
+     1.0
+    ],
+    "n": 85576,
+    "X": [
+     [
+      0.0009432124909617597,
+      0.000858676748545249
+     ],
+     [
+      -0.0001286757613005839,
+      0.0008141486678427191
+     ],
+     [
+      -0.0008145367296611752,
+      0.0009760054940273841
+     ]
+    ]
+   },
+   {
+    "bin": [
+     1.0,
+     1.5
+    ],
+    "n": 59405,
+    "X": [
+     [
+      0.0003541328214396889,
+      0.0010376981445660554
+     ],
+     [
+      0.00034382725810741044,
+      0.0009661056759325068
+     ],
+     [
+      -0.0006979600795470986,
+      0.0011750679300709913
+     ]
+    ]
+   },
+   {
+    "bin": [
+     1.5,
+     2.5
+    ],
+    "n": 44403,
+    "X": [
+     [
+      0.001175163590475336,
+      0.001206155395321503
+     ],
+     [
+      0.002474439038765374,
+      0.0011277000778792889
+     ],
+     [
+      -0.0036496026292407112,
+      0.0013410209329084155
+     ]
+    ]
+   },
+   {
+    "bin": [
+     2.5,
+     4.0
+    ],
+    "n": 18662,
+    "X": [
+     [
+      0.0051977486278035655,
+      0.001885774814369628
+     ],
+     [
+      0.00312688939250086,
+      0.0017398002138164744
+     ],
+     [
+      -0.008324638020304425,
+      0.0020406898539025256
+     ]
+    ]
+   },
+   {
+    "bin": [
+     4.0,
+     8.0
+    ],
+    "n": 9086,
+    "X": [
+     [
+      0.004627028360081892,
+      0.002725732963179057
+     ],
+     [
+      0.0027252731183294463,
+      0.0025249228343402273
+     ],
+     [
+      -0.007352301478411337,
+      0.002871629167096131
+     ]
+    ]
+   }
+  ],
+  "Z1": {
+   "s2-10": [
+    185173,
+    0.000948159327149883,
+    0.0013771120965714553,
+    0.0047091262527148205,
+    0.002874281899551837
+   ],
+   "s10-80": [
+    94665,
+    -0.010498073396858704,
+    0.0019127107359153041,
+    -0.004845766317066524,
+    0.0040709795571783215
+   ],
+   "s10-20": [
+    65708,
+    -0.008265650934454605,
+    0.002285046582322571,
+    -0.010295485974855,
+    0.004913397568906204
+   ],
+   "s20-80": [
+    28957,
+    -0.015664853262997942,
+    0.0034962228329826935,
+    0.006960822568638332,
+    0.007271888365754955
+   ]
+  },
+  "Z2": {
+   "replication": [
+    43561,
+    -0.010194050185521785,
+    0.0026718687620277855,
+    0.0019096394355259151,
+    0.006622045414484439
+   ],
+   "inside1kpc_newcat": [
+    92861,
+    -0.009752200118449988,
+    0.0019352461314185124,
+    -0.004646850192135885,
+    0.004098617586214471
+   ],
+   "all5kpc": [
+    136422,
+    -0.009968780185839916,
+    0.0015663134808770595,
+    -0.0028105140688943833,
+    0.003484300083647471
+   ]
+  },
+  "Z7": [
+   92120,
+   46722,
+   45398
+  ]
+ },
+ "comparisons": [
+  {
+   "quantity": "S1: number of pairs",
+   "reanalysis": 293741.0,
+   "main_analysis": 293741.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "S1: amplitude A, axis x (Galactic centre)",
+   "reanalysis": 0.1847358935354277,
+   "main_analysis": 0.184668025626678,
+   "difference": 6.786790874968585e-05,
+   "tolerance": 0.0005,
+   "ok": true
+  },
+  {
+   "quantity": "S1: error of A, axis x (Galactic centre)",
+   "reanalysis": 0.06128229655869613,
+   "main_analysis": 0.061282420348699566,
+   "difference": -1.237900034353756e-07,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: amplitude A, axis y (rotation)",
+   "reanalysis": 0.19255634844393352,
+   "main_analysis": 0.19263757043406302,
+   "difference": -8.12219901294986e-05,
+   "tolerance": 0.0005,
+   "ok": true
+  },
+  {
+   "quantity": "S1: error of A, axis y (rotation)",
+   "reanalysis": 0.0658676981720873,
+   "main_analysis": 0.06586785732024175,
+   "difference": -1.5914815444662e-07,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: amplitude A, axis z (north Galactic pole)",
+   "reanalysis": -0.2898338287310326,
+   "main_analysis": -0.28983456133643504,
+   "difference": 7.326054024536788e-07,
+   "tolerance": 0.0005,
+   "ok": true
+  },
+  {
+   "quantity": "S1: error of A, axis z (north Galactic pole)",
+   "reanalysis": 0.05565433553764171,
+   "main_analysis": 0.0556543357406436,
+   "difference": -2.0300189307320693e-10,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: number in x 0.1-0.3",
+   "reanalysis": 18295.0,
+   "main_analysis": 18296.0,
+   "difference": -1.0,
+   "tolerance": 2,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 0 in x 0.1-0.3",
+   "reanalysis": -0.002246271299104037,
+   "main_analysis": -0.002248291565690313,
+   "difference": 2.0202665862762044e-06,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 1 in x 0.1-0.3",
+   "reanalysis": -0.0008419240962009463,
+   "main_analysis": -0.0008563508980544632,
+   "difference": 1.4426801853516962e-05,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 2 in x 0.1-0.3",
+   "reanalysis": 0.003088195395304984,
+   "main_analysis": 0.003104642740001099,
+   "difference": -1.644734469611513e-05,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: number in x 0.3-0.6",
+   "reanalysis": 58314.0,
+   "main_analysis": 58313.0,
+   "difference": 1.0,
+   "tolerance": 2,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 0 in x 0.3-0.6",
+   "reanalysis": -0.0006624240435118765,
+   "main_analysis": -0.0006617631963141274,
+   "difference": -6.608471977491122e-07,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 1 in x 0.3-0.6",
+   "reanalysis": -0.0011498871115817333,
+   "main_analysis": -0.0011453660363927802,
+   "difference": -4.521075188953106e-06,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 2 in x 0.3-0.6",
+   "reanalysis": 0.00181231115509361,
+   "main_analysis": 0.0018071291867357276,
+   "difference": 5.181968357882531e-06,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: number in x 0.6-1.0",
+   "reanalysis": 85576.0,
+   "main_analysis": 85576.0,
+   "difference": 0.0,
+   "tolerance": 2,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 0 in x 0.6-1.0",
+   "reanalysis": 0.0009432124909617597,
+   "main_analysis": 0.0009432123595964991,
+   "difference": 1.3136526057482695e-10,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 1 in x 0.6-1.0",
+   "reanalysis": -0.0001286757613005839,
+   "main_analysis": -0.00012867599975211825,
+   "difference": 2.384515343425292e-10,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 2 in x 0.6-1.0",
+   "reanalysis": -0.0008145367296611752,
+   "main_analysis": -0.0008145363715023891,
+   "difference": -3.5815878604919527e-10,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: number in x 1.0-1.5",
+   "reanalysis": 59405.0,
+   "main_analysis": 59405.0,
+   "difference": 0.0,
+   "tolerance": 2,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 0 in x 1.0-1.5",
+   "reanalysis": 0.0003541328214396889,
+   "main_analysis": 0.00035413258912037564,
+   "difference": 2.3231931325527408e-10,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 1 in x 1.0-1.5",
+   "reanalysis": 0.00034382725810741044,
+   "main_analysis": 0.00034382694335144973,
+   "difference": 3.1475596071585746e-10,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 2 in x 1.0-1.5",
+   "reanalysis": -0.0006979600795470986,
+   "main_analysis": -0.0006979593037083484,
+   "difference": -7.758387502321967e-10,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: number in x 1.5-2.5",
+   "reanalysis": 44403.0,
+   "main_analysis": 44403.0,
+   "difference": 0.0,
+   "tolerance": 2,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 0 in x 1.5-2.5",
+   "reanalysis": 0.001175163590475336,
+   "main_analysis": 0.0011751624543262925,
+   "difference": 1.1361490435523453e-09,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 1 in x 1.5-2.5",
+   "reanalysis": 0.002474439038765374,
+   "main_analysis": 0.0024744379447678784,
+   "difference": 1.093997495458382e-09,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 2 in x 1.5-2.5",
+   "reanalysis": -0.0036496026292407112,
+   "main_analysis": -0.003649600622873728,
+   "difference": -2.0063669831441033e-09,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: number in x 2.5-4.0",
+   "reanalysis": 18662.0,
+   "main_analysis": 18662.0,
+   "difference": 0.0,
+   "tolerance": 2,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 0 in x 2.5-4.0",
+   "reanalysis": 0.0051977486278035655,
+   "main_analysis": 0.005197745348248962,
+   "difference": 3.2795546035802037e-09,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 1 in x 2.5-4.0",
+   "reanalysis": 0.00312688939250086,
+   "main_analysis": 0.003126886743996224,
+   "difference": 2.6485046356571063e-09,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 2 in x 2.5-4.0",
+   "reanalysis": -0.008324638020304425,
+   "main_analysis": -0.008324631759844114,
+   "difference": -6.2604603116162005e-09,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: number in x 4.0-8.0",
+   "reanalysis": 9086.0,
+   "main_analysis": 9086.0,
+   "difference": 0.0,
+   "tolerance": 2,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 0 in x 4.0-8.0",
+   "reanalysis": 0.004627028360081892,
+   "main_analysis": 0.0046270153473317276,
+   "difference": 1.3012750164735631e-08,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 1 in x 4.0-8.0",
+   "reanalysis": 0.0027252731183294463,
+   "main_analysis": 0.00272526021817064,
+   "difference": 1.2900158806190137e-08,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "S1: <X> axis 2 in x 4.0-8.0",
+   "reanalysis": -0.007352301478411337,
+   "main_analysis": -0.007352275659708036,
+   "difference": -2.581870330118502e-08,
+   "tolerance": 5e-05,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s2-10: number",
+   "reanalysis": 185173.0,
+   "main_analysis": 185173.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s2-10: Q_zz",
+   "reanalysis": 0.000948159327149883,
+   "main_analysis": 0.0009481601666959307,
+   "difference": -8.39546047699119e-10,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s2-10: error of Q_zz",
+   "reanalysis": 0.0013771120965714553,
+   "main_analysis": 0.0013771120967227205,
+   "difference": -1.5126528501996361e-13,
+   "tolerance": 2e-06,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s2-10: Q_xx-Q_yy",
+   "reanalysis": 0.0047091262527148205,
+   "main_analysis": 0.004709126497773221,
+   "difference": -2.450584006552514e-10,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s10-80: number",
+   "reanalysis": 94665.0,
+   "main_analysis": 94665.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s10-80: Q_zz",
+   "reanalysis": -0.010498073396858704,
+   "main_analysis": -0.010498061763639861,
+   "difference": -1.1633218843093429e-08,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s10-80: error of Q_zz",
+   "reanalysis": 0.0019127107359153041,
+   "main_analysis": 0.0019127107413048157,
+   "difference": -5.389511536710301e-12,
+   "tolerance": 2e-06,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s10-80: Q_xx-Q_yy",
+   "reanalysis": -0.004845766317066524,
+   "main_analysis": -0.004845764698548756,
+   "difference": -1.6185177677263685e-09,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s10-20: number",
+   "reanalysis": 65708.0,
+   "main_analysis": 65708.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s10-20: Q_zz",
+   "reanalysis": -0.008265650934454605,
+   "main_analysis": -0.008265647383736639,
+   "difference": -3.5507179661775634e-09,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s10-20: error of Q_zz",
+   "reanalysis": 0.002285046582322571,
+   "main_analysis": 0.0022850465845034576,
+   "difference": -2.1808865477424e-12,
+   "tolerance": 2e-06,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s10-20: Q_xx-Q_yy",
+   "reanalysis": -0.010295485974855,
+   "main_analysis": -0.010295485708724997,
+   "difference": -2.6613000345121485e-10,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s20-80: number",
+   "reanalysis": 28957.0,
+   "main_analysis": 28957.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s20-80: Q_zz",
+   "reanalysis": -0.015664853262997942,
+   "main_analysis": -0.015664822796034313,
+   "difference": -3.046696362904444e-08,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s20-80: error of Q_zz",
+   "reanalysis": 0.0034962228329826935,
+   "main_analysis": 0.0034962228580797897,
+   "difference": -2.5097096276183173e-11,
+   "tolerance": 2e-06,
+   "ok": true
+  },
+  {
+   "quantity": "discovery s20-80: Q_xx-Q_yy",
+   "reanalysis": 0.006960822568638332,
+   "main_analysis": 0.00696082737624567,
+   "difference": -4.807607338272457e-09,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "replication: number",
+   "reanalysis": 43561.0,
+   "main_analysis": 43561.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "replication: Q_zz",
+   "reanalysis": -0.010194050185521785,
+   "main_analysis": -0.01019404999484197,
+   "difference": -1.9067981568698933e-10,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "replication: error of Q_zz",
+   "reanalysis": 0.0026718687620277855,
+   "main_analysis": 0.0026718687568926883,
+   "difference": 5.135097208563977e-12,
+   "tolerance": 2e-06,
+   "ok": true
+  },
+  {
+   "quantity": "inside1kpc_newcat: number",
+   "reanalysis": 92861.0,
+   "main_analysis": 92861.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "inside1kpc_newcat: Q_zz",
+   "reanalysis": -0.009752200118449988,
+   "main_analysis": -0.009752188947365148,
+   "difference": -1.1171084840153056e-08,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "inside1kpc_newcat: error of Q_zz",
+   "reanalysis": 0.0019352461314185124,
+   "main_analysis": 0.0019352461342182952,
+   "difference": -2.799782758064473e-12,
+   "tolerance": 2e-06,
+   "ok": true
+  },
+  {
+   "quantity": "all5kpc: number",
+   "reanalysis": 136422.0,
+   "main_analysis": 136422.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "all5kpc: Q_zz",
+   "reanalysis": -0.009968780185839916,
+   "main_analysis": -0.009968772799767244,
+   "difference": -7.386072671880517e-09,
+   "tolerance": 2e-05,
+   "ok": true
+  },
+  {
+   "quantity": "all5kpc: error of Q_zz",
+   "reanalysis": 0.0015663134808770595,
+   "main_analysis": 0.0015663134813304,
+   "difference": -4.5334049014744693e-13,
+   "tolerance": 2e-06,
+   "ok": true
+  },
+  {
+   "quantity": "full catalogue |b|<30: number",
+   "reanalysis": 92120.0,
+   "main_analysis": 92120.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  },
+  {
+   "quantity": "full catalogue |b|<30: rather parallel",
+   "reanalysis": 46722.0,
+   "main_analysis": 46722.0,
+   "difference": 0.0,
+   "tolerance": 0,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Python packages used (versions with which the results of the package were produced; Python 3.13)
+numpy==2.5.3
+scipy==1.18.1
+numba==0.68.1
+astropy==8.0.3
+healpy==1.20.1
+matplotlib==3.11.2

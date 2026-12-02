@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "The widest Gaia binaries are aligned with the Galactic plane, without the centre-ward alignment predicted by the MOND external-field effect: paper, analysis plans, code and results"
+authors:
+  - family-names: Dindar
+    given-names: Baran
+    orcid: "https://orcid.org/0009-0009-0980-9950"
+    affiliation: "Independent researcher, Bielefeld, Germany"
+version: "1.2"
+date-released: "2026-11-24"
+keywords:
+  - gravitation
+  - modified Newtonian dynamics
+  - wide binaries
+  - Gaia
+  - Galactic dynamics
+  - astrometry
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The projected separation vectors of the widest binaries in Gaia (10 to 80 kAU) lie preferentially parallel to the Galactic plane. The finding was made after the fact in the catalogue of El-Badry et al. (2021) and is confirmed by pre-specified tests on pairs beyond 1 kpc and on pairs selected independently from the Gaia DR3 source table; pairs of unrelated stars with the same angular separations show no alignment; its origin is open. The alignment was found in a test of the MOND field theories QUMOND and AQUAL that needs neither velocities nor accurate masses: the alignment of the separation vectors with the direction of the Galactic centre predicted for the external field of the Milky Way. The pre-specified test finds no such alignment. The package contains the paper, the analysis plans, the complete code, all result files and scripts that reproduce every step from the public data."

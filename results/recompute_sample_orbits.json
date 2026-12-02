@@ -1,0 +1,351 @@
+{
+ "A_newton": {
+  "params": {
+   "kind": "A",
+   "func": "newton",
+   "f_q": 0.0,
+   "N": 150000,
+   "nper": 40.0,
+   "nsamp": 16,
+   "seed": 12345,
+   "e_alpha": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.324869410341968e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "A_simple_fq0": {
+  "params": {
+   "kind": "A",
+   "func": "simple",
+   "f_q": 0.0,
+   "N": 150000,
+   "nper": 40.0,
+   "nsamp": 16,
+   "seed": 12345,
+   "e_alpha": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.296366293927548e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "A_simple_fq1": {
+  "params": {
+   "kind": "A",
+   "func": "simple",
+   "f_q": 1.0,
+   "N": 150000,
+   "nper": 40.0,
+   "nsamp": 16,
+   "seed": 12345,
+   "e_alpha": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.253065363209703e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "A_mls_fq0": {
+  "params": {
+   "kind": "A",
+   "func": "mls",
+   "f_q": 0.0,
+   "N": 150000,
+   "nper": 40.0,
+   "nsamp": 16,
+   "seed": 2222,
+   "e_alpha": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.156679403129073e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "A_simple_fq0_e13": {
+  "params": {
+   "kind": "A",
+   "func": "simple",
+   "f_q": 0.0,
+   "N": 150000,
+   "nper": 40.0,
+   "nsamp": 16,
+   "seed": 3333,
+   "e_alpha": 1.3
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.5660350597499095e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "A_simple_fq025": {
+  "params": {
+   "kind": "A",
+   "func": "simple",
+   "f_q": 0.25,
+   "N": 150000,
+   "nper": 40.0,
+   "nsamp": 16,
+   "seed": 4444,
+   "e_alpha": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.47656786554894e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "A_simple_2b": {
+  "params": {
+   "kind": "A",
+   "func": "simple_2b",
+   "f_q": 1.0,
+   "N": 150000,
+   "nper": 40.0,
+   "nsamp": 16,
+   "seed": 5555,
+   "e_alpha": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.521370003586127e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "B_simple_fq0": {
+  "params": {
+   "kind": "B",
+   "func": "simple",
+   "f_q": 0.0,
+   "N": 12000,
+   "T_gyr": 2.0,
+   "Tb_gyr": 1.0,
+   "seed": 4242,
+   "a_lo": 0.5
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.5196261670959316e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "T_newton": {
+  "params": {
+   "kind": "T",
+   "N": 12000,
+   "T_gyr": 2.0,
+   "Tb_gyr": 1.0,
+   "seed": 777,
+   "a_lo": 0.7,
+   "e_alpha": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.5581958757748456e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "T_newton_big": {
+  "params": {
+   "kind": "T",
+   "N": 36000,
+   "T_gyr": 5.0,
+   "Tb_gyr": 2.0,
+   "seed": 9090,
+   "a_lo": 1.2,
+   "e_alpha": 1.3
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.304345739256943e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "E_main": {
+  "params": {
+   "kind": "E",
+   "N": 20000,
+   "T_gyr": 5.0,
+   "Tb_gyr": 2.0,
+   "seed": 2024,
+   "a_lo": 1.2,
+   "e_alpha": 1.3,
+   "dens": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.439989123780748e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "E_main_b": {
+  "params": {
+   "kind": "E",
+   "N": 20000,
+   "T_gyr": 5.0,
+   "Tb_gyr": 2.0,
+   "seed": 2025,
+   "a_lo": 1.2,
+   "e_alpha": 1.3,
+   "dens": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.767270799289001e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "E_dens3": {
+  "params": {
+   "kind": "E",
+   "N": 20000,
+   "T_gyr": 5.0,
+   "Tb_gyr": 2.0,
+   "seed": 3031,
+   "a_lo": 1.2,
+   "e_alpha": 1.3,
+   "dens": 3.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.595944140783051e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "F_fossil": {
+  "params": {
+   "kind": "F",
+   "N": 8000,
+   "seed": 515,
+   "dens": 1.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.487061419785183e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "G_main": {
+  "params": {
+   "kind": "G",
+   "N": 20000,
+   "T_gyr": 5.0,
+   "Tb_gyr": 2.0,
+   "seed": 4041,
+   "a_lo": 1.2,
+   "e_alpha": 1.3,
+   "dens": 1.0,
+   "Sigma_c": 1.7,
+   "M_c": 300000.0,
+   "a_c": 18.0,
+   "h_c": 65.0,
+   "b_max": 200.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.842542007608113e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "G_main_b": {
+  "params": {
+   "kind": "G",
+   "N": 20000,
+   "T_gyr": 5.0,
+   "Tb_gyr": 2.0,
+   "seed": 4042,
+   "a_lo": 1.2,
+   "e_alpha": 1.3,
+   "dens": 1.0,
+   "Sigma_c": 1.7,
+   "M_c": 300000.0,
+   "a_c": 18.0,
+   "h_c": 65.0,
+   "b_max": 200.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.918582545838076e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ },
+ "G_up": {
+  "params": {
+   "kind": "G",
+   "N": 20000,
+   "T_gyr": 5.0,
+   "Tb_gyr": 2.0,
+   "seed": 5051,
+   "a_lo": 1.2,
+   "e_alpha": 1.3,
+   "dens": 1.0,
+   "Sigma_c": 1.7,
+   "M_c": 1000000.0,
+   "a_c": 33.0,
+   "h_c": 65.0,
+   "b_max": 250.0
+  },
+  "orbits": 120,
+  "identical_within_storage_precision": 120,
+  "max_dev": 5.694557757731851e-08,
+  "same_counts": true,
+  "same_status": true,
+  "same_a": true,
+  "same_e": true,
+  "ok": true
+ }
+}

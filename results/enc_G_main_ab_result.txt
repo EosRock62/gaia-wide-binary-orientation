@@ -1,0 +1,14 @@
+== G_main_ab: binaries 40000; bound at the end 23022, collision 1641, escaped 15337
+   initial orbit size 1.2-2.5 r_M: remained bound 0.88, collision 0.064, escaped 0.06
+   initial orbit size 2.5-5.0 r_M: remained bound 0.67, collision 0.050, escaped 0.28
+   initial orbit size 5.0-12.0 r_M: remained bound 0.25, collision 0.014, escaped 0.74
+ -- selection: bound (E<0)
+   x 1.5-2.5: Q_zz = -0.0054 ± 0.0022   Q_xx-Q_yy = +0.0002 ± 0.0012   spin d_z = -0.0124 ± 0.0117   gamma slope = +0.0020 ± 0.0021   [28149 orbits, 638643 samples]
+   x 2.5-4.0: Q_zz = -0.0080 ± 0.0021   Q_xx-Q_yy = +0.0004 ± 0.0017   spin d_z = -0.0142 ± 0.0153   gamma slope = +0.0025 ± 0.0018   [27577 orbits, 613103 samples]
+   x 4.0-8.0: Q_zz = -0.0050 ± 0.0020   Q_xx-Q_yy = -0.0013 ± 0.0012   spin d_z = -0.0127 ± 0.0151   gamma slope = +0.0057 ± 0.0016   [24038 orbits, 692962 samples]
+   x 2.5-8.0: Q_zz = -0.0064 ± 0.0019   Q_xx-Q_yy = -0.0005 ± 0.0012   spin d_z = -0.0134 ± 0.0100   gamma slope = +0.0042 ± 0.0013   [29103 orbits, 1306065 samples]
+ -- selection: as in the catalogue (vtilde < 2.5)
+   x 1.5-2.5: Q_zz = -0.0054 ± 0.0023   Q_xx-Q_yy = +0.0002 ± 0.0015   spin d_z = -0.0124 ± 0.0120   gamma slope = +0.0020 ± 0.0022   [28183 orbits, 638738 samples]
+   x 2.5-4.0: Q_zz = -0.0080 ± 0.0021   Q_xx-Q_yy = +0.0004 ± 0.0016   spin d_z = -0.0142 ± 0.0148   gamma slope = +0.0025 ± 0.0019   [27617 orbits, 613295 samples]
+   x 4.0-8.0: Q_zz = -0.0050 ± 0.0025   Q_xx-Q_yy = -0.0013 ± 0.0018   spin d_z = -0.0127 ± 0.0150   gamma slope = +0.0057 ± 0.0018   [24147 orbits, 693991 samples]
+   x 2.5-8.0: Q_zz = -0.0064 ± 0.0020   Q_xx-Q_yy = -0.0005 ± 0.0011   spin d_z = -0.0134 ± 0.0152   gamma slope = +0.0042 ± 0.0013   [29207 orbits, 1307286 samples]

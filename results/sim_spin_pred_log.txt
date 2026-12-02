@@ -1,0 +1,10 @@
+== T_newton_big
+  x 1.2-2.5: spin dipole d_z = +0.0112 ± 0.0126 (negative = with the rotation);  gamma slope = +0.0006 ± 0.0021   [759423 samples]
+  x 2.5-4.0: spin dipole d_z = +0.0330 ± 0.0150 (negative = with the rotation);  gamma slope = -0.0004 ± 0.0020   [603746 samples]
+  x 4.0-8.0: spin dipole d_z = +0.0261 ± 0.0131 (negative = with the rotation);  gamma slope = +0.0033 ± 0.0015   [855777 samples]
+  x 8.0-20.0: spin dipole d_z = +0.0523 ± 0.0163 (negative = with the rotation);  gamma slope = +0.0082 ± 0.0022   [803289 samples]
+== E_main
+  x 1.2-2.5: spin dipole d_z = -0.0120 ± 0.0184 (negative = with the rotation);  gamma slope = +0.0040 ± 0.0020   [413576 samples]
+  x 2.5-4.0: spin dipole d_z = +0.0213 ± 0.0202 (negative = with the rotation);  gamma slope = +0.0068 ± 0.0020   [297321 samples]
+  x 4.0-8.0: spin dipole d_z = +0.0025 ± 0.0219 (negative = with the rotation);  gamma slope = +0.0053 ± 0.0030   [331135 samples]
+  x 8.0-20.0: spin dipole d_z = +0.0446 ± 0.0307 (negative = with the rotation);  gamma slope = +0.0034 ± 0.0032   [193339 samples]

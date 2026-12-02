@@ -1,0 +1,33 @@
+A_newton:
+   axis x (Galactic centre)     : A = +0.057 (formal error 0.021; samples correlated)
+   axis y (rotation)            : A = +0.001 (formal error 0.021; samples correlated)
+   axis z (north Galactic pole) : A = -0.059 (formal error 0.021; samples correlated)
+   x 0.1-0.3: <X_x>=+0.00122 <X_y>=-0.00113 <X_z>=-0.00008  N=416962
+   x 0.3-0.6: <X_x>=+0.00022 <X_y>=-0.00051 <X_z>=+0.00029  N=257643
+   x 0.6-1.0: <X_x>=-0.00038 <X_y>=+0.00082 <X_z>=-0.00044  N=191011
+   x 1.0-1.5: <X_x>=+0.00061 <X_y>=-0.00099 <X_z>=+0.00038  N=151352
+   x 1.5-2.5: <X_x>=+0.00215 <X_y>=-0.00030 <X_z>=-0.00185  N=190226
+   x 2.5-4.0: <X_x>=-0.00130 <X_y>=+0.00115 <X_z>=+0.00015  N=173642
+   x 4.0-8.0: <X_x>=+0.00146 <X_y>=-0.00028 <X_z>=-0.00118  N=251453
+A_simple_fq0:
+   axis x (Galactic centre)     : A = +1.048 (formal error 0.021; samples correlated)
+   axis y (rotation)            : A = -0.487 (formal error 0.021; samples correlated)
+   axis z (north Galactic pole) : A = -0.563 (formal error 0.021; samples correlated)
+   x 0.1-0.3: <X_x>=+0.00252 <X_y>=-0.00204 <X_z>=-0.00048  N=423633
+   x 0.3-0.6: <X_x>=+0.00332 <X_y>=-0.00153 <X_z>=-0.00179  N=256832
+   x 0.6-1.0: <X_x>=+0.00431 <X_y>=-0.00153 <X_z>=-0.00278  N=182314
+   x 1.0-1.5: <X_x>=+0.00878 <X_y>=-0.00389 <X_z>=-0.00489  N=145949
+   x 1.5-2.5: <X_x>=+0.01254 <X_y>=-0.00689 <X_z>=-0.00565  N=188490
+   x 2.5-4.0: <X_x>=+0.01521 <X_y>=-0.00669 <X_z>=-0.00852  N=172346
+   x 4.0-8.0: <X_x>=+0.01768 <X_y>=-0.00787 <X_z>=-0.00981  N=250323
+B_simple_fq0:
+   axis x (Galactic centre)     : A = +1.051 (formal error 0.039; samples correlated)
+   axis y (rotation)            : A = -0.540 (formal error 0.039; samples correlated)
+   axis z (north Galactic pole) : A = -0.511 (formal error 0.039; samples correlated)
+   x 0.1-0.3: <X_x>=-0.00128 <X_y>=+0.00185 <X_z>=-0.00058  N=13409
+   x 0.3-0.6: <X_x>=+0.00111 <X_y>=-0.00002 <X_z>=-0.00109  N=35220
+   x 0.6-1.0: <X_x>=+0.00150 <X_y>=-0.00019 <X_z>=-0.00131  N=50694
+   x 1.0-1.5: <X_x>=+0.00860 <X_y>=-0.00480 <X_z>=-0.00380  N=44640
+   x 1.5-2.5: <X_x>=+0.01209 <X_y>=-0.00616 <X_z>=-0.00593  N=57666
+   x 2.5-4.0: <X_x>=+0.01719 <X_y>=-0.00972 <X_z>=-0.00747  N=52218
+   x 4.0-8.0: <X_x>=+0.01719 <X_y>=-0.00821 <X_z>=-0.00898  N=76385

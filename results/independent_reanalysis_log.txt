@@ -1,0 +1,79 @@
+=== Catalogue 1: El-Badry, Rix & Heintz (2021) ===
+ main sample S1: N = 293741
+   [OK ] S1: number of pairs: reanalysis +293741.000000 | main analysis +293741.000000 | difference +0.0e+00
+  amplitude, axis x (Galactic centre): A = +0.1847 ± 0.0613
+   [OK ] S1: amplitude A, axis x (Galactic centre): reanalysis +0.184736 | main analysis +0.184668 | difference +6.8e-05
+   [OK ] S1: error of A, axis x (Galactic centre): reanalysis +0.061282 | main analysis +0.061282 | difference -1.2e-07
+  amplitude, axis y (rotation): A = +0.1926 ± 0.0659
+   [OK ] S1: amplitude A, axis y (rotation): reanalysis +0.192556 | main analysis +0.192638 | difference -8.1e-05
+   [OK ] S1: error of A, axis y (rotation): reanalysis +0.065868 | main analysis +0.065868 | difference -1.6e-07
+  amplitude, axis z (north Galactic pole): A = -0.2898 ± 0.0557
+   [OK ] S1: amplitude A, axis z (north Galactic pole): reanalysis -0.289834 | main analysis -0.289835 | difference +7.3e-07
+   [OK ] S1: error of A, axis z (north Galactic pole): reanalysis +0.055654 | main analysis +0.055654 | difference -2.0e-10
+   [OK ] S1: number in x 0.1-0.3: reanalysis +18295.000000 | main analysis +18296.000000 | difference -1.0e+00
+   [OK ] S1: <X> axis 0 in x 0.1-0.3: reanalysis -0.002246 | main analysis -0.002248 | difference +2.0e-06
+   [OK ] S1: <X> axis 1 in x 0.1-0.3: reanalysis -0.000842 | main analysis -0.000856 | difference +1.4e-05
+   [OK ] S1: <X> axis 2 in x 0.1-0.3: reanalysis +0.003088 | main analysis +0.003105 | difference -1.6e-05
+   [OK ] S1: number in x 0.3-0.6: reanalysis +58314.000000 | main analysis +58313.000000 | difference +1.0e+00
+   [OK ] S1: <X> axis 0 in x 0.3-0.6: reanalysis -0.000662 | main analysis -0.000662 | difference -6.6e-07
+   [OK ] S1: <X> axis 1 in x 0.3-0.6: reanalysis -0.001150 | main analysis -0.001145 | difference -4.5e-06
+   [OK ] S1: <X> axis 2 in x 0.3-0.6: reanalysis +0.001812 | main analysis +0.001807 | difference +5.2e-06
+   [OK ] S1: number in x 0.6-1.0: reanalysis +85576.000000 | main analysis +85576.000000 | difference +0.0e+00
+   [OK ] S1: <X> axis 0 in x 0.6-1.0: reanalysis +0.000943 | main analysis +0.000943 | difference +1.3e-10
+   [OK ] S1: <X> axis 1 in x 0.6-1.0: reanalysis -0.000129 | main analysis -0.000129 | difference +2.4e-10
+   [OK ] S1: <X> axis 2 in x 0.6-1.0: reanalysis -0.000815 | main analysis -0.000815 | difference -3.6e-10
+   [OK ] S1: number in x 1.0-1.5: reanalysis +59405.000000 | main analysis +59405.000000 | difference +0.0e+00
+   [OK ] S1: <X> axis 0 in x 1.0-1.5: reanalysis +0.000354 | main analysis +0.000354 | difference +2.3e-10
+   [OK ] S1: <X> axis 1 in x 1.0-1.5: reanalysis +0.000344 | main analysis +0.000344 | difference +3.1e-10
+   [OK ] S1: <X> axis 2 in x 1.0-1.5: reanalysis -0.000698 | main analysis -0.000698 | difference -7.8e-10
+   [OK ] S1: number in x 1.5-2.5: reanalysis +44403.000000 | main analysis +44403.000000 | difference +0.0e+00
+   [OK ] S1: <X> axis 0 in x 1.5-2.5: reanalysis +0.001175 | main analysis +0.001175 | difference +1.1e-09
+   [OK ] S1: <X> axis 1 in x 1.5-2.5: reanalysis +0.002474 | main analysis +0.002474 | difference +1.1e-09
+   [OK ] S1: <X> axis 2 in x 1.5-2.5: reanalysis -0.003650 | main analysis -0.003650 | difference -2.0e-09
+   [OK ] S1: number in x 2.5-4.0: reanalysis +18662.000000 | main analysis +18662.000000 | difference +0.0e+00
+   [OK ] S1: <X> axis 0 in x 2.5-4.0: reanalysis +0.005198 | main analysis +0.005198 | difference +3.3e-09
+   [OK ] S1: <X> axis 1 in x 2.5-4.0: reanalysis +0.003127 | main analysis +0.003127 | difference +2.6e-09
+   [OK ] S1: <X> axis 2 in x 2.5-4.0: reanalysis -0.008325 | main analysis -0.008325 | difference -6.3e-09
+   [OK ] S1: number in x 4.0-8.0: reanalysis +9086.000000 | main analysis +9086.000000 | difference +0.0e+00
+   [OK ] S1: <X> axis 0 in x 4.0-8.0: reanalysis +0.004627 | main analysis +0.004627 | difference +1.3e-08
+   [OK ] S1: <X> axis 1 in x 4.0-8.0: reanalysis +0.002725 | main analysis +0.002725 | difference +1.3e-08
+   [OK ] S1: <X> axis 2 in x 4.0-8.0: reanalysis -0.007352 | main analysis -0.007352 | difference -2.6e-08
+  s2-10: N = 185173  Q_zz = +0.00095 ± 0.00138   Q_xx-Q_yy = +0.00471 ± 0.00287
+   [OK ] discovery s2-10: number: reanalysis +185173.000000 | main analysis +185173.000000 | difference +0.0e+00
+   [OK ] discovery s2-10: Q_zz: reanalysis +0.000948 | main analysis +0.000948 | difference -8.4e-10
+   [OK ] discovery s2-10: error of Q_zz: reanalysis +0.001377 | main analysis +0.001377 | difference -1.5e-13
+   [OK ] discovery s2-10: Q_xx-Q_yy: reanalysis +0.004709 | main analysis +0.004709 | difference -2.5e-10
+  s10-80: N = 94665  Q_zz = -0.01050 ± 0.00191   Q_xx-Q_yy = -0.00485 ± 0.00407
+   [OK ] discovery s10-80: number: reanalysis +94665.000000 | main analysis +94665.000000 | difference +0.0e+00
+   [OK ] discovery s10-80: Q_zz: reanalysis -0.010498 | main analysis -0.010498 | difference -1.2e-08
+   [OK ] discovery s10-80: error of Q_zz: reanalysis +0.001913 | main analysis +0.001913 | difference -5.4e-12
+   [OK ] discovery s10-80: Q_xx-Q_yy: reanalysis -0.004846 | main analysis -0.004846 | difference -1.6e-09
+  s10-20: N = 65708  Q_zz = -0.00827 ± 0.00229   Q_xx-Q_yy = -0.01030 ± 0.00491
+   [OK ] discovery s10-20: number: reanalysis +65708.000000 | main analysis +65708.000000 | difference +0.0e+00
+   [OK ] discovery s10-20: Q_zz: reanalysis -0.008266 | main analysis -0.008266 | difference -3.6e-09
+   [OK ] discovery s10-20: error of Q_zz: reanalysis +0.002285 | main analysis +0.002285 | difference -2.2e-12
+   [OK ] discovery s10-20: Q_xx-Q_yy: reanalysis -0.010295 | main analysis -0.010295 | difference -2.7e-10
+  s20-80: N = 28957  Q_zz = -0.01566 ± 0.00350   Q_xx-Q_yy = +0.00696 ± 0.00727
+   [OK ] discovery s20-80: number: reanalysis +28957.000000 | main analysis +28957.000000 | difference +0.0e+00
+   [OK ] discovery s20-80: Q_zz: reanalysis -0.015665 | main analysis -0.015665 | difference -3.0e-08
+   [OK ] discovery s20-80: error of Q_zz: reanalysis +0.003496 | main analysis +0.003496 | difference -2.5e-11
+   [OK ] discovery s20-80: Q_xx-Q_yy: reanalysis +0.006961 | main analysis +0.006961 | difference -4.8e-09
+
+=== Catalogue 2: Gaia Wide Binaries (5 kpc) ===
+  replication: N = 43561  Q_zz = -0.01019 ± 0.00267   Q_xx-Q_yy = +0.00191 ± 0.00662
+   [OK ] replication: number: reanalysis +43561.000000 | main analysis +43561.000000 | difference +0.0e+00
+   [OK ] replication: Q_zz: reanalysis -0.010194 | main analysis -0.010194 | difference -1.9e-10
+   [OK ] replication: error of Q_zz: reanalysis +0.002672 | main analysis +0.002672 | difference +5.1e-12
+  inside1kpc_newcat: N = 92861  Q_zz = -0.00975 ± 0.00194   Q_xx-Q_yy = -0.00465 ± 0.00410
+   [OK ] inside1kpc_newcat: number: reanalysis +92861.000000 | main analysis +92861.000000 | difference +0.0e+00
+   [OK ] inside1kpc_newcat: Q_zz: reanalysis -0.009752 | main analysis -0.009752 | difference -1.1e-08
+   [OK ] inside1kpc_newcat: error of Q_zz: reanalysis +0.001935 | main analysis +0.001935 | difference -2.8e-12
+  all5kpc: N = 136422  Q_zz = -0.00997 ± 0.00157   Q_xx-Q_yy = -0.00281 ± 0.00348
+   [OK ] all5kpc: number: reanalysis +136422.000000 | main analysis +136422.000000 | difference +0.0e+00
+   [OK ] all5kpc: Q_zz: reanalysis -0.009969 | main analysis -0.009969 | difference -7.4e-09
+   [OK ] all5kpc: error of Q_zz: reanalysis +0.001566 | main analysis +0.001566 | difference -4.5e-13
+  |b| < 30 deg, 10-80 kAU: 46722 rather parallel to the plane, 45398 rather perpendicular
+   [OK ] full catalogue |b|<30: number: reanalysis +92120.000000 | main analysis +92120.000000 | difference +0.0e+00
+   [OK ] full catalogue |b|<30: rather parallel: reanalysis +46722.000000 | main analysis +46722.000000 | difference +0.0e+00
+
+TOTAL: 62 comparisons, of which 62 agree and 0 differ

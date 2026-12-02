@@ -1,0 +1,750 @@
+[
+ {
+  "test": "psi=25: X of the code equals the definition (max. difference)",
+  "value": 0.0,
+  "expected": 0.0,
+  "tolerance": 1e-12,
+  "ok": true
+ },
+ {
+  "test": "psi=25: X = (sin^2 psi / 2) cos 2phi (max. difference)",
+  "value": 5.689893001203927e-16,
+  "expected": 0.0,
+  "tolerance": 1e-09,
+  "ok": true
+ },
+ {
+  "test": "psi=25: mean of X",
+  "value": 5.696870776513711e-05,
+  "expected": 0.0,
+  "sigma": 4.4651548789182585e-05,
+  "deviation_in_sigma": 1.2758506549035655,
+  "ok": true
+ },
+ {
+  "test": "psi=25: variance of X",
+  "value": 0.003986656629744901,
+  "expected": 0.0039875216185455056,
+  "tolerance": 1.127841430640594e-05,
+  "ok": true
+ },
+ {
+  "test": "psi=60: X of the code equals the definition (max. difference)",
+  "value": 0.0,
+  "expected": 0.0,
+  "tolerance": 1e-12,
+  "ok": true
+ },
+ {
+  "test": "psi=60: X = (sin^2 psi / 2) cos 2phi (max. difference)",
+  "value": 6.661338147750939e-16,
+  "expected": 0.0,
+  "tolerance": 1e-09,
+  "ok": true
+ },
+ {
+  "test": "psi=60: mean of X",
+  "value": -0.00031973536698810963,
+  "expected": 0.0,
+  "sigma": 0.00018749999999999998,
+  "deviation_in_sigma": -1.7052552906032516,
+  "ok": true
+ },
+ {
+  "test": "psi=60: variance of X",
+  "value": 0.07034237511709321,
+  "expected": 0.07031249999999999,
+  "tolerance": 0.00019887378220871644,
+  "ok": true
+ },
+ {
+  "test": "psi=90: X of the code equals the definition (max. difference)",
+  "value": 0.0,
+  "expected": 0.0,
+  "tolerance": 1e-12,
+  "ok": true
+ },
+ {
+  "test": "psi=90: X = (sin^2 psi / 2) cos 2phi (max. difference)",
+  "value": 7.771561172376096e-16,
+  "expected": 0.0,
+  "tolerance": 1e-09,
+  "ok": true
+ },
+ {
+  "test": "psi=90: mean of X",
+  "value": -9.396523449227826e-05,
+  "expected": 0.0,
+  "sigma": 0.00025,
+  "deviation_in_sigma": -0.375860937969113,
+  "ok": true
+ },
+ {
+  "test": "psi=90: variance of X",
+  "value": 0.12504071297488997,
+  "expected": 0.125,
+  "tolerance": 0.00035355339059327376,
+  "ok": true
+ },
+ {
+  "test": "sample: <P2(r.e)> = a/5",
+  "value": 0.05987465435587937,
+  "expected": 0.06,
+  "sigma": 0.0002840187787218772,
+  "deviation_in_sigma": -0.4413287201807678,
+  "ok": true
+ },
+ {
+  "test": "sky average <X> = a/15",
+  "value": 0.019893221732770482,
+  "expected": 0.02,
+  "sigma": 0.00014907119849998598,
+  "deviation_in_sigma": -0.716290392134522,
+  "ok": true
+ },
+ {
+  "test": "|cos psi| in [0.0,0.3): <X> = (a/8) <sin^4 psi>",
+  "value": 0.03510947320982205,
+  "expected": 0.03531225693978102,
+  "sigma": 0.00036155268068302233,
+  "deviation_in_sigma": -0.5608691092426149,
+  "ok": true
+ },
+ {
+  "test": "|cos psi| in [0.3,0.6): <X> = (a/8) <sin^4 psi>",
+  "value": 0.023569179675364732,
+  "expected": 0.02363080063766595,
+  "sigma": 0.0002959414318511622,
+  "deviation_in_sigma": -0.20822012624515082,
+  "ok": true
+ },
+ {
+  "test": "|cos psi| in [0.6,0.8): <X> = (a/8) <sin^4 psi>",
+  "value": 0.009719492790226224,
+  "expected": 0.009869016673910795,
+  "sigma": 0.00023418864982686043,
+  "deviation_in_sigma": -0.638476219044415,
+  "ok": true
+ },
+ {
+  "test": "|cos psi| in [0.8,1.0): <X> = (a/8) <sin^4 psi>",
+  "value": 0.0017282180662791331,
+  "expected": 0.0017100022249842226,
+  "sigma": 9.7440240346447e-05,
+  "deviation_in_sigma": 0.18694372294387215,
+  "ok": true
+ },
+ {
+  "test": "near psi=90 deg: <cos 2phi> = (a/4) <sin^2 psi>",
+  "value": 0.07422739110622997,
+  "expected": 0.07399954698852437,
+  "sigma": 0.0009123988848622388,
+  "deviation_in_sigma": 0.2497198555213072,
+  "ok": true
+ },
+ {
+  "test": "|sin b| in [0.0,0.2): fraction 'closer to the plane' = 1/2 - (a/2pi)<cos^2 b>",
+  "value": 0.45271643848616683,
+  "expected": 0.4528904252408615,
+  "tolerance": 0.0025806537545325324,
+  "ok": true
+ },
+ {
+  "test": "|sin b| in [0.4,0.6): fraction 'closer to the plane' = 1/2 - (a/2pi)<cos^2 b>",
+  "value": 0.4639104987034111,
+  "expected": 0.4643463217572376,
+  "tolerance": 0.002581911441290198,
+  "ok": true
+ },
+ {
+  "test": "amplitude estimator: A = (a/15)/eps0",
+  "value": 1.243400235611159,
+  "expected": 1.25,
+  "sigma": 0.009317226704450766,
+  "deviation_in_sigma": -0.7083400026843026,
+  "ok": true
+ },
+ {
+  "test": "error formula of the amplitude = sqrt((8/225)/Sum eps0^2 sin^4 psi)",
+  "value": 0.009317226704450766,
+  "expected": 0.009317226704450766,
+  "tolerance": 1e-12,
+  "ok": true
+ },
+ {
+  "test": "Q_xx = A/6",
+  "value": -0.01915017787931043,
+  "expected": -0.018750352093261206,
+  "sigma": 0.00037262871840427195,
+  "deviation_in_sigma": -1.0729870412603213,
+  "ok": true
+ },
+ {
+  "test": "Q_yy = A/6",
+  "value": -0.035210917131250984,
+  "expected": -0.03513048340237958,
+  "sigma": 0.00037279822909693926,
+  "deviation_in_sigma": -0.21575673539610668,
+  "ok": true
+ },
+ {
+  "test": "Q_xy = A/6",
+  "value": 0.02577251688823811,
+  "expected": 0.025994933566589492,
+  "sigma": 0.0003227886986001784,
+  "deviation_in_sigma": -0.6890472910480598,
+  "ok": true
+ },
+ {
+  "test": "Q_xz = A/6",
+  "value": 0.008918247654830187,
+  "expected": 0.009125128278880786,
+  "sigma": 0.00032265998449541357,
+  "deviation_in_sigma": -0.641172237003996,
+  "ok": true
+ },
+ {
+  "test": "Q_yz = A/6",
+  "value": -0.019855568928697814,
+  "expected": -0.01997765079656025,
+  "sigma": 0.0003227755075646597,
+  "deviation_in_sigma": 0.37822531450277963,
+  "ok": true
+ },
+ {
+  "test": "Q_xx = A/6 for a non-uniform sky distribution",
+  "value": -0.018941460538614754,
+  "expected": -0.018750352093261206,
+  "sigma": 0.0005342777367909243,
+  "deviation_in_sigma": -0.35769494439618277,
+  "ok": true
+ },
+ {
+  "test": "Q_yy = A/6 for a non-uniform sky distribution",
+  "value": -0.03519074325437764,
+  "expected": -0.03513048340237958,
+  "sigma": 0.0005340365106455909,
+  "deviation_in_sigma": -0.11283844980039831,
+  "ok": true
+ },
+ {
+  "test": "Q_xy = A/6 for a non-uniform sky distribution",
+  "value": 0.025825584681215395,
+  "expected": 0.025994933566589492,
+  "sigma": 0.0005149758469662284,
+  "deviation_in_sigma": -0.3288482098175032,
+  "ok": true
+ },
+ {
+  "test": "Q_xz = A/6 for a non-uniform sky distribution",
+  "value": 0.00889296702881343,
+  "expected": 0.009125128278880786,
+  "sigma": 0.000289490704718578,
+  "deviation_in_sigma": -0.8019644371415863,
+  "ok": true
+ },
+ {
+  "test": "Q_yz = A/6 for a non-uniform sky distribution",
+  "value": -0.020059130298240736,
+  "expected": -0.01997765079656025,
+  "sigma": 0.00028930816572112026,
+  "deviation_in_sigma": -0.28163567895635105,
+  "ok": true
+ },
+ {
+  "test": "separation distribution r^-1.0: Q = (rho/4) A with rho = 0.6667 (chi2 for 5 degrees of freedom, bound 30; 601837 pairs)",
+  "value": 7.622705859941635,
+  "expected": 5.0,
+  "tolerance": 25.0,
+  "ok": true
+ },
+ {
+  "test": "separation distribution r^-1.6: Q = (rho/4) A with rho = 0.7222 (chi2 for 5 degrees of freedom, bound 30; 1468362 pairs)",
+  "value": 3.2414814750577787,
+  "expected": 5.0,
+  "tolerance": 25.0,
+  "ok": true
+ },
+ {
+  "test": "separation distribution r^-3.0: Q = (rho/4) A with rho = 0.8000 (chi2 for 5 degrees of freedom, bound 30; 1874610 pairs)",
+  "value": 7.087047177065823,
+  "expected": 5.0,
+  "tolerance": 25.0,
+  "ok": true
+ },
+ {
+  "test": "discriminating power: r^-3 is incompatible with Q = A/6",
+  "value": 49.554797280889076,
+  "expected": 40.0,
+  "tolerance": 0.0,
+  "ok": true
+ },
+ {
+  "test": "scatter of Q_zz / formal error",
+  "value": 1.0166143534864216,
+  "expected": 1.0,
+  "sigma": 0.035355339059327376,
+  "deviation_in_sigma": 0.4699248806111627,
+  "ok": true
+ },
+ {
+  "test": "scatter of Q_xx-Q_yy / formal error",
+  "value": 0.9754301181120013,
+  "expected": 1.0,
+  "sigma": 0.035355339059327376,
+  "deviation_in_sigma": -0.6949412038382563,
+  "ok": true
+ },
+ {
+  "test": "mean of Q_zz for random angles",
+  "value": 0.00010148781448463157,
+  "expected": 0.0,
+  "sigma": 0.00013062203584157157,
+  "deviation_in_sigma": 0.7769578374029003,
+  "ok": true
+ },
+ {
+  "test": "dipole estimator",
+  "value": 0.400454273160125,
+  "expected": 0.4,
+  "sigma": 0.0019997708185309072,
+  "deviation_in_sigma": 0.22716261079291916,
+  "ok": true
+ },
+ {
+  "test": "error formula 2/sqrt(Sum c^2)",
+  "value": 0.0019997708185309072,
+  "expected": 0.001999770818530907,
+  "tolerance": 1e-12,
+  "ok": true
+ },
+ {
+  "test": "all angular momenta parallel to the axis: d = 3",
+  "value": 3.000998490837774,
+  "expected": 3.0,
+  "tolerance": 0.01,
+  "ok": true
+ },
+ {
+  "test": "cos i = 0.2",
+  "value": 0.38459376630683173,
+  "expected": 0.38461538461538464,
+  "sigma": 0.00019071994171787266,
+  "deviation_in_sigma": -0.1133510652225655,
+  "ok": true
+ },
+ {
+  "test": "cos i = 0.6",
+  "value": 0.8821977128731541,
+  "expected": 0.8823529411764707,
+  "sigma": 5.523252600393651e-05,
+  "deviation_in_sigma": -2.8104509162868623,
+  "ok": true
+ },
+ {
+  "test": "cos i = 0.95",
+  "value": 0.9986871825753824,
+  "expected": 0.9986859395532195,
+  "sigma": 6.568006997123856e-07,
+  "deviation_in_sigma": 1.892540862716925,
+  "ok": true
+ },
+ {
+  "test": "average over random orbit orientations = ln 2",
+  "value": 0.6931471805599037,
+  "expected": 0.6931471805599453,
+  "tolerance": 1e-09,
+  "ok": true
+ },
+ {
+  "test": "coupling to P2: integral f(mu) P2(mu) dmu = 3/2 - 2 ln 2",
+  "value": 0.11370563888019272,
+  "expected": 0.11370563888010943,
+  "tolerance": 1e-09,
+  "ok": true
+ },
+ {
+  "test": "toy model kappa=0.2: Q_zz = -kappa/12",
+  "value": -0.017970369344948223,
+  "expected": -0.016666666666666666,
+  "sigma": 0.0003226205945726709,
+  "deviation_in_sigma": -4.040977855144008,
+  "ok": true
+ },
+ {
+  "test": "toy model kappa=0.2: slope of sin^2(gamma) against P2(sin b) = kappa (3/2 - 2 ln 2)",
+  "value": 0.023355816973663034,
+  "expected": 0.022741127776021886,
+  "sigma": 0.00037873366844592927,
+  "deviation_in_sigma": 1.6230117595919664,
+  "ok": true
+ },
+ {
+  "test": "40 samples, Q_zz: mean deviation in standard errors",
+  "value": 0.1046433468028799,
+  "expected": 0.0,
+  "sigma": 0.15811388300841897,
+  "deviation_in_sigma": 0.6618226357599986,
+  "ok": true
+ },
+ {
+  "test": "40 samples, Q_zz: scatter of the deviations (expected 1)",
+  "value": 1.0103859401413327,
+  "expected": 1.0,
+  "sigma": 0.11322770341445956,
+  "deviation_in_sigma": 0.09172613970024522,
+  "ok": true
+ },
+ {
+  "test": "40 samples, slope: mean deviation in standard errors",
+  "value": -0.2552492965507639,
+  "expected": 0.0,
+  "sigma": 0.15811388300841897,
+  "deviation_in_sigma": -1.6143382965123487,
+  "ok": true
+ },
+ {
+  "test": "40 samples, slope: scatter of the deviations (expected 1)",
+  "value": 0.9531608912443036,
+  "expected": 1.0,
+  "sigma": 0.11322770341445956,
+  "deviation_in_sigma": -0.4136718077222336,
+  "ok": true
+ },
+ {
+  "test": "g_Ne from nu(g_Ne) g_Ne = g_e (bisection) against g_e^2/(1+g_e)",
+  "value": 1.1440664272890486,
+  "expected": 1.1440664272890484,
+  "tolerance": 1e-10,
+  "ok": true
+ },
+ {
+  "test": "g_Ne (value quoted in the paper)",
+  "value": 1.1440664272890486,
+  "expected": 1.14407,
+  "tolerance": 1e-05,
+  "ok": true
+ },
+ {
+  "test": "nu_e against (1+g_e)/g_e",
+  "value": 1.5602240896358543,
+  "expected": 1.5602240896358546,
+  "tolerance": 1e-10,
+  "ok": true
+ },
+ {
+  "test": "nu_e (value quoted in the paper)",
+  "value": 1.5602240896358543,
+  "expected": 1.56022,
+  "tolerance": 1e-05,
+  "ok": true
+ },
+ {
+  "test": "K_e = d ln nu / d ln y (numerical derivative) against -1/(2+g_e)",
+  "value": -0.2642007925773952,
+  "expected": -0.2642007926023778,
+  "tolerance": 1e-07,
+  "ok": true
+ },
+ {
+  "test": "K_e (value quoted in the paper)",
+  "value": -0.2642007925773952,
+  "expected": -0.2642,
+  "tolerance": 1e-05,
+  "ok": true
+ },
+ {
+  "test": "angle-averaged boost nu_e (1 + K_e/3)",
+  "value": 1.4228199426091417,
+  "expected": 1.42282,
+  "tolerance": 1e-05,
+  "ok": true
+ },
+ {
+  "test": "potential depth equator/axis = 1 + K_e/2",
+  "value": 0.8678996037113024,
+  "expected": 0.8679,
+  "tolerance": 1e-05,
+  "ok": true
+ },
+ {
+  "test": "linearised field equation at r = [1.3, 0.4, 0.9]",
+  "value": -0.008215667812727645,
+  "expected": -0.008215520065454895,
+  "tolerance": 2e-05,
+  "ok": true
+ },
+ {
+  "test": "linearised field equation at r = [0.2, -1.1, 2.0]",
+  "value": 0.04405818831987318,
+  "expected": 0.04405817268388068,
+  "tolerance": 2e-05,
+  "ok": true
+ },
+ {
+  "test": "linearised field equation at r = [2.5, 0.3, 0.1]",
+  "value": -0.02563920042941703,
+  "expected": -0.0256392571494784,
+  "tolerance": 2e-05,
+  "ok": true
+ },
+ {
+  "test": "MOND radius for 1 solar mass [AU]",
+  "value": 7029.748634537116,
+  "expected": 7029.0,
+  "tolerance": 2.0,
+  "ok": true
+ },
+ {
+  "test": "r_M for 1.2 solar masses [pc]",
+  "value": 0.03733406557117226,
+  "expected": 0.03733,
+  "tolerance": 2e-05,
+  "ok": true
+ },
+ {
+  "test": "v_M for 1.2 solar masses [km/s]",
+  "value": 0.3718078361071401,
+  "expected": 0.3718,
+  "tolerance": 0.0001,
+  "ok": true
+ },
+ {
+  "test": "t_M for 1.2 solar masses [yr]",
+  "value": 98182.32800422616,
+  "expected": 98170.0,
+  "tolerance": 30.0,
+  "ok": true
+ },
+ {
+  "test": "mass belonging to t_M = 1.0e5 yr [solar masses]",
+  "value": 1.2913618264804658,
+  "expected": 1.29,
+  "tolerance": 0.01,
+  "ok": true
+ },
+ {
+  "test": "circular velocity for 1 solar mass at 1 AU [km/s]",
+  "value": 29.78469279809363,
+  "expected": 29.7847,
+  "tolerance": 0.002,
+  "ok": true
+ },
+ {
+  "test": "conversion 1 mas/yr at 1 kpc [km/s]",
+  "value": 4.740470463533348,
+  "expected": 4.74047,
+  "tolerance": 0.0001,
+  "ok": true
+ },
+ {
+  "test": "median of v_p / sqrt(GM/s), Kepler orbits",
+  "value": 0.5542667785786657,
+  "expected": 0.555,
+  "tolerance": 0.004,
+  "ok": true
+ },
+ {
+  "test": "tidal acceleration for dr = [1. 0. 0.]",
+  "value": 0.00010001000017107668,
+  "expected": 0.0,
+  "tolerance": 0.0005,
+  "ok": true
+ },
+ {
+  "test": "tidal acceleration for dr = [0. 1. 0.]",
+  "value": 9.999999878202986e-05,
+  "expected": 0.0,
+  "tolerance": 0.0005,
+  "ok": true
+ },
+ {
+  "test": "tidal acceleration for dr = [0. 0. 1.]",
+  "value": 0.0,
+  "expected": 0.0,
+  "tolerance": 0.0005,
+  "ok": true
+ },
+ {
+  "test": "tidal acceleration for dr = [ 0.6 -0.3  0.5]",
+  "value": 1.305968583879406e-05,
+  "expected": 0.0,
+  "tolerance": 0.0005,
+  "ok": true
+ },
+ {
+  "test": "density belonging to the vertical period of 84 Myr: (2 pi/T)^2 / (4 pi G) [Msun/pc^3]",
+  "value": 0.09897703368582567,
+  "expected": 0.099,
+  "tolerance": 0.003,
+  "ok": true
+ },
+ {
+  "test": "impulse perpendicular to the path",
+  "value": 0.5833333320370369,
+  "expected": 0.5833333333333333,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "impulse along the path",
+  "value": -1.1102230246251565e-16,
+  "expected": 0.0,
+  "tolerance": 1e-09,
+  "ok": true
+ },
+ {
+  "test": "relative velocities: sqrt(2) * (35, 22, 17) km/s -> first component",
+  "value": 49.49747468305833,
+  "expected": 49.5,
+  "tolerance": 0.01,
+  "ok": true
+ },
+ {
+  "test": "mean relative velocity [km/s]",
+  "value": 57.17400876120041,
+  "expected": 57.2,
+  "tolerance": 0.15,
+  "ok": true
+ },
+ {
+  "test": "derivative of nu (numerical against closed form)",
+  "value": -0.6378879539026272,
+  "expected": -0.6378879538497859,
+  "tolerance": 1e-08,
+  "ok": true
+ },
+ {
+  "test": "gradient of the Newtonian field of two masses at [ 0.9  0.7 -0.5] (max. difference)",
+  "value": 3.3786203834651474e-09,
+  "expected": 0.0,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "div[nu(|g|) g] = nu' g_a g_b d_a g_b / |g| at [ 0.9  0.7 -0.5]",
+  "value": -0.10952638587441443,
+  "expected": -0.10952637800010993,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "gradient of the Newtonian field of two masses at [-1.2  0.3  0.8] (max. difference)",
+  "value": 2.7508668676290426e-09,
+  "expected": 0.0,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "div[nu(|g|) g] = nu' g_a g_b d_a g_b / |g| at [-1.2  0.3  0.8]",
+  "value": 0.10676026772210578,
+  "expected": 0.1067602710690828,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "gradient of the Newtonian field of two masses at [ 0.1 -0.9  1.5] (max. difference)",
+  "value": 2.130765341945562e-09,
+  "expected": 0.0,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "div[nu(|g|) g] = nu' g_a g_b d_a g_b / |g| at [ 0.1 -0.9  1.5]",
+  "value": -0.04327532251241495,
+  "expected": -0.04327532116389584,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "isolated mass: g_a g_b d_a g_b / |g| = 2 m^2 / r^5",
+  "value": 2.974950913309932,
+  "expected": 2.9749509133099314,
+  "tolerance": 1e-10,
+  "ok": true
+ },
+ {
+  "test": "null point for a unit mass [r_M]",
+  "value": 0.9349198469623885,
+  "expected": 0.935,
+  "tolerance": 0.001,
+  "ok": true
+ },
+ {
+  "test": "null point for each of two half masses [r_M]",
+  "value": 0.6610881636529942,
+  "expected": 0.661,
+  "tolerance": 0.001,
+  "ok": true
+ },
+ {
+  "test": "tidal acceleration of a Plummer sphere for dr = [1. 0. 0.]",
+  "value": 1.487921739950823e-09,
+  "expected": 0.0,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "tidal acceleration of a Plummer sphere for dr = [0. 1. 0.]",
+  "value": 1.6168033465800804e-09,
+  "expected": 0.0,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "tidal acceleration of a Plummer sphere for dr = [ 0.3 -0.5  0.8]",
+  "value": 1.585457732858343e-09,
+  "expected": 0.0,
+  "tolerance": 1e-06,
+  "ok": true
+ },
+ {
+  "test": "scale height of a Gaussian layer: Sigma / (sqrt(2 pi) rho_0) for 1.7 Msun/pc^2 and 0.0104 Msun/pc^3 [pc]",
+  "value": 65.21171891177266,
+  "expected": 65.2,
+  "tolerance": 0.3,
+  "ok": true
+ },
+ {
+  "test": "mean surface density within the projected half-mass radius of a Plummer sphere, 3e5 Msun, a_c = 18 pc [Msun/pc^2]",
+  "value": 147.36568804805125,
+  "expected": 147.0,
+  "tolerance": 1.0,
+  "ok": true
+ },
+ {
+  "test": "the same for 1e6 Msun, a_c = 33 pc [Msun/pc^2]",
+  "value": 146.14778979972024,
+  "expected": 146.0,
+  "tolerance": 1.0,
+  "ok": true
+ },
+ {
+  "test": "median vertical amplitude (sigma_z / nu_z) sqrt(2 ln 2) for sigma_z = 24/sqrt(2) km/s and a period of 84 Myr [pc]",
+  "value": 273.19755721554475,
+  "expected": 273.0,
+  "tolerance": 2.0,
+  "ok": true
+ },
+ {
+  "test": "orbital period at a = 10000 AU for 1.2 solar masses [Myr]",
+  "value": 0.9128709291752769,
+  "expected": 0.91,
+  "tolerance": 0.0182,
+  "ok": true
+ },
+ {
+  "test": "orbital period at a = 80000 AU for 1.2 solar masses [Myr]",
+  "value": 20.65591117977289,
+  "expected": 20.7,
+  "tolerance": 0.414,
+  "ok": true
+ },
+ {
+  "test": "ratio of the mean density of molecular gas to the density of the vertical tide",
+  "value": 0.10507488063354,
+  "expected": 0.105,
+  "tolerance": 0.005,
+  "ok": true
+ }
+]

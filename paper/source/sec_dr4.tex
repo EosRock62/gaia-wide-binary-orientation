@@ -1,0 +1,18 @@
+\section{Analysis plan for Gaia DR4}\label{sec:dr4}
+
+Gaia DR4, based on 66 months of observations, is planned for release on 2 December 2026. Its astrometric solution is a new reduction of almost twice as many observations as that of DR3 (34 months), and the smaller proper-motion errors will enlarge the samples of wide pairs with acceptable purity.
+We fix here, before the release, how both measurements will be repeated. The full text is the file \file{plans/gaia_dr4_analysis_plan_2026-11-23.md} of the supplementary package; its SHA-256 checksum is listed in Appendix~\ref{sec:sha}.
+
+\begin{enumerate}
+\item \textit{Sample.} The selection pipeline of Section~\ref{sec:independent} is applied unchanged to the DR4 source table (same query, same criteria 1 to 5, same shifted copy, same class grid and retention thresholds). The classes are re-evaluated on DR4 from pair counts alone.
+Unblinding requires that the comparison with a direct search and the injection test pass as specified.
+\item \textit{Alignment with the plane.} Primary quantity: the chance-corrected $Q_{zz}$ of the retained pairs with 10 to 80\,kAU. Rule: \emph{confirmed} if negative with at least 3 standard deviations and within 2.5 combined standard deviations of the DR3 value $\IndQ$;
+\emph{not confirmed} if below 2 standard deviations from zero and more than 2.5 combined standard deviations from that value; otherwise \emph{undecided}. The same rule, with the reference $-0.0104\pm0.0016$, is applied to the statistically independent subset of pairs that are contained
+neither in the DR3 sample of Section~\ref{sec:independent} nor in the discovery sample, provided it contains at least \num{20000} pairs. The control range 2 to 10\,kAU and the cross pairs are expected to be compatible with zero.
+\item \textit{External-field signature.} The amplitude $A_x$ is evaluated for the retained pairs with $0.1\le x<8$, with the template of Table~\ref{tab:template} and with the profile of the direct two-body solution ($\gamma=1$). The prediction is rejected if $A_x+3\sigma_A<0.5$; it would be supported
+if $A_x-3\sigma_A>0.5$ together with $A_y<0$ and $A_z<0$. $Q_{xx}-Q_{yy}$ is reported.
+\item \textit{Secondary quantities} (reported without decision): $Q_{zz}$ in the separation bins of Table~\ref{tab:indbins}; the regression \eqref{eq:reg}; the spin dipole $d_z$ of the pairs with 10 to 80\,kAU (noteworthy from 4 standard deviations);
+$Q_{zz}$ for pairs with and without a white-dwarf component.
+\end{enumerate}
+An addendum (\file{plans/gaia_dr4_addendum_optical_pairs_2026-11-23.md}) fixes that the null test with unrelated pairs of stars (Section~\ref{sec:optical}) is repeated on the DR4 star table with unchanged definitions, cells and decision rule.
+Any deviation from this plan that the DR4 data model makes necessary will be documented together with the results.

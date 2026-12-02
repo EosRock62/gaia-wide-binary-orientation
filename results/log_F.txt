@@ -1,0 +1,1 @@
+F_fossil: 518.7 s; status ok/collision/escaped: [5803, 331, 1866]

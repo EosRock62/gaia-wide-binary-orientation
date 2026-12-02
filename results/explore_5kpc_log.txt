@@ -1,0 +1,30 @@
+Trend with separation (all distances out to 5 kpc):
+   s   2.0-  3.5 kAU: N=  34154  Q_zz = -0.0032 ± 0.0033   Q_xx-Q_yy = +0.0105 ± 0.0064
+   s   3.5-  5.0 kAU: N=  41109  Q_zz = +0.0049 ± 0.0030   Q_xx-Q_yy = -0.0036 ± 0.0060
+   s   5.0-  7.0 kAU: N=  51949  Q_zz = +0.0021 ± 0.0026   Q_xx-Q_yy = +0.0042 ± 0.0055
+   s   7.0- 10.0 kAU: N=  61384  Q_zz = -0.0023 ± 0.0023   Q_xx-Q_yy = +0.0082 ± 0.0052
+   s  10.0- 14.0 kAU: N=  53627  Q_zz = -0.0072 ± 0.0025   Q_xx-Q_yy = -0.0153 ± 0.0056
+   s  14.0- 20.0 kAU: N=  41707  Q_zz = -0.0100 ± 0.0028   Q_xx-Q_yy = +0.0017 ± 0.0064
+   s  20.0- 28.0 kAU: N=  22218  Q_zz = -0.0145 ± 0.0039   Q_xx-Q_yy = +0.0117 ± 0.0085
+   s  28.0- 40.0 kAU: N=  11746  Q_zz = -0.0100 ± 0.0055   Q_xx-Q_yy = +0.0020 ± 0.0114
+   s  40.0- 60.0 kAU: N=   5569  Q_zz = -0.0221 ± 0.0082   Q_xx-Q_yy = -0.0037 ± 0.0162
+   s  60.0-100.0 kAU: N=   2126  Q_zz = -0.0024 ± 0.0130   Q_xx-Q_yy = +0.0255 ± 0.0264
+Total s 10-80 kAU: N=136422  Q_zz = -0.0100 ± 0.0016  (-6.4 sigma)   Q_xx-Q_yy = -0.0028 ± 0.0035
+   axis of the largest deviation: eigenvalue -0.0105 at (l,b) = (243, -80); chi2 against isotropy = 44.3 (5 degrees of freedom)
+by height above the plane (s 10-80 kAU):
+   |z|    0- 100 pc: N= 33266  Q_zz = -0.0107 ± 0.0027
+   |z|  100- 250 pc: N= 40088  Q_zz = -0.0087 ± 0.0027
+   |z|  250- 500 pc: N= 37192  Q_zz = -0.0068 ± 0.0033
+   |z|  500-1000 pc: N= 21789  Q_zz = -0.0213 ± 0.0053
+   |z| 1000-5000 pc: N=  4087  Q_zz = -0.0121 ± 0.0167
+by Galactic latitude (s 10-80 kAU):
+   |b|  0-10: N= 36679  Q_zz = -0.0086 ± 0.0025
+   |b| 10-25: N= 44616  Q_zz = -0.0096 ± 0.0025
+   |b| 25-45: N= 33717  Q_zz = -0.0142 ± 0.0037
+   |b| 45-90: N= 21410  Q_zz = -0.0131 ± 0.0101
+by chance-alignment probability (s 10-80 kAU):
+   R 0-0.001: N= 20982  Q_zz = -0.0068 ± 0.0047
+   R 0.001-0.01: N= 40101  Q_zz = -0.0109 ± 0.0029
+   R 0.01-0.1: N= 75339  Q_zz = -0.0100 ± 0.0020
+illustrative, |b|<30, s 10-80 kAU: fraction 'rather parallel to the plane' = 50.72 % ± 0.16 %  (chance: 50 %), N=92120
+illustrative, |b|<30, s 2-8 kAU (control): fraction 'rather parallel to the plane' = 49.74 % ± 0.16 %  (chance: 50 %), N=93191

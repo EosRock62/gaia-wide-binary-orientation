@@ -1,0 +1,6 @@
+== E_main: binaries 20000
+   fly-bys per binary (median): all 73523.0; remained bound 38237.0 (12541 binaries); collision 11618.5 (852); escaped 137236.0 (6607)
+   binaries that remained bound: median separation at the sampling times 3.771 r_M; mean b_max^2 0.9058 pc^2; fraction with b_max at the upper limit 0.0798
+== E_dens3: binaries 20000
+   fly-bys per binary (median): all 444235.0; remained bound 244568.5 (9662 binaries); collision 27186.0 (763); escaped 548726.0 (9575)
+   binaries that remained bound: median separation at the sampling times 5.203 r_M; mean b_max^2 1.6055 pc^2; fraction with b_max at the upper limit 0.2880

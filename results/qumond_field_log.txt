@@ -1,0 +1,40 @@
+[simple] g_e=1.785: g_Ne=1.14407, nu_e=1.56022, K_e=-0.26420
+  check of the asymptotic form (r -> large):
+   r=   10.0: R(axis)=1.5166 (expected 1.5602), R(equator)=1.3568 (expected 1.3541), T(mu=0.5)=-0.1816 (expected -0.2061)
+   r=   30.0: R(axis)=1.5447 (expected 1.5602), R(equator)=1.3544 (expected 1.3541), T(mu=0.5)=-0.1980 (expected -0.2061)
+   r=   99.7: R(axis)=1.5554 (expected 1.5602), R(equator)=1.3541 (expected 1.3541), T(mu=0.5)=-0.2037 (expected -0.2061)
+   r=  301.1: R(axis)=1.5586 (expected 1.5602), R(equator)=1.3541 (expected 1.3541), T(mu=0.5)=-0.2053 (expected -0.2061)
+  angle-averaged radial boost eta(r) = <R>:
+   r/r_M=  0.05: eta=1.0025  axis=1.0025  anti-axis=1.0025  equator=1.0025
+   r/r_M=  0.10: eta=1.0098  axis=1.0097  anti-axis=1.0096  equator=1.0099
+   r/r_M=  0.20: eta=1.0387  axis=1.0380  anti-axis=1.0365  equator=1.0395
+   r/r_M=  0.30: eta=1.0834  axis=1.0819  anti-axis=1.0752  equator=1.0855
+   r/r_M=  0.50: eta=1.2025  axis=1.2028  anti-axis=1.1676  equator=1.2077
+   r/r_M=  0.70: eta=1.3270  axis=1.3438  anti-axis=1.2580  equator=1.3296
+   r/r_M=  1.00: eta=1.4122  axis=1.3454  anti-axis=1.3660  equator=1.4311
+   r/r_M=  1.50: eta=1.4210  axis=1.3704  anti-axis=1.4782  equator=1.4410
+   r/r_M=  2.00: eta=1.4223  axis=1.4008  anti-axis=1.5359  equator=1.4152
+   r/r_M=  2.99: eta=1.4227  axis=1.4405  anti-axis=1.5835  equator=1.3842
+   r/r_M=  4.98: eta=1.4228  axis=1.4801  anti-axis=1.6012  equator=1.3652
+   r/r_M= 10.03: eta=1.4228  axis=1.5166  anti-axis=1.5935  equator=1.3568
+   r/r_M= 30.03: eta=1.4228  axis=1.5447  anti-axis=1.5746  equator=1.3544
+[mls] g_e=1.785: g_Ne=1.18362, nu_e=1.50809, K_e=-0.27639
+  check of the asymptotic form (r -> large):
+   r=   10.0: R(axis)=1.4646 (expected 1.5081), R(equator)=1.3023 (expected 1.2997), T(mu=0.5)=-0.1840 (expected -0.2084)
+   r=   30.0: R(axis)=1.4926 (expected 1.5081), R(equator)=1.3000 (expected 1.2997), T(mu=0.5)=-0.2003 (expected -0.2084)
+   r=   99.7: R(axis)=1.5033 (expected 1.5081), R(equator)=1.2997 (expected 1.2997), T(mu=0.5)=-0.2060 (expected -0.2084)
+   r=  301.1: R(axis)=1.5065 (expected 1.5081), R(equator)=1.2997 (expected 1.2997), T(mu=0.5)=-0.2076 (expected -0.2084)
+  angle-averaged radial boost eta(r) = <R>:
+   r/r_M=  0.05: eta=1.0000  axis=1.0000  anti-axis=1.0000  equator=1.0000
+   r/r_M=  0.10: eta=1.0000  axis=0.9998  anti-axis=0.9999  equator=1.0001
+   r/r_M=  0.20: eta=1.0069  axis=1.0056  anti-axis=1.0050  equator=1.0076
+   r/r_M=  0.30: eta=1.0373  axis=1.0353  anti-axis=1.0290  equator=1.0395
+   r/r_M=  0.50: eta=1.1515  axis=1.1535  anti-axis=1.1136  equator=1.1569
+   r/r_M=  0.70: eta=1.2781  axis=1.2992  anti-axis=1.2049  equator=1.2806
+   r/r_M=  1.00: eta=1.3589  axis=1.2906  anti-axis=1.3151  equator=1.3800
+   r/r_M=  1.50: eta=1.3674  axis=1.3178  anti-axis=1.4287  equator=1.3861
+   r/r_M=  2.00: eta=1.3686  axis=1.3484  anti-axis=1.4862  equator=1.3598
+   r/r_M=  2.99: eta=1.3690  axis=1.3882  anti-axis=1.5330  equator=1.3291
+   r/r_M=  4.98: eta=1.3691  axis=1.4280  anti-axis=1.5498  equator=1.3105
+   r/r_M= 10.03: eta=1.3692  axis=1.4646  anti-axis=1.5415  equator=1.3023
+   r/r_M= 30.03: eta=1.3692  axis=1.4926  anti-axis=1.5225  equator=1.3000

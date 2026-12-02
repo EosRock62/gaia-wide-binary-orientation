@@ -1,0 +1,78 @@
+\section{Independent selection from the Gaia DR3 source table}\label{sec:independent}
+
+The discovery and replication samples were both selected with the method of \citet{ElBadry2021}. To test whether the alignment with the plane depends on that method we selected wide pairs within 1\,kpc directly from the Gaia DR3
+source table with a different procedure. The plan (criteria, purity control, statistic, decision rule) was fixed before any orientation statistic of the new sample was computed; its text and checksum are part of the supplementary package.
+The new sample is drawn from the same Gaia astrometry and overlaps with the published catalogue. The test therefore addresses the selection procedure, not the underlying measurements.
+
+\subsection{Selection}
+
+\textit{Star table.} All \IndNDownload{} sources of \texttt{gaiadr3.gaia\_source} with $\varpi>1$\,mas, $\varpi/\sigma_\varpi>5$ and $G<19$ were downloaded from the ESA Gaia archive; \IndNStars{} remain after requiring $\mathrm{RUWE}<1.4$.
+
+\textit{Pair criteria.} All criteria are symmetric in the two stars and none depends on the position angle:
+\begin{enumerate}
+\item $2\le s<80$\,kAU with $s=\theta\,(1000\,\mathrm{pc})/(\bar\varpi/\mathrm{mas})$, and $\theta\ge8''$;
+\item parallax consistency, $|\varpi_1-\varpi_2|\le3\,(\sigma_1^2+\sigma_2^2)^{1/2}+\Delta\varpi_s$, where $\Delta\varpi_s=\bar\varpi^2\,(2s/\mathrm{pc})/1000$ (in mas) allows for a line-of-sight separation of up to $2s$;
+\item proper motions consistent with a bound orbit: with the two proper-motion vectors compared as three-dimensional tangent vectors projected onto the plane perpendicular to the mean direction, the velocity difference
+$\Delta v=4.74047\,|\Delta\bm\mu|/\bar\varpi$ and its uncertainty $\sigma_{\Delta v}$ must satisfy $\Delta v\le1.5\,v_c+2\sigma_{\Delta v}$ and $\sigma_{\Delta v}\le0.8$\,km\,s$^{-1}$, where $v_c=(GM/s)^{1/2}$ with the masses of Section~\ref{sec:data};
+\item environment: at most 30 stars within a projected radius of 5\,pc around the brighter component with consistent parallax (3$\sigma$) and a tangential velocity difference below 5\,km\,s$^{-1}$ (removes clusters and moving groups);
+\item multiplicity: pairs that share a star with another surviving pair are removed.
+\end{enumerate}
+The search uses a cell grid on the sphere with exact spherical geometry. It returns \IndNCand{} candidate pairs satisfying criteria 1 to 3, of which \IndNCandMult{} remain after criteria 4 and 5.
+
+\textit{Chance alignments.} A shifted copy of the star table is created by displacing each star along Galactic longitude (along its meridian for $|b|>80^\circ$) by an arc of $\max(0.5^\circ,\ 4\times80''\,\varpi/\mathrm{mas})$, which always exceeds the largest search radius of that star, so that a true
+companion cannot be recovered. The search between the original and the shifted table, with the same criteria, yields \IndNCross{} cross pairs (\IndNCrossMult{} after criteria 4 and 5); the expected number of chance alignments in the real list is one half of the number of cross pairs.
+
+\textit{Purity control.} Pairs are assigned to 75 classes defined by separation (2--5, 5--10, 10--20, 20--40, 40--80\,kAU), $\sigma_{\Delta v}$ (five bins between 0 and 0.8\,km\,s$^{-1}$) and Galactic latitude ($|b|<15^\circ$, $15$--$30^\circ$, $\ge30^\circ$).
+A class is retained if it contains at least 100 candidate pairs and its estimated chance fraction does not exceed 0.20 (Table~\ref{tab:indclasses} in Appendix~\ref{sec:indapp}). This step uses pair counts only. The list of retained classes was written to a file, and its checksum recorded, before the
+orientation measurement.
+
+\subsection{Validation before unblinding}
+
+Two conditions for unblinding were laid down in the plan. (i) On six sky patches, including both polar caps, the seam at $l=0$ and all stars with $\varpi>20$\,mas over the whole sky, a direct search over all combinations returns
+exactly the candidate lists of the grid search, for real and for cross pairs (\IndBruteReal{} and \IndBruteCross{} pairs in total). (ii) In an injection test \IndInjN{} synthetic companions with uniformly distributed position angles were added to the star table
+and the complete pipeline was run. All \IndInjOK{} injected pairs that satisfy criteria 1 to 3 by direct evaluation are returned by the search, and none that does not. After all filters and the class selection the recovered synthetic pairs with 10 to 80\,kAU give
+$Q_{zz}=\IndInjQ$ and $Q_{xx}-Q_{yy}=\IndInjDxy$ (\IndInjNWide{} pairs): within an uncertainty \IndInjFactor{} times smaller than the signal, the selection does not imprint an orientation.
+
+\subsection{Result}
+
+The pre-specified decision rule was the one of the replication (Section~\ref{sec:repl}), with the reference value $-0.0104\pm0.0016$ (weighted mean of discovery and replication). The primary quantity is $Q_{zz}$ of all retained pairs with 10 to 80\,kAU,
+corrected for the estimated chance fraction $f$ according to $Q_\mathrm{corr}=Q_\mathrm{obs}/(1-f)$. The result is
+\[
+Q_{zz}=\IndQ\qquad(\IndNMain\text{ pairs},\ f=\IndFMain),
+\]
+\IndQSig{} standard deviations from zero and \IndDist{} standard deviations from the reference value. \emph{The rule for `confirmed' is met.} Table~\ref{tab:indbins} and Fig.~\ref{fig:sep} show the dependence on separation, which agrees with that of the published catalogues:
+no signal below 10\,kAU ($Q_{zz}=\IndQCtrl$ for the \IndNCtrl{} pairs with 2 to 10\,kAU), and a signal above.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+separation $s$ (kAU) & pairs & chance fraction & $Q_{zz}$ & $Q_{xx}-Q_{yy}$ \\
+\midrule
+\tab{tab_ind_bins.tex}
+\bottomrule
+\end{tabular}
+\caption{Independently selected sample: orientation quadrupole by separation, corrected for chance alignments. Bold: the pre-specified primary range.}\label{tab:indbins}
+\end{table}
+
+The secondary quantities named in the plan are as follows.
+\begin{itemize}
+\item \textit{Chance pairs.} The cross pairs in the retained classes with 10 to 80\,kAU give $Q_{zz}=\IndCrossQ$ (\IndNCrossRet{} pairs); all cross pairs in that range, regardless of class, give $\IndCrossQAll$ (\IndNCrossAll{} pairs).
+Unrelated pairs that pass the same criteria show no alignment.
+\item \textit{Overlap.} Of the \IndNMain{} pairs, \IndNCommon{} are contained in the published catalogue with $R<0.1$; conversely, \IndNCatRecovered{} of the \IndNCatSample{} pairs of the discovery sample are recovered.
+The common pairs give $Q_{zz}=\IndQCommon$. The remaining \IndNNewOnly{} pairs, of which \IndNLowPurity{} are listed in the published catalogue with $R\ge0.1$ and \IndNUnlisted{} are not listed there at all, give $Q_{zz}=\IndQNewOnly$: the alignment is present, with the same amplitude, in pairs that are not part of the discovery sample.
+\item \textit{External-field signature.} $Q_{xx}-Q_{yy}=\IndDxy$ for the 10 to 80\,kAU sample, again compatible with zero and far from the QUMOND expectation of about $+0.05$ at these separations.
+\end{itemize}
+Exploratory splits of the new sample are listed in Table~\ref{tab:indsplits}; the alignment is present in both hemispheres and for well and less well measured relative velocities.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrr@{\qquad}lrr@{}}
+\toprule
+Sub-sample & pairs & $Q_{zz}$ & Sub-sample & pairs & $Q_{zz}$ \\
+\midrule
+\tab{tab_ind_splits.tex}
+\bottomrule
+\end{tabular}
+\caption{Independently selected sample, 10 to 80\,kAU: exploratory splits (observed values, not corrected for chance alignments).}\label{tab:indsplits}
+\end{table}

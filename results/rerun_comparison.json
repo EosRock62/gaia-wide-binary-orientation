@@ -1,0 +1,65 @@
+{
+ "description": "second complete execution of the simulations with the documented seeds, compared with the first execution array by array (stored orbit points, counts, final states, initial values)",
+ "runs": {
+  "A_newton": {
+   "orbits": 150000,
+   "arrays": 6,
+   "identical": true
+  },
+  "A_simple_fq0": {
+   "orbits": 150000,
+   "arrays": 6,
+   "identical": true
+  },
+  "A_simple_fq1": {
+   "orbits": 150000,
+   "arrays": 6,
+   "identical": true
+  },
+  "A_mls_fq0": {
+   "orbits": 150000,
+   "arrays": 6,
+   "identical": true
+  },
+  "A_simple_fq0_e13": {
+   "orbits": 150000,
+   "arrays": 6,
+   "identical": true
+  },
+  "A_simple_fq025": {
+   "orbits": 150000,
+   "arrays": 6,
+   "identical": true
+  },
+  "B_simple_fq0": {
+   "orbits": 12000,
+   "arrays": 6,
+   "identical": true
+  },
+  "T_newton": {
+   "orbits": 12000,
+   "arrays": 6,
+   "identical": true
+  },
+  "T_newton_big": {
+   "orbits": 36000,
+   "arrays": 6,
+   "identical": true
+  },
+  "E_main": {
+   "orbits": 20000,
+   "arrays": 7,
+   "identical": true
+  },
+  "E_dens3": {
+   "orbits": 20000,
+   "arrays": 7,
+   "identical": true
+  },
+  "F_fossil": {
+   "orbits": 8000,
+   "arrays": 6,
+   "identical": true
+  }
+ }
+}

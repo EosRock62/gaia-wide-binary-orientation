@@ -1,0 +1,94 @@
+\section{Simulation runs}\label{sec:runs}
+
+Table~\ref{tab:runs} lists the parameters of every orbit calculation. Runs~A use a field axis fixed in space and supply the prediction of Section~\ref{sec:template}; run~B uses a co-rotating field axis.
+Runs~T contain only the Galactic tidal field, runs~E in addition the stellar fly-bys, runs~G also molecular clouds (Section~\ref{sec:clouds}), and run~F the start in the plane (Section~\ref{sec:fossil}).
+The complete command lines are contained in \file{reproduce/run_simulations.sh}.
+
+\begin{table}[H]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrcccrl@{}}
+\toprule
+Run & force law & orbits & $a/r_M$ & $\alpha_e$ & time & seed & survived / too close / escaped \\
+\midrule
+\tab{tab_runs.tex}
+\bottomrule
+\end{tabular}
+\caption{All simulation runs. $a$: range of orbit sizes; $\alpha_e$: exponent of the eccentricity distribution; time: analysed interval in Gyr (runs A: 40 orbits after the burn-in time);
+seed: seed of the random-number generator. `Too close': separation below $2\times10^{-4}\,r_M$; `escaped': separation above 900 (runs A, B, T) or 2700\,$r_M$ (runs E, F, G). The time unit is $t_M=10^5$\,yr in runs B and T and \num{98170}\,yr in runs E, F and G.}\label{tab:runs}
+\end{table}
+
+\section{Field tables}\label{sec:fieldtab}
+
+Table~\ref{tab:eta} gives excerpts of the field solution of Section~\ref{sec:pointmass}, Table~\ref{tab:conv} the convergence test of Section~\ref{sec:fieldchecks}.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}rcccc@{}}
+\toprule
+$r/r_M$ & mean over directions & towards the centre & away from the centre & perpendicular to the axis \\
+\midrule
+\tab{tab_eta.tex}
+\bottomrule
+\end{tabular}
+\caption{Radial attraction relative to the Newtonian value, $R(r,\mu)$, for the simple interpolating function (test particle).}\label{tab:eta}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$r/r_M$ & $\mu$ & $R$ & $T$ & largest change on refinement \\
+\midrule
+\tab{tab_convergence.tex}
+\bottomrule
+\end{tabular}
+\caption{Convergence of the field solution: largest change of $R$ or $T$ on doubling $l_\mathrm{max}$, the number of angular nodes or the number of radial points.}\label{tab:conv}
+\end{table}
+
+\section{Independent selection: classes}\label{sec:indapp}
+
+\begin{table}[H]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+ & & \multicolumn{5}{c}{$\sigma_{\Delta v}$ (km\,s$^{-1}$)} \\
+\cmidrule(lr){3-7}
+$s$ (kAU) & $|b|$ & 0--0.05 & 0.05--0.1 & 0.1--0.2 & 0.2--0.4 & 0.4--0.8 \\
+\midrule
+\tab{tab_ind_classes.tex}
+\bottomrule
+\end{tabular}
+\caption{Independent selection: number of candidate pairs after criteria 1 to 5 and estimated chance fraction (in parentheses) per class. Classes printed in italics exceed the threshold of 0.20 and are not used.}\label{tab:indclasses}
+\end{table}
+
+\section{Verification}\label{sec:verification}
+
+The following checks are part of the supplementary package and can be repeated with the scripts in \file{reproduce/}.
+\begin{enumerate}
+\item \textit{Reproduction from the public catalogues.} Starting from the downloaded catalogue files (checksums as given at Zenodo), the complete data analysis is recomputed in an empty directory; all result files are reproduced number by number.
+\item \textit{Independent reanalysis.} An independently written program recomputes the main numbers directly from the raw catalogues: position angles by spherical trigonometry instead of vectors, the quadrupole fit with explicitly written trigonometric functions,
+and, for the second catalogue, the coordinate transformation of the Astropy library instead of our rotation matrix. \SecondOk{} of \SecondN{} comparisons agree; the largest deviation in a value of $Q_{zz}$ is \SecondMaxQ{} and in an amplitude \SecondMaxA.
+\item \textit{Formula checks.} Every formula of Section~\ref{sec:method}, the parameters and the asymptotic form of Section~\ref{sec:prediction}, the source term of the two-body solver, the tidal tensors of the Galaxy and of the cloud model, the kick formula and the units were checked with random samples or by direct calculation, without relying on the analysis code;
+where appropriate the analysis code was also tested on artificial data with known answer. \FormulaOk{} of \FormulaN{} checks pass.
+\item \textit{Field and orbits.} The field tables are recomputed and compared with the stored ones, and the first 120 orbits of each of \SimRuns{} simulation runs are re-integrated with the documented parameters: \SimSame{} of \SimOrbits{} orbits agree within the storage precision (largest deviation \SimMaxDev).
+\item \textit{Complete re-run of the simulations.} The \RerunN{} runs on which the prediction and the pre-specified model comparison rest (all runs of Table~\ref{tab:runs} except \texttt{A\_simple\_2b}, \texttt{E\_main\_b} and the runs~G, which were added later) were executed a second time in full with the documented seeds. The stored outputs of the second execution are identical to those of the first, array by array, for all \RerunOrbits{} orbits (\RerunIdentical{} of \RerunN{} runs).
+\item \textit{Optical pairs.} The validation steps of Section~\ref{sec:optical}, the complete null test and the exploratory analyses of Section~\ref{sec:close} are repeated by \file{reproduce/run_optical_pairs.sh}. The accumulated normal equations of all optical pairs are part of the package, so that the pre-specified results of that section can also be recomputed without the star table (\file{reproduce/analyse_optical_pairs.sh}).
+\item \textit{Numbers in this paper.} All measured numbers and tables are generated from the result files by a script (\file{paper/source/make_numbers.py}); only settings taken from the plans and physical constants are typed.
+\end{enumerate}
+
+\section{Checksums of the analysis plans}\label{sec:sha}
+
+Table~\ref{tab:sha} lists the SHA-256 checksums of the plan documents. The first four were written in German on 22 November 2026; the package contains English translations, and the checksums refer to the German originals, which are kept by the author. The remaining ones were written in English on 23 November 2026 and are included as fixed.
+The analysis scripts that were frozen together with the plans are published here with English comments and messages and with location-independent paths; their numerical output is identical to that of the frozen versions.
+
+\begin{table}[H]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+File & SHA-256 \\
+\midrule
+\tab{tab_sha_plans.tex}
+\bottomrule
+\end{tabular}
+\caption{Checksums of the analysis plans. $^\ast$: checksum of the German original of the translated plan.}\label{tab:sha}
+\end{table}

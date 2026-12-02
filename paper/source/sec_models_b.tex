@@ -1,0 +1,31 @@
+
+\subsection{Encounters with molecular clouds}\label{sec:clouds}
+
+Giant molecular clouds perturb wide binaries in addition to stars \citep{Weinberg1987,JiangTremaine2010}. Unlike stars they are confined to a thin layer, so that their action is intrinsically anisotropic, and their passages last
+$10^6$ to $10^7$\,yr, which is comparable to the orbital periods of binaries with separations of 10 to 80\,kAU (1 to 20\,Myr) and much longer than those of closer pairs. The impulse approximation is therefore not applicable; closer pairs respond adiabatically.
+
+\textit{Model.} Clouds are Plummer spheres of mass $M_c$ and scale radius $a_c$ with number surface density $\Sigma_c/M_c$ and a Gaussian distribution of heights with dispersion $h_c$.
+The binary oscillates vertically, $z_b(t)=Z\sin(\nu_zt+\phi_z)$, with amplitudes $Z$ drawn for an isothermal population of velocity dispersion 17\,km\,s$^{-1}$ (median \CloudZmed\,pc).
+Each cloud passes on a straight horizontal path with the relative velocity $v_h$ of the binary with respect to the gas, drawn flux-weighted from the in-plane velocity ellipsoid (35, 22)\,km\,s$^{-1}$, at a horizontal impact parameter uniform within $\pm b_\mathrm{max}$.
+With $\bm R(t)$ the position of the cloud relative to the binary and $D^2=|\bm R|^2+a_c^2$, the separation vector experiences the additional acceleration
+\begin{equation}
+\bm a_\mathrm{cloud}=-GM_c\left[\frac{\bm r}{D^3}-\frac{3\,\bm R\,(\bm R\cdot\bm r)}{D^5}\right],
+\end{equation}
+which is integrated directly together with the Galactic tide \eqref{eq:tide} and the stellar fly-bys. All other settings equal those of the standard model, so that the two can be compared directly.
+
+\textit{Parameters.} We adopt a local surface density of molecular gas $\Sigma_c=1.7\,\Msun\,\mathrm{pc}^{-2}$ and a mid-plane density of $0.0104\,\Msun\,\mathrm{pc}^{-3}$ \citep{McKee2015}, which correspond to $h_c=65$\,pc, and place all of this gas in clouds of
+$M_c=3\times10^5\,\Msun$ with $a_c=18$\,pc (a mean surface density of about $150\,\Msun\,\mathrm{pc}^{-2}$ within the projected half-mass radius, cf.\ \citealt{Solomon1987,HeyerDame2015}); $b_\mathrm{max}=200$\,pc.
+A second run places the same gas in clouds of $10^6\,\Msun$ ($a_c=33$\,pc, $b_\mathrm{max}=250$\,pc). Since most of the molecular mass resides in the most massive clouds but local clouds are less massive than those of the inner Galaxy, and since the model
+neglects substructure within clouds, which strengthens their effect \citep{Weinberg1987}, the two runs should bracket the uncertainty roughly. The mean compression exerted by the cloud layer is part of the smooth vertical tide and small compared with it.
+
+\textit{Result.} A binary experiences a median of \CloudPassages{} cloud passages within $b_\mathrm{max}$ in 5\,Gyr, with a median closest approach of \CloudDmin\,pc. The clouds raise the fraction of binaries that escape within 5\,Gyr from \FracStdABEsc{} to \FracCloudEsc\ per cent,
+in line with the classical result that at these separations clouds are less important for disruption than stars but not negligible \citep{Weinberg1987,Hamilton2024}. Two runs that differ only in the seed give $Q_{zz}=\QModCloudA$ and $\QModCloudB$ for $x=2.5$ to 8, and together
+\[
+Q_{zz}=\QModCloud\quad(x=2.5\text{ to }8),
+\]
+compared with $\QModStdAB$ for the two runs without clouds and $\QMeasWide$ measured (Table~\ref{tab:model}, Fig.~\ref{fig:model}). The difference between the models with and without clouds, $\CloudExcess$, is not significant.
+The run with massive clouds gives $\QModCloudUp$. In-plane isotropy is preserved ($Q_{xx}-Q_{yy}=\ModCloudDxy$).
+
+The model with clouds thus reaches \ModCloudFraction\ per cent of the measured value (\ModCloudUpFraction\ per cent with massive clouds). Its distances from the measurement are \ModCloudDistA{} and \ModCloudDistB{} standard deviations in the two ranges of the pre-specified rule
+and \ModCloudDistAll{} for 2.5 to 8. That rule was written for the model without clouds and for a single run; the cloud model was added afterwards and has free parameters, so that this comparison is exploratory.
+We conclude that molecular clouds with realistic parameters do not close the gap: they change the predicted alignment by less than the statistical uncertainty of the calculation.

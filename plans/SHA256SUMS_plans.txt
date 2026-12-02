@@ -1,0 +1,12 @@
+# SHA-256 checksums of the analysis plans.
+# The first four lines give the checksums of the German originals of the plans of 22 November 2026 (kept by the author;
+# this directory contains their English translations).  The plans of 23 November 2026 are included as fixed and can be
+# verified with:  sha256sum -c --ignore-missing SHA256SUMS_plans.txt
+b1b203e3f401604d316b322784dddad4b8d0802150622a2a7068a113b6e16e5b  Analyseplan_Orientierungstest_2026-11-22.md
+73e09b787355e4490e25116c3ff454c6e7f00b1a401fc193e4892cdf46009fdd  Zusatzplan_Drehsinn_Bahnebenen_2026-11-22.md
+d3ba585d1a46a4b4184e9b8963506779fcbae8f2e3a14c3e34ffd823d9f60cb0  Replikationsplan_jenseits_1kpc_2026-11-22.md
+621e0e95342ea69ad537e608852b8a051374120f1384e7f9e35403351260a0a6  Zusatz_Gegenprobe_andere_Suchmethode_2026-11-22.md
+a86a1b95e7137d2f58e84c7ac97c7c4415bd8167f1ff948c30fc1a875920f9ee  independent_selection_plan_2026-11-23.md
+1a7c7dbe483d69d68686c1b8c43f8143a525b99e95eb50645ef56c8b163b269a  gaia_dr4_analysis_plan_2026-11-23.md
+20dd0d7f7ab6220f4913e0b8e342fbf6afc226d254197cbb25f0c9ba2c98ee3d  optical_pairs_null_test_plan_2026-11-23.md
+ef966a12d4a5c81eae577e1f73736e1dcbbc0e302b6066901684b2e37d1a5930  gaia_dr4_addendum_optical_pairs_2026-11-23.md

@@ -1,0 +1,4 @@
+9644d53f056758fb2ab1d3d04a45e25d  all_columns_catalog.fits.gz
+dd34343c5a3947f5db0fbb79b85f4622  all_columns_catalog_shift.fits.gz
+2359077f0049cbafbd459ebead6a028e  wide_binaries_5kpc_clean.fits.gz
+f6f51ed4031f78770fca7e69be3fc3a1  CleanedWB_EDR3_Prlx300pc_Gmag20_20230111_Size73087_ZenodoSample.csv

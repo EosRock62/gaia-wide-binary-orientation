@@ -1,0 +1,7 @@
+A_newton: 361.8 s; status ok/collision/escaped: [150000, 0, 0]  |dE| median/99%: 7.543131358673062e-08 9.876932417904383e-06
+A_simple_fq0: 357.3 s; status ok/collision/escaped: [149690, 310, 0]  |dE| median/99%: 1.393568758571785e-06 0.0006002650366317565
+A_simple_fq1: 359.7 s; status ok/collision/escaped: [149424, 576, 0]  |dE| median/99%: 1.6807506311061311e-06 0.00078303176531413
+A_mls_fq0: 361.5 s; status ok/collision/escaped: [149516, 484, 0]  |dE| median/99%: 1.4671375854084196e-06 0.0005893116085598001
+A_simple_fq0_e13: 402.3 s; status ok/collision/escaped: [149641, 359, 0]  |dE| median/99%: 1.5572657053286502e-06 0.0006610678743738094
+A_simple_fq025: 604.0 s; status ok/collision/escaped: [149684, 316, 0]  |dE| median/99%: 1.467256588806018e-06 0.0006251667921422962
+A_simple_2b: 659.1 s; status ok/collision/escaped: [149618, 382, 0]  |dE| median/99%: 0.004542512487499895 0.12826244962485517

@@ -1,0 +1,83 @@
+\section{The external-field test}\label{sec:mondtest}
+
+\subsection{Result}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}crrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{measured $\langle X\rangle\times10^3$ along the axis towards} & MOND \\
+\cmidrule(lr){3-5}
+$x=s/r_M$ & pairs & Galactic centre ($x$) & rotation ($y$) & north pole ($z$) & $\langle X_x\rangle\times10^3$ \\
+\midrule
+\tab{tab_main_bins.tex}
+\bottomrule
+\end{tabular}
+\caption{Main sample S1: mean of the statistic per separation bin with errors from Proposition~\ref{prop:X}. Newtonian gravity predicts zero everywhere. The last column is the pre-specified template.}\label{tab:main}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig_maintest.pdf}
+\caption{The external-field test: measured alignment with the direction of the Galactic centre (points with error bars) against the predictions. The band shows the range of all computed variants (Table~\ref{tab:var}).}\label{fig:main}
+\end{figure}
+
+The amplitudes according to \eqref{eq:A}, with the bootstrap error in parentheses, are
+\[
+A_x=\Ax\ (\AxBoot),\qquad A_y=\Ay\ (\AyBoot),\qquad A_z=\Az\ (\AzBoot).
+\]
+The pre-specified rule was: the prediction is rejected if $A_x+3\sigma_A<0.5$. Measured: $A_x+3\sigma_A=\AxPlusThree$. \emph{The prediction is rejected according to this rule.}
+The distance from the template ($A=1$) is \AxSigOne{} standard deviations, from the smallest computed variant ($A=\VarMin$) \AxSigMin.
+If the profile of the orbit run with the direct two-body solution is used in place of the pre-specified template (not pre-specified; Section~\ref{sec:template}), the amplitude is
+$A_x=\AxTwoBody$ for $\gamma=1$ and $\AxTwoBodySteep$ for $\gamma=2.5$, i.e.\ \AxTwoBodySig{} and \AxTwoBodySteepSig{} standard deviations below that prediction.
+
+$A_x$ itself lies \AxSigZero{} standard deviations above zero. This is not a remnant of the MOND signal but a consequence of the alignment with the plane described in Section~\ref{sec:plane}:
+MOND requires $A_x>0$ together with $A_y<0$ and $A_z<0$; measured are $A_x$ and $A_y$ equal and positive, and $A_z$ negative. Exactly this pattern is produced by a distribution that is rotationally symmetric about the axis
+perpendicular to the plane. The free quadrupole fit (weighted with the template, $x\ge0.6$) separates the two:
+\[
+Q_{xx}-Q_{yy}=\WDxy\quad(\text{MOND: }+0.060;\ \text{distance }\WDxySig\,\sigma),\qquad Q_{zz}=\WQzz .
+\]
+Against the smallest variant ($+0.060\times\VarMin$) the distance is still \WDxySigMin{} standard deviations. The individual components are
+$Q_{xx}=\WQxx$, $Q_{yy}=\WQyy$, $Q_{xy}=\WQxy$, $Q_{xz}=\WQxz$, $Q_{yz}=\WQyz$; $\chi^2=\WChi$ for five degrees of freedom.
+
+\subsection{Control tests}\label{sec:controls}
+
+All controls were laid down in the analysis plan.
+\begin{itemize}
+\item \textit{C1, chance pairs} (\NCone{} pairs from the catalogue with displaced positions, same analysis): $A_x=\Conex$, $A_y=\Coney$, $A_z=\Conez$. No signal, as required.
+\item \textit{C2, close pairs} ($x<0.6$, $\theta\ge8''$, \NCtwo{} pairs; zero for Newtonian gravity and, according to the template, for MOND; the computed variants give at most $\langle X_x\rangle\times10^3\approx4$ there, Fig.~\ref{fig:template}): $\langle X\rangle\times10^3=\Ctwox$, $\Ctwoy$, $\Ctwoz$ for the three axes. Compatible with zero; the largest deviation is \CtwoMaxSig{} standard deviations.
+\item \textit{C2b, close pairs without the angular cut} (\NCtwob{} pairs): $\Ctwobx$, $\Ctwoby$, $\Ctwobz$. Below $8''$ there is thus a small but clearly measurable orientation effect in the Gaia data, which justifies the cut.
+\item \textit{C3, close pairs reweighted to the angular-separation distribution of the wide pairs} (effective number \NCthree): $\Cthreex$, $\Cthreey$, $\Cthreez$. Small sample; largest deviation \CthreeMaxSig{} standard deviations.
+\item \textit{C4, other axes.} Over \CfourN{} independent directions on the sky the amplitude scatters with \CfourStd{} (range \CfourMin{} to \CfourMax); \CfourFrac\ per cent of the directions give a larger amplitude than the direction of the Galactic centre,
+which is therefore not distinguished. North celestial pole: $\CfourCel$; ecliptic pole (scanning pattern of Gaia): $\CfourEcl$.
+\item \textit{C5, sub-samples} (Table~\ref{tab:cfive}): $A_x$ between \CfiveMin{} and \CfiveMax; in every sub-sample $A_x$ lies at least \CfiveMinDist{} standard deviations below the smallest variant.
+\item \textit{Injection test} (after unblinding): with the real sky positions and separations but random position angles the analysis returns $A_x=\InjZero$. If the MOND signal is injected artificially it returns $A_x=\InjOne$ (for $A=0.5$: $\InjHalf$).
+The analysis would have found the predicted signal in this sample.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrr@{\qquad}lrr@{}}
+\toprule
+Sub-sample & pairs & $A_x$ & Sub-sample & pairs & $A_x$ \\
+\midrule
+\tab{tab_cfive.tex}
+\bottomrule
+\end{tabular}
+\caption{Control C5: amplitude towards the Galactic centre in sub-samples.}\label{tab:cfive}
+\end{table}
+
+\subsection{Secondary test with velocities}
+
+MOND predicts in addition that aligned pairs move faster: the slope $b$ of $\ln\tilde v$ against $X_x$ is 0.05 to 0.09 for $x\ge1.5$, depending on the separation bin (Table~\ref{tab:orbits}), and zero for Newtonian gravity.
+In the pre-specified quality sample (distance below 300\,pc, RUWE below 1.4, velocity error below 30 per cent, $\tilde v<3$; \VN{} pairs with $x\ge1.5$) we find $b=\VSlope$.
+As noted in the plan, this test has little discriminating power and does not count towards the decision; it does not contradict it.
+
+\subsection{Scope of the result}
+
+Tested is the prediction of the field theories QUMOND and AQUAL with the two common interpolating functions and the local external field. Not tested are formulations of MOND without this anisotropy
+(for instance modified-inertia versions).
+Contamination of the sample (chance pairs, unbound pairs) dilutes a signal but does not remove it: even if half of the pairs were not binaries, the expectation would be $A\ge0.45$, and the measurement $\Ax$ would
+remain more than four standard deviations below it.
+The direction of the external field is approximated by the direction of the Galactic centre as seen from the Sun; within 1\,kpc the error is at most $7^\circ$, which reduces the amplitude by less than 3 per cent.
+The result is in line with the studies that find Newtonian gravity confirmed from velocities \citep{PittordisSutherland2023,Banik2024,Pittordis2025,Makarov2025}; it rests on an observable that is independent of them.

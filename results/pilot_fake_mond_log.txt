@@ -1,0 +1,50 @@
+
+--- MAIN SAMPLE S1 (R<0.1, theta>=8", 0.1<=x<8): N = 29808 ---
+  x bin        N       <X_x> (GC)          <X_y> (rotation)     <X_z> (north pole)  QUMOND expectation <X_x>
+  0.1-0.3      694  -0.00101 ± 0.00977  +0.00002 ± 0.00975  +0.00099 ± 0.00987    +0.00000
+  0.3-0.6     3053  +0.01174 ± 0.00468  -0.00177 ± 0.00463  -0.00996 ± 0.00470    +0.00000
+  0.6-1.0     6813  +0.00698 ± 0.00314  -0.00612 ± 0.00313  -0.00086 ± 0.00311    +0.00282
+  1.0-1.5     6771  +0.01112 ± 0.00314  -0.00353 ± 0.00312  -0.00759 ± 0.00315    +0.00781
+  1.5-2.5     6120  +0.01981 ± 0.00329  -0.00857 ± 0.00331  -0.01124 ± 0.00331    +0.01277
+  2.5-4.0     3487  +0.01918 ± 0.00438  -0.00599 ± 0.00437  -0.01319 ± 0.00436    +0.01503
+  4.0-8.0     2870  +0.02209 ± 0.00484  -0.00857 ± 0.00480  -0.01352 ± 0.00483    +0.01619
+  Amplitudes (S1; A = 1: QUMOND minimum prediction, A = 0: Newton):
+    axis x (Galactic centre)     : A = +1.434 ± 0.148 (bootstrap ± 0.156)  -> +9.7 sigma from 0, +2.9 sigma from QUMOND
+    axis y (rotation)            : A = -0.568 ± 0.148 (bootstrap ± 0.151)  -> -3.8 sigma from 0, -0.5 sigma from QUMOND
+    axis z (north Galactic pole) : A = -0.869 ± 0.148 (bootstrap ± 0.147)  -> -5.9 sigma from 0, -2.5 sigma from QUMOND
+  Free quadrupole fit (x>=0.6, weight = template): QUMOND expects Q_xx=+0.040, Q_yy=-0.020, others 0
+    Q_xx, Q_yy, Q_xy, Q_xz, Q_yz = +0.0575±0.0059, -0.0227±0.0059, -0.0058±0.0051, -0.0000±0.0051, +0.0142±0.0051
+    eigenvalues [-0.0442 -0.0137  0.0579], principal axis (l,b) = (175.8, 0.7), chi2 against isotropy = 103.9 for 5 degrees of freedom
+
+================ CONTROL TESTS ================
+C2 close pairs (x<0.6, theta>=8"): N=3747: +0.00937 ± 0.00422  -0.00144 ± 0.00419  -0.00793 ± 0.00424
+C2b close pairs without angular cut: N=168275: +0.00306 ± 0.00063  -0.00289 ± 0.00063  -0.00017 ± 0.00063
+C3 control with the angular-separation distribution of the signal sample (x<0.6 reweighted, N_eff=159): +0.05777 ± 0.02114  -0.03601 ± 0.01912  -0.02176 ± 0.02089
+C5 sub-samples (amplitude A_x, axis towards the Galactic centre):
+    R<0.01                 N=      0  A_x = +nan ± nan
+    d<500 pc               N=   7479  A_x = +1.316 ± 0.412
+    d<300 pc               N=   2463  A_x = +2.104 ± 0.863
+    d>=500 pc              N=  22329  A_x = +1.452 ± 0.159
+    |b|>=30                N=  14906  A_x = +1.331 ± 0.187
+    |b|<30                 N=  14902  A_x = +1.608 ± 0.242
+    b>0                    N=  14882  A_x = +1.422 ± 0.210
+    b<0                    N=  14926  A_x = +1.447 ± 0.209
+    l<180                  N=  14971  A_x = +1.537 ± 0.209
+    l>=180                 N=  14837  A_x = +1.330 ± 0.211
+    |ecl. latitude|<30     N=   9823  A_x = +1.389 ± 0.258
+    |ecl. latitude|>=30    N=  19985  A_x = +1.457 ± 0.181
+    MS+MS only             N=  29808  A_x = +1.434 ± 0.148
+    Sigma18 < median       N=  14904  A_x = +0.973 ± 0.210
+    total mass < 1.2       N=  10678  A_x = +1.375 ± 0.229
+    total mass >= 1.2      N=  19130  A_x = +1.478 ± 0.195
+    theta >= 20"           N=  10608  A_x = +1.316 ± 0.180
+    no angular cut         N= 202357  A_x = +1.432 ± 0.147
+C4 axis scan (104 independent directions): scatter of the amplitudes = 0.687, min = -1.064, max = +1.417; fraction of axes with a larger amplitude than the GC axis: 0.00
+    axis north celestial pole (equatorial): A = +0.178 ± 0.149
+    axis north ecliptic pole           : A = -0.300 ± 0.148
+C1 not possible: [Errno 2] No such file or directory: '<dir>/no_chance_pair_catalogue.npz'
+
+================ SECONDARY TEST: VELOCITY ================
+  x 0.1-0.6: N=  1558, median vtilde = 0.611, slope b = +0.073 ± 0.057
+  x 0.6-1.5: N=   550, median vtilde = 0.703, slope b = +0.058 ± 0.090
+  x 1.5-8.0: N=   355, median vtilde = 0.714, slope b = +0.160 ± 0.117

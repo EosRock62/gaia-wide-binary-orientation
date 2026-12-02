@@ -1,0 +1,53 @@
+\section{Discussion}\label{sec:discussion}
+
+\subsection{What is established}
+
+\begin{enumerate}
+\item For projected separations of 10 to 80\,kAU, $Q_{zz}$ has the same negative value in three samples: the discovery sample within 1\,kpc, the replication sample beyond 1\,kpc, which shares no star with it, and the sample selected independently from the Gaia DR3
+source table, including its \IndNNewOnly{} pairs that are not part of the discovery sample. The second and third measurements were pre-specified. Chance pairs, closer pairs, other axes, randomly rotated separation vectors, injected
+isotropic pairs and, in a third pre-specified test, pairs of unrelated stars with the angular separations of the binaries show nothing.
+\item The separation vectors of wide binaries show no preferred orientation towards the Galactic centre. The measurement lies more than eleven standard deviations below every computed variant of the prediction of QUMOND and AQUAL,
+and \TemplateTwoSig{} standard deviations below the prediction obtained with the direct two-body solution. The test was fully pre-specified and passed its controls; an independently selected sample gives the same answer.
+\end{enumerate}
+
+\subsection{Limitations}
+
+\textit{The prediction.} The external-field test rules out the anisotropy predicted by QUMOND and AQUAL only to the extent that the prediction is correct. The single-mass field has been obtained with two different decompositions that agree to better than $10^{-4}$;
+the two-body problem has been solved directly for equal masses with the simple interpolating function, while the second interpolating function and unequal masses enter through the approximation with $f_q$ (for a mass ratio of 2:1 the part of the direct solution that is symmetric under exchange of the two stars, computed for separations of 0.5 to 1.2\,$r_M$,
+differs from the equal-mass solution by at most \TwoBodyUnequalR\ per cent in $R$ and \TwoBodyUnequalT\ per cent in $T$); the regime dominated by the external field has been cross-checked with the analytic AQUAL solution. The decision is carried by pairs with $x>1.5$, where all calculations agree.
+Formulations of MOND without an external-field anisotropy in binaries are not constrained.
+
+\textit{The data.} The three samples that show the alignment with the plane are all based on Gaia DR3 (or EDR3) astrometry. The independent selection excludes an artefact of the selection method of the published catalogues, the injection test excludes an orientation dependence of our own selection,
+and the null test with unrelated pairs excludes effects of detection, cross-matching, astrometric solution and quality cuts that act on neighbouring sources irrespective of their physical association (Section~\ref{sec:optical}).
+What cannot be excluded with the same data is a property of the astrometry that affects genuine wide pairs only, for instance an orientation-dependent correlation between the errors of the two components, which would enter the selection by parallax and proper motion.
+Unrelated pairs closer than about $15''$ show an orientation pattern of the Gaia measurement which, between $2''$ and $4''$, has a component along the Galactic plane as large as the alignment of the binaries (Section~\ref{sec:close}).
+It is absent at the separations that carry the alignment of the binaries, and the binaries share none of its properties. It has not been modelled, however, and it shows that an alignment in the Galactic frame is not by itself evidence against an instrumental origin.
+Gaia DR4 will provide a new astrometric solution based on almost twice as many observations (Section~\ref{sec:dr4}).
+
+\textit{Post hoc elements.} The alignment with the plane and its separation range were found after the fact; its formal significance in the discovery sample is therefore not meaningful by itself. The significances of the replication (\QReplSig$\sigma$)
+and of the independent selection (\IndQSig$\sigma$; not statistically independent of the discovery sample) are those of pre-specified tests. All statements about what the effect depends on, and the model with molecular clouds, are exploratory.
+
+\subsection{Origin of the alignment with the plane}
+
+Three classes of explanation can be distinguished.
+
+(a) \textit{Dynamics in the Galactic field.} The Galactic tide and encounters produce an alignment of the observed kind: the correct sign, no preferred direction within the plane, no net sense of rotation, and an onset at the separations at which binaries begin to be affected
+within their lifetime. Its amplitude is one fifth to one quarter of the measured one for the tide and stellar fly-bys and about one half when the stellar density is tripled. Molecular clouds with realistic parameters add little (Section~\ref{sec:clouds}),
+although their passages act on time-scales of Myr, to which binaries closer than about 10\,kAU respond adiabatically, and could thus have provided a natural separation scale. The present models assume a constant environment, a single age range and smooth clouds.
+Whether the remaining gap of a factor of two to four can be closed by a denser environment in the past, by substructure in clouds or by other perturbers has not been demonstrated.
+
+(b) \textit{Formation.} If a few per cent of the widest pairs formed with their major axes in the plane, the alignment would survive to the present (Section~\ref{sec:fossil}). Very wide pairs can form during the dissolution of clusters \citep{Kouwenhoven2010}
+or in their tidal tails, which are stretched within the plane \citep{Penarrubia2021}; the sample may also contain unbound pairs from such structures. The weak decrease of the effect with kinematic age would fit a contribution from formation, but is not significant.
+
+(c) \textit{Selection or measurement.} The independent selection, the injection test and the null results for chance pairs argue against a selection effect. Unrelated pairs with the angular separations of the binaries show no alignment; an effect of the detection and measurement of neighbouring sources is limited to
+\OptBoundPct\ per cent of the signal (Section~\ref{sec:optical}). A remaining measurement effect would have to act on genuine pairs only, at angular separations from $15''$ to several arcminutes, where unrelated pairs show no orientation pattern, and only beyond 10\,kAU.
+
+The alignment with the plane is not evidence for MOND: the preferred direction required by MOND, towards the Galactic centre, is absent, and $Q_{xx}-Q_{yy}$ is compatible with zero in all samples.
+
+\subsection{Relation to previous work}
+
+For the alignment with the plane we are not aware of a previous measurement. The simulations of \citet{Nagpal2026} find the Galactic inclinations of planet-free wide binaries to remain close to isotropic under the Galactic tide and stellar encounters, in line with the weak alignment
+of our models; the measured alignment is small enough (a one per cent effect in position angles) not to conflict with `close to isotropic'.
+
+The result of the external-field test agrees with the studies that find Newtonian gravity preferred from relative velocities \citep{PittordisSutherland2023,Banik2024,Pittordis2025} and from projected orbital momenta \citep{Makarov2025}, and disagrees with the anomalies reported by
+\citet{Chae2023} and \citet{Hernandez2023}, if these are interpreted within QUMOND or AQUAL. It is independent of the main systematic uncertainty of those studies, undetected companions, because it does not use velocities.

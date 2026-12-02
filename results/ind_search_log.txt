@@ -1,0 +1,2 @@
+real search: 339765 candidate pairs (criteria 1-3)   [174 s]
+cross search: 103970 cross pairs (pass 1: 51924, pass 2: 52046)   [330 s]

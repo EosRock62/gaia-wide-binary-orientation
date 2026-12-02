@@ -1,0 +1,128 @@
+
+\subsection{Two bodies}\label{sec:twobody}
+
+The tables of Section~\ref{sec:pointmass} hold for a test particle orbiting a point mass. For two comparable masses QUMOND is not linear in the transition region. In the asymptotic region the field equation is linear;
+there the relative acceleration is exactly that of the potential \eqref{eq:asym} with the total mass, and in the Newtonian region Newtonian gravity applies.
+
+\textit{Approximation used for the pre-specified template.} For equal masses the relative acceleration must be odd under $\bm r\to-\bm r$. The tables $R$ and $T$ are therefore split into parts that are even and odd in $\mu$,
+and the part of the wrong symmetry is multiplied by a factor $f_q$: $f_q=0$ for equal masses, $f_q=1$ for a test particle; in the linear regime $f_q=(M_1-M_2)/(M_1+M_2)$ is exact. Both limiting cases and $f_q=0.25$ were computed (Table~\ref{tab:var}).
+
+\textit{Direct solution.} To remove this approximation we solved the QUMOND equation for two point masses in the external field in three dimensions. With masses $m_1,m_2$ ($m_1+m_2=1$) at $\bm x_1=-m_2 d\,\hat{\bm n}$ and $\bm x_2=m_1 d\,\hat{\bm n}$, where $\hat{\bm n}$ makes the angle $\alpha$ with the field axis,
+the internal potential is decomposed as $\Phi_i=\sum_k\Phi_k^\mathrm{iso}+\Phi_\mathrm{res}$. Here $\bm g_k^\mathrm{iso}=\nu(m_k/r_k^2)\,(-m_k\hat{\bm r}_k/r_k^2)$ is the exact QUMOND field of the isolated mass $k$, and the residual potential obeys
+\begin{equation}\label{eq:qres}
+\nabla^2\Phi_\mathrm{res}=q_\mathrm{res}=-\left[\nu'(y)\,\frac{g_{N,a}\,g_{N,b}\,\partial_a g_{N,b}}{y}-\sum_k\nu'(y_k)\,\frac{2m_k^2}{r_k^5}\right],
+\end{equation}
+where $\bm g_N$ is the total Newtonian field (two masses plus external field), $y=|\bm g_N|$, $y_k=m_k/r_k^2$, $\partial_a g_{N,b}=\sum_k m_k\,(3\,r_{k,a}r_{k,b}/r_k^5-\delta_{ab}/r_k^3)$ its analytic gradient, and we have used $\nabla\cdot[\nu(y)\,\bm g]=\nu'(y)\,g_ag_b\,\partial_ag_b/y$ for a divergence-free field.
+The two terms in brackets diverge as $2/r_k$ at each mass and cancel there; $q_\mathrm{res}$ is finite and smooth at the masses, which makes an expansion about the centre of mass efficient. This decomposition differs from that of Section~\ref{sec:pointmass}, where the full phantom density of a single mass is expanded.
+We expand $q_\mathrm{res}$ in real spherical harmonics (up to $l=96$, depending on the separation), solve for the multipoles of $\Phi_\mathrm{res}$ with the radial Green's function as in \eqref{eq:legendre}, and obtain the relative acceleration
+\begin{equation}
+\bm a_\mathrm{rel}=\bm a_2-\bm a_1=-\left[\nu\!\left(\frac{m_1}{d^2}\right)m_1+\nu\!\left(\frac{m_2}{d^2}\right)m_2\right]\frac{\hat{\bm n}}{d^2}-\nabla\Phi_\mathrm{res}(\bm x_2)+\nabla\Phi_\mathrm{res}(\bm x_1),
+\end{equation}
+which is expressed through $R$ and $T$ as in \eqref{eq:RT}. Three checks validate the solver. For a single mass it reproduces the tables of Section~\ref{sec:pointmass} to within \TwoBodySingleMaxR{} in $R$ and \TwoBodySingleMaxT{} in $T$.
+The total force of the residual field on the two masses, which must vanish by momentum conservation, has a median of \TwoBodyMomMedian{} in units of $GM/d^2$ over the table; it stays below $10^{-3}$ for $d\le2.1\,r_M$ and reaches \TwoBodyMomMax{} between 2.3 and 4\,$r_M$, where the direct solution is joined to the linear result. And for $d\gtrsim4\,r_M$ the direct solution converges to the linear result.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{$R-1$} & \multicolumn{2}{c}{$T$} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+$d/r_M$ & $\alpha$ & direct & approximation & direct & approximation \\
+\midrule
+\tab{tab_twobody.tex}
+\bottomrule
+\end{tabular}
+\caption{Relative acceleration of two equal masses in QUMOND (simple interpolating function): direct two-body solution and the approximation with $f_q=0$. $R-1$ is the radial boost over Newtonian gravity, $T$ the tangential (anisotropic) part, cf.\ \eqref{eq:RT}.}\label{tab:twobody}
+\end{table}
+
+Table~\ref{tab:twobody} shows that the approximation is accurate for $d\gtrsim3\,r_M$ and in the Newtonian regime, but not in between: around $d\approx r_M$ the direct solution has a smaller radial boost and a tangential component that is larger by up to a factor of about two.
+The reason is that the null point of the Newtonian field, around which the single-mass solution is strongly structured, lies at $0.94\,r_M$ from a single mass of unit mass but at $0.66\,r_M$ from each of two half masses.
+For the orbit integrations we therefore also use a table of the direct equal-mass solution ($0.15\le d\le3\,r_M$, joined smoothly to the linear result beyond $4\,r_M$).
+
+\subsection{Orbits and their observation}\label{sec:orbits}
+
+The equation of motion $\ddot{\bm r}=\bm a(\bm r)$ with \eqref{eq:RT} is integrated with the classical fourth-order Runge--Kutta scheme with step $\Delta t=0.02\,r^{3/2}$ (a Newtonian circular orbit corresponds to 314 steps),
+with bilinear interpolation of the tables. For a fixed field axis the energy is conserved to \dEmed{} (median) and \dEnn{} (99 per cent of the orbits) in the runs with the tables of Section~\ref{sec:pointmass};
+for the table of the direct two-body solution, which contains accelerations only, this check is not available.
+
+\textit{Initial conditions.} Orbit size $a$ uniform in $\ln a$; a parameter $e$ with density $\propto e^{\alpha_e}$ up to $e\le0.98$ ($\alpha_e=1$: thermal eccentricity distribution; $\alpha_e=1.3$: superthermal, cf.\ \citealt{Hwang2022});
+start at $r=a$ in a random direction with speed $v=\sqrt{\bar\eta(a)/a}$, where $\bar\eta$ is the boost averaged over all directions, and with the fraction $e$ of the velocity in the radial direction.
+For Newtonian gravity this is exactly an ellipse of semi-major axis $a$ and eccentricity $e$.
+
+\textit{Sampling.} After a burn-in time of 16 to 24 orbits, drawn at random, 16 epochs at intervals of 2.5 orbits are stored per orbit; the random burn-in time ensures that the phases are uniformly distributed over the ensemble.
+Each stored separation vector is `observed' from several random lines of sight $\n$: projected separation $s$, direction $\s$, and $X$ from \eqref{eq:X} with the field axis as $\e$.
+Runs with a co-rotating field axis (Galactic orbital period 220\,Myr) store positions in the co-rotating frame. All runs and their parameters are listed in Appendix~\ref{sec:runs}.
+
+\subsection{Result: the template}\label{sec:template}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}cccrr@{}}
+\toprule
+$s/r_M$ & median $\tilde v$, Newton & median $\tilde v$, MOND & $\langle X_x\rangle\times10^3$, MOND & slope $b$, MOND \\
+\midrule
+\tab{tab_orbits.tex}
+\bottomrule
+\end{tabular}
+\caption{Orbit statistics for Newtonian gravity (run \texttt{A\_newton}) and MOND (run \texttt{A\_simple\_fq0}), \num{150000} orbits each. $b$ is the slope of $\ln\tilde v$ against $X_x$.}\label{tab:orbits}
+\end{table}
+
+Table~\ref{tab:orbits} shows three things. The Newtonian calculation returns the known median $\tilde v=\vtNewton$ and no alignment. In MOND the mean velocity above $r_M$ rises by the factor \vtRatio, as in the literature \citep{BanikZhao2018}.
+And the separation vectors align with the direction of the Galactic centre, $\langle X_x\rangle\approx0.016$ for $s>2.5\,r_M$; by \eqref{eq:eps} this corresponds to a spatial amplitude $a\approx0.25$, i.e.\ a quarter more pairs per solid angle along the axis than on average.
+The predicted dependence $h(\psi)\propto\sin^4\!\psi$ on the line of sight was confirmed with the simulations.
+
+The template $\varepsilon_0(x)$ for the test, fixed in the analysis plan, is the mean of three calculations (equal masses, test particle, co-rotating field axis; each with the simple interpolating function, thermal eccentricities, $\gamma=1$ and the approximation with $f_q$), set to zero below $x=0.6$ (Table~\ref{tab:template}, Fig.~\ref{fig:template}).
+For the axes $y$ and $z$ MOND predicts $-\varepsilon_0/2$ each. In the notation of Section~\ref{sec:Q}: $Q_{xx}=a/6=2.5\,\varepsilon_0$, $Q_{yy}=Q_{zz}=-1.25\,\varepsilon_0$;
+with the reference value $\varepsilon_0=0.016$ this gives $Q_{xx}=+0.040$ and $Q_{xx}-Q_{yy}=+0.060$.
+
+\begin{table}[htbp]
+\begin{minipage}[t]{0.24\textwidth}
+\centering\small
+\begin{tabular}{@{}cc@{}}
+\toprule
+$x=s/r_M$ & $\varepsilon_0$ \\
+\midrule
+0.10--0.60 & 0 \\
+\tab{tab_template.tex}
+\bottomrule
+\end{tabular}
+\caption{Template.}\label{tab:template}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.73\textwidth}
+\centering\small\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Interpolating function and variant & $\gamma=1$ & $\gamma=1.8$ & $\gamma=2.5$ \\
+\midrule
+\tab{tab_variants.tex}
+\bottomrule
+\end{tabular}
+\caption{Amplitude $A$ that the estimator \eqref{eq:A} would return for each computed variant on the data sample (template: 1). $\gamma$: exponent of the distribution of orbit sizes, $\dd N/\dd a\propto a^{-\gamma}$.}\label{tab:var}
+\end{minipage}
+\end{table}
+
+The variants give amplitudes between \VarMin{} and \VarMax{} (Table~\ref{tab:var}); for the steep separation distribution of the data sample the right-hand columns are the relevant ones. The run with the direct two-body solution gives \VarDirectFlat{} for $\gamma=1$ and \VarDirect{} for $\gamma=2.5$, close to the upper end of the range:
+its tangential field component is larger in the transition region (Table~\ref{tab:twobody}), where many pairs of the sample lie. The pre-specified template is therefore conservative.
+The Newtonian control calculation gives \VarNewtonMin{} to \VarNewtonMax, which is a measure of the statistical noise of the template.
+The analysis plan quoted the range `1.0 to 1.7' and called the template the smallest variant; this was imprecise, the template being the mean of three variants. For the decision rule ($A<0.5$) the difference is immaterial.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig_template.pdf}
+\caption{Predicted alignment with the direction of the Galactic centre as a function of separation: the computed MOND variants ($\gamma=1$), including the direct two-body solution, the pre-specified template and the Newtonian control calculation.}\label{fig:template}
+\end{figure}
+
+\subsection{Independent cross-check with AQUAL}\label{sec:aqual}
+
+The second MOND field theory, AQUAL \citep{BekensteinMilgrom1984}, has a closed-form solution in the regime dominated by the external field. With $\mu_e=g_e/(1+g_e)=\AqMue$ and $L_e=1/(1+g_e)=\AqLe$ (simple function),
+\begin{equation}
+\Phi=-\frac{GM}{\mu_e\sqrt{1+L_e}}\;\frac{1}{\sqrt{x'^2/(1+L_e)+y'^2+z'^2}}\qquad(x'\text{ along the external field}),
+\end{equation}
+which is deeper along the field axis than perpendicular to it by the factor $\sqrt{1+L_e}=\AqDepth$. With this potential, a separately written integrator and a separate force formula (\num{60000} orbits each) we obtain
+$\langle X_x\rangle=\AqX$ (Newton: \AqNewtonX), median $\tilde v=\AqV$ against \AqNewtonV{} (factor \AqRatio) and $b=\AqB$. This agrees with the QUMOND calculation ($\varepsilon_0\approx0.015$ to $0.016$), although theory, potential and program differ.
+
+\subsection{Dry runs of the analysis}\label{sec:mock}
+
+Before the real data were analysed the complete analysis chain was tested on mock skies: simulated separation vectors are placed at random sky positions, converted into pairs of coordinates and analysed like real data.
+This gives the amplitudes $(A_x,A_y,A_z)=(\SelfM)$ for the MOND run, $(\SelfB)$ for the run with co-rotating axis and $(\SelfN)$ for Newtonian gravity; the free quadrupole fit returns $Q_{xx}=\SelfQxx$, $Q_{yy}=\SelfQyy$ for MOND (expected $+0.040$ and $-0.020$).
+A mock catalogue in the format of the real data with a steeper separation distribution (\FakeMN{} pairs in the main sample) gives $A_x=\FakeMx$ for MOND and $A_x=\FakeNx$ for Newtonian gravity.

@@ -1,0 +1,22 @@
+Wide pairs x 1.5-8: Q_zz = -0.0114 ± 0.0022 (N=72151)
+(1) jackknife over 48 regions: Q_zz between -0.0124 and -0.0108; jackknife error 0.0023 (formal 0.0022)
+    largest influence: region at (l,b)=(68,0) with 2393 pairs; without it Q_zz = -0.0124
+    l 0-90    : N= 17550  Q_zz = -0.0127 ± 0.0057
+    l 90-180  : N= 18086  Q_zz = -0.0113 ± 0.0056
+    l 180-270 : N= 17890  Q_zz = -0.0083 ± 0.0055
+    l 270-360 : N= 18625  Q_zz = -0.0070 ± 0.0055
+(2) alignment of the separation vector relative to ...
+   wide pairs x 1.5-8
+    proper motion (heliocentric)                         N= 72151  <cos 2psi> = +0.0043 ± 0.0026
+    motion relative to the local standard of rest        N= 72151  <cos 2psi> = +0.0037 ± 0.0026
+    Galactic north direction on the sky (for comparison) N= 72151  <cos 2psi> = -0.0136 ± 0.0026
+   wide pairs x 2.5-8
+    proper motion (heliocentric)                         N= 27748  <cos 2psi> = +0.0033 ± 0.0042
+    motion relative to the local standard of rest        N= 27748  <cos 2psi> = +0.0108 ± 0.0042
+    Galactic north direction on the sky (for comparison) N= 27748  <cos 2psi> = -0.0191 ± 0.0042
+   close pairs x 0.1-0.6 (control)
+    proper motion (heliocentric)                         N= 76609  <cos 2psi> = -0.0020 ± 0.0026
+    motion relative to the local standard of rest        N= 76609  <cos 2psi> = -0.0027 ± 0.0026
+    Galactic north direction on the sky (for comparison) N= 76609  <cos 2psi> = +0.0042 ± 0.0026
+    |b|<45, proper motion rather parallel to the plane (|cos|<0.5): N= 28407  Q_zz = -0.0105 ± 0.0033
+    |b|<45, proper motion rather perpendicular to the plane (|cos|>=0.5): N= 29712  Q_zz = -0.0112 ± 0.0032

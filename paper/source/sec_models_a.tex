@@ -1,0 +1,67 @@
+\section{Dynamical models for the alignment with the plane}\label{sec:models}
+
+\subsection{Galactic tidal field}
+
+In the centre-of-mass frame of a binary on a circular orbit about the Galactic centre, with axes of fixed orientation in space, the separation vector $\bm r$ experiences the tidal acceleration
+\begin{equation}\label{eq:tide}
+\bm a_\mathrm{tide}=\Omega^2\left[(\bm r\cdot\hat{\bm g})\,\hat{\bm g}-(\bm r\cdot\hat{\bm t})\,\hat{\bm t}\right]-\nu_z^2\,(\bm r\cdot\zh)\,\zh,\qquad \hat{\bm t}=\zh\times\hat{\bm g},
+\end{equation}
+where $\hat{\bm g}(t)$ is the direction of the Galactic centre, which revolves with $\Omega$. Equation~\eqref{eq:tide} is the tidal tensor $-\nabla\nabla\Phi$ of the potential $\Phi=v_c^2\ln R+\tfrac12\nu_z^2z^2$ (flat rotation curve):
+stretching $+\Omega^2$ radially, compression $-\Omega^2$ along the direction of rotation and compression $-\nu_z^2$ perpendicular to the plane. We use an orbital period $2\pi/\Omega=220$\,Myr and a vertical oscillation period $2\pi/\nu_z=84$\,Myr;
+by $\nu_z^2=4\pi G\rho$ the latter corresponds to a mass density of $0.10\,\Msun\,\mathrm{pc}^{-3}$ \citep[cf.][]{McKee2015}.
+
+\subsection{Fly-bys of field stars}
+
+Each fly-by is treated as the straight path of a star of mass $m_p$ with velocity $\bm V$ (impulse approximation; e.g.\ \citealt{JiangTremaine2010}). A star that the perturber passes at the vector distance $\bm b_i$ (from the star to the closest point of the path) receives the velocity kick
+\begin{equation}
+\Delta\bm v_i=\frac{2Gm_p}{V}\,\frac{\bm b_i}{|\bm b_i|^2},
+\end{equation}
+and the relative velocity of the binary changes by $\Delta\bm v_2-\Delta\bm v_1$; the kick is computed for both stars individually, so that close and distant fly-bys are both treated correctly.
+Parameters (fixed in advance in the supplementary plan): number density $n=0.1\,\mathrm{pc^{-3}}$, $m_p=0.5\,\Msun$; relative velocities normally distributed with dispersions $(49.5,\ 31.1,\ 24.0)$\,km\,s$^{-1}$ towards the Galactic centre, along rotation and perpendicular to the plane,
+i.e.\ $\sqrt2$ times the local velocity ellipsoid (35, 22, 17)\,km\,s$^{-1}$; the directions of arrival are thus themselves concentrated towards the plane. Fly-bys are drawn at the rate $n\,\pi b_\mathrm{max}^2\,\langle V\rangle$
+(velocities flux-weighted, mean relative velocity \VrelMean\,km\,s$^{-1}$), with the impact parameter uniform in area out to $b_\mathrm{max}=4r$, at least 0.3 and at most 2\,pc.
+In 5\,Gyr this draws a median of \KicksStd{} fly-bys per binary, \KicksStdBound{} for the binaries that remain bound to the end; most are distant and correspondingly weak. Units for $M=1.2\,\Msun$: $r_M=0.03733$\,pc, $v_M=0.3718$\,km\,s$^{-1}$, $t_M=\num{98170}$\,yr.
+
+\subsection{Calculation and pre-specified rule}
+
+\NStdPairs{} binaries with orbit sizes of 1.2 to 12\,$r_M$ (uniform in the logarithm), superthermal eccentricities and random, isotropic orientations are integrated for 5\,Gyr and `observed' at 40 epochs between 2 and 5\,Gyr.
+Bound pairs (negative energy) are analysed; after 5\,Gyr \FracStdBound\ per cent of the binaries have neither escaped nor collided. Errors are obtained by bootstrap resampling of whole orbits.
+Selecting instead, as an observer would, all pairs with $\tilde v<2.5$, bound or not, gives the same result within the errors.
+The rule from the supplementary plan was: the finding counts as \emph{explained} if in the ranges $x=2.5$ to 4 and 4 to 8 the calculation lies within 2 standard deviations (measurement and calculation combined) of the measurement.
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{$Q_{zz}$ for $x=s/r_M$ in the range} & \\
+\cmidrule(lr){2-5}
+ & 1.5--2.5 & 2.5--4 & 4--8 & 2.5--8 & dist. \\
+\midrule
+\tab{tab_model.tex}
+\bottomrule
+\end{tabular}
+\caption{Measured and computed alignment with the plane. `Both runs' denotes two runs that differ only in the seed of the random-number generator, analysed together. `dist.': model minus measurement for $x=2.5$ to 8 in combined standard deviations.
+The models with clouds are described in Section~\ref{sec:clouds}.}\label{tab:model}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig_models.pdf}
+\caption{Comparison of the measurement with the dynamical models of Table~\ref{tab:model}. Where two runs exist, their combination is shown.}\label{fig:model}
+\end{figure}
+
+The standard model yields an alignment of the correct sign and with the correct symmetries (no preferred direction within the plane, $Q_{xx}-Q_{yy}=\ModStdDxy$; no sense of rotation, $d_z=\ModStdDz$), but it is too weak:
+$\QModStd$ against the measured $\QMeasWide$ for $x=2.5$ to 8. The distances are \ModDistA{} (2.5 to 4) and \ModDistB{} (4 to 8) standard deviations, together \ModDistAll.
+\emph{According to the pre-specified rule the finding is not explained by this model.}
+To reduce the statistical error of the calculation we repeated the run with a different seed (not pre-specified). The second run gives $\QModStdB$, and both runs together $\QModStdAB$,
+i.e.\ \ModFraction\ per cent of the measured value, at \ModDistABA{} and \ModDistABB{} standard deviations from the measurement in the two ranges of the rule and \ModDistABAll{} for 2.5 to 8. The conclusion is unchanged.
+
+With tides only, without fly-bys, the result is similar ($\QModTide$). This fits the theory: tides alone do not produce an alignment from an isotropic, thermal distribution;
+only deviations from it lead to a weak preferred orientation \citep{Hamilton2022}. An independent simulation with a time-dependent Galactic tide and diffusive stellar kicks likewise finds the Galactic inclinations of wide binaries to
+remain close to isotropic \citep{Nagpal2026}. A smaller, earlier tidal run (\NTideSmallPairs{} binaries, thermal eccentricities, analysed between 1 and 2\,Gyr) gives $\QModTideSmall$ in the same range
+and $\QModTideSmallMid$ for $x=1.5$ to 2.5; this is \TideSmallZeroSig{} standard deviations from zero and \TideSmallMidSig{} from the value of the larger run, i.e.\ within the scatter. For very wide pairs ($x=8$ to 20), which hardly occur in the catalogue, the tidal run gives \TideWideQ.
+
+\textit{Sensitivity.} With threefold perturber density \FracThreeBound\ per cent of the binaries survive, and the alignment grows to $\QModThree$, \ModThreeDist{} standard deviations from the measurement.
+The number of fly-bys drawn rises faster than the density (median \KicksThree{} per binary, \KicksThreeBound{} for the bound ones), because $b_\mathrm{max}$ grows with separation and the binaries become wider under the stronger perturbation
+(median separation of the bound binaries \SepBoundThree{} instead of \SepBoundStd\,$r_M$).
+Encounters can thus produce the observed kind of alignment; in the standard model their effect is insufficient.

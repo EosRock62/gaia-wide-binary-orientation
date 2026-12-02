@@ -1,0 +1,2 @@
+T_newton: 1027.8 s; tide_r=8.157e-06, tide_z=5.595e-05; status ok/collision/escaped: [10362, 101, 1537]
+T_newton_big: 7079.1 s; tide_r=8.157e-06, tide_z=5.595e-05; status ok/collision/escaped: [29262, 603, 6135]

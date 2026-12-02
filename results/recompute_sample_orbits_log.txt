@@ -1,0 +1,19 @@
+recomputing the first 120 orbits of every run; comparison with the stored orbit points (stored in single precision)
+A_newton          :  120 of 120 orbits agree (largest deviation 5.3e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [1 s]  -> OK
+A_simple_fq0      :  120 of 120 orbits agree (largest deviation 5.3e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [1 s]  -> OK
+A_simple_fq1      :  120 of 120 orbits agree (largest deviation 5.3e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [1 s]  -> OK
+A_mls_fq0         :  120 of 120 orbits agree (largest deviation 5.2e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [1 s]  -> OK
+A_simple_fq0_e13  :  120 of 120 orbits agree (largest deviation 5.6e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [1 s]  -> OK
+A_simple_fq025    :  120 of 120 orbits agree (largest deviation 5.5e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [1 s]  -> OK
+A_simple_2b       :  120 of 120 orbits agree (largest deviation 5.5e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [1 s]  -> OK
+B_simple_fq0      :  120 of 120 orbits agree (largest deviation 5.5e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [16 s]  -> OK
+T_newton          :  120 of 120 orbits agree (largest deviation 5.6e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [17 s]  -> OK
+T_newton_big      :  120 of 120 orbits agree (largest deviation 5.3e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [20 s]  -> OK
+E_main            :  120 of 120 orbits agree (largest deviation 5.4e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [17 s]  -> OK
+E_main_b          :  120 of 120 orbits agree (largest deviation 5.8e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [13 s]  -> OK
+E_dens3           :  120 of 120 orbits agree (largest deviation 5.6e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [22 s]  -> OK
+F_fossil          :  120 of 120 orbits agree (largest deviation 5.5e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [17 s]  -> OK
+G_main            :  120 of 120 orbits agree (largest deviation 5.8e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [22 s]  -> OK
+G_main_b          :  120 of 120 orbits agree (largest deviation 5.9e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [20 s]  -> OK
+G_up              :  120 of 120 orbits agree (largest deviation 5.7e-08); initial values a, e equal: True; number of samples equal: True; final state equal: True   [20 s]  -> OK
+TOTAL: all runs agree

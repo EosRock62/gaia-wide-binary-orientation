@@ -1,0 +1,4 @@
+Amplitude relative to the prediction of the direct two-body solution (A = 1: prediction, A = 0: Newton)
+  A_simple_2b|beta=0.0        : A_x = +0.132 ± 0.049  ->  17.6 sigma below the prediction;  A_y = +0.120 ± 0.053, A_z = -0.192 ± 0.044
+  A_simple_2b|beta=0.8        : A_x = +0.097 ± 0.036  ->  24.8 sigma below the prediction;  A_y = +0.088 ± 0.039, A_z = -0.142 ± 0.033
+  A_simple_2b|beta=1.5        : A_x = +0.080 ± 0.030  ->  30.9 sigma below the prediction;  A_y = +0.072 ± 0.032, A_z = -0.116 ± 0.027

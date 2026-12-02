@@ -1,0 +1,2 @@
+E_main_ab: E_main + E_main_b -> 40000 binaries; status ok/collision/escaped: [25087, 1686, 13227]
+G_main_ab: G_main + G_main_b -> 40000 binaries; status ok/collision/escaped: [23022, 1641, 15337]

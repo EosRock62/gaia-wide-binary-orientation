@@ -1,0 +1,129 @@
+\section{Null test with unrelated pairs of stars}\label{sec:optical}
+
+The injection test of Section~\ref{sec:independent} shows that the selection applied to the star table does not create an alignment. It works at the level of the catalogue: the synthetic companions did not pass through the detection, the cross-matching, the astrometric solution
+and the quality cuts of Gaia. An orientation-dependent loss of neighbouring sources in these steps would not be seen by it. These steps act on sources irrespective of whether two neighbouring sources are gravitationally bound.
+Pairs of unrelated stars that happen to lie close together on the sky (optical pairs) pass through exactly the same steps, at the true stellar density and with the true scanning pattern. If the alignment of the wide binaries were produced there,
+optical pairs of the same angular separation, brightness and sky distribution would show it as well. Sample, statistic and decision rule of this test were fixed before the orientation of any optical pair was evaluated; only pair counts had been inspected.
+The plan and its checksum are part of the supplementary package.
+
+\subsection{Optical pairs}
+
+Two stars of the star table of Section~\ref{sec:independent} form an optical pair if their angular separation is $2''\le\theta<240''$ and if they are unrelated, i.e.\ if at least one of the following conditions holds ($\varpi_\mathrm{max}$: the larger of the two parallaxes):
+\begin{enumerate}
+\item the distances differ by more than 5\,pc at four standard deviations, $|\varpi_1-\varpi_2|\ge4\,(\sigma_1^2+\sigma_2^2)^{1/2}+5\,\mathrm{pc}\times\varpi_\mathrm{max}^2/1000$ (parallaxes in mas);
+\item the tangential velocities differ by more than 10\,km\,s$^{-1}$ at four standard deviations, $|\Delta\bm\mu|\ge(10\,\mathrm{km\,s^{-1}}/4.74047)\,\varpi_\mathrm{max}+4\,(\sigma_{\mu1}^2+\sigma_{\mu2}^2)^{1/2}$, with the proper motions compared as in criterion~3 of Section~\ref{sec:independent}.
+\end{enumerate}
+Neither condition depends on the position angle. They exclude bound pairs, members of the same cluster or moving group, and chance pairs of similar distance and velocity. Every unordered pair is counted once, and the brighter star is called the primary.
+The star table contains \OptNAll{} optical pairs, of which \OptNEight{} have $\theta\ge8''$, the range of the test; the upper limit of $240''$ includes \OptBinFrac\ per cent of the binaries with 10 to 80\,kAU.
+The range from $2''$ to $8''$ lies below the limit of the binary sample and is evaluated for information only.
+
+Two samples are used. \textit{T2} consists of all optical pairs. \textit{T1} consists of the \OptNToneAll{} optical pairs whose primary is the primary of one of the \IndNMain{} binaries; these pairs sample the very positions, primaries and stellar densities of the binary sample.
+
+\subsection{Estimator and decision rule}
+
+The estimator is the quadrupole fit of Section~\ref{sec:Q}, evaluated from normal equations that are accumulated in cells while the pairs are found. Optical pairs differ from the binaries in their distribution over angular separation, magnitude and latitude.
+They are therefore weighted such that their distribution over the cells equals that of the binaries: a pair in cell $k$ receives the weight $w_k=f_k/N_k$, where $f_k$ is the fraction of the binaries and $N_k$ the number of optical pairs in the cell.
+With $F_k$ and $\bm r_k$ the matrix and the right-hand side of the unweighted fit in cell $k$, the estimate and its covariance are
+\[
+\bm q=A^{-1}\sum_k w_k\bm r_k,\qquad A=\sum_k w_kF_k,\qquad \mathrm{Cov}(\bm q)=\tfrac12\,A^{-1}\Big(\sum_k w_k^2F_k\Big)A^{-1}.
+\]
+For T2 the cells are defined by the angular separation (ten bins between $8''$ and $240''$), the $G$ magnitude of the fainter star (five bins), the latitude $|b|$ of the primary (four bins) and the $G$ magnitude of the primary (four bins);
+for T1, where position and primary are matched by construction, by the angular separation and the magnitude of the fainter star. In addition to the formal error a jackknife error over 48 sky regions is computed; the larger of the two is quoted throughout this section.
+
+Primary quantity and rule: let $q_\mathrm{opt}\pm\sigma_\mathrm{opt}$ be $Q_{zz}$ of T2 with weights matched to the binaries with 10 to 80\,kAU. The reference is one fifth of the alignment of the binaries, 0.0021.
+Outcome~A (no alignment of unrelated pairs) requires $|q_\mathrm{opt}|+2\sigma_\mathrm{opt}\le0.0021$; outcome~B (alignment of unrelated pairs present) requires $|q_\mathrm{opt}|-2\sigma_\mathrm{opt}>0.0021$; otherwise the test is undecided.
+T1 serves as a consistency test.
+
+\subsection{Validation before the measurement}
+
+Four conditions were laid down in the plan. (i) For \OptCheckPrim{} test primaries, including the regions of both Galactic poles, the meridian $l=0$ and the Galactic equator, the grid search returns exactly the optical pairs found by a direct search over the complete star table (\OptCheckPairs{} pairs).
+(ii) The accumulated normal equations reproduce the fit of Section~\ref{sec:Q} for the \IndNMain{} binaries to rounding error. (iii) A synthetic sky of \OptSynStars{} stars at uniformly distributed random positions, with parallaxes, proper motions and magnitudes drawn from the star table,
+gives $Q_{zz}=\OptSynQ$ for \OptSynPairs{} optical pairs ($\chi^2=\OptSynChi$ for the five components). (iv) When \OptInjPairs{} pairs with an alignment corresponding to $Q_{zz}=\OptInjTrue$ are injected into this synthetic sky, the expected value for the mixture is $Q_{zz}=\OptInjExp$
+and the measured one $\OptInjMeas$ ($\chi^2=\OptInjChi$ against the expectation). All four conditions are met.
+
+\subsection{Result}
+
+The primary quantity is
+\[
+q_\mathrm{opt}=\OptQ\qquad(\OptN\text{ optical pairs with }8''\le\theta<240''),
+\]
+with a formal error of \OptFormal{} and a jackknife error of \OptJack; the weights reduce the effective number of pairs to \OptNeff. Hence $|q_\mathrm{opt}|+2\sigma_\mathrm{opt}=\OptBound$. \emph{Outcome~A is met:} unrelated pairs with the angular separations, magnitudes and latitudes of the binaries show no alignment with the Galactic plane.
+An effect that acts on pairs of sources irrespective of their physical association accounts for less than \OptBoundPct\ per cent of the alignment of the binaries.
+
+T1 gives $Q_{zz}=\OptTone$ for the optical pairs around the primaries of the binaries. It is compatible with zero (\OptToneZero{} standard deviations) and lies \OptToneRef{} of its standard deviations from the value of the binaries
+(\OptToneRefComb{} if the error of the binaries is included). Its precision is limited by the number of binaries; taken alone it bounds an effect of this kind to \OptToneBoundPct\ per cent of the alignment.
+
+Table~\ref{tab:optical} and Fig.~\ref{fig:optical} show the dependence on angular separation. Further quantities named in the plan: $Q_{zz}=\OptQCtrl$ for T2 with weights matched to the binaries with 2 to 10\,kAU, and $\OptQUnw$ for T2 without weights.
+The component that carries the MOND signature is $Q_{xx}-Q_{yy}=\OptDxy$ for T2 and $\OptDxyCtrl$ with the weights of the closer binaries, against a predicted $+0.060$: the external-field test is not affected either. In the \OptBinCount{} bins of angular separation, latitude, magnitude of either star and Galactic hemisphere the largest deviation of $Q_{zz}$ from zero is \OptBinMaxSig{} standard deviations.
+The component of the quadrupole along the ecliptic pole is $\OptEcl$ for T2 (\OptEclSig{} standard deviations). Like the values of $Q_{zz}$ in the widest bins of Table~\ref{tab:optical}, it is of order $10^{-4}$, the level at which the structure of the stellar surface density can enter; such an effect increases with angular separation and concerns unrelated pairs only.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+$\theta$ ($''$) & optical pairs & binaries & $Q_{zz}\times10^3$ & $Q_\mathrm{ecl}\times10^3$ \\
+\midrule
+\tab{tab_optical.tex}
+\bottomrule
+\end{tabular}
+\caption{Orientation quadrupole of unrelated pairs of stars in units of $10^{-3}$: component along the Galactic pole, $Q_{zz}$, and along the ecliptic pole, $Q_\mathrm{ecl}$. First two rows: below the limit of the binary sample, without weights.
+Other rows: weights matched to the binaries with 10 to 80\,kAU, of which the third column gives the number in the range. Bold: the pre-specified primary quantity. For comparison, the binaries have $Q_{zz}\times10^3=\OptRefK$.}\label{tab:optical}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.97\textwidth]{figures/fig_optical.pdf}
+\caption{Null test with unrelated pairs of stars. Left: quadrupole component along the Galactic pole ($Q_{zz}$, circles) and along the ecliptic pole (squares) as a function of angular separation; the grey band is the alignment of the binaries with 10 to 80\,kAU.
+Below the limit of the binary sample an orientation pattern of the measurement appears (Section~\ref{sec:close}). Right: $Q_{zz}$ for the separations of the binary sample on an enlarged scale; the band marks one fifth of the alignment of the binaries.}\label{fig:optical}
+\end{figure}
+
+\subsection{Close pairs: an orientation pattern of the measurement}\label{sec:close}
+
+Below the limit of the binary sample the optical pairs are not isotropic: $Q_{zz}=\OptBelowAQ$ between $2''$ and $4''$ (\OptNBelowA{} pairs) and $\OptBelowBQ$ between $4''$ and $8''$ (\OptNBelowB{} pairs; Table~\ref{tab:optical}).
+The analyses of this subsection were made after the measurement and are exploratory. They use the optical pairs with $\theta<15''$ one by one and, for the scan directions of Gaia, the strength $s$ and the axis $\varphi_\mathrm{scan}$ of the second harmonic of the distribution of scan directions over a source
+(columns \texttt{scan\_direction\_strength\_k2} and \texttt{scan\_direction\_mean\_k2} of the Gaia DR3 source table), taken from the nearest of \OptScanRef{} reference stars (a random \OptScanPct\ per cent of the sources selected for the star table, as far as these statistics are given). Table~\ref{tab:close} collects the results.
+
+\textit{The pattern is tied to the scan directions.} With the one-parameter model $\E[e^{2i\varphi}]=c\,s\,e^{2i\varphi_\mathrm{scan}}$ for the position angle $\varphi$, the separation vectors of the closest optical pairs are aligned with the local scan axis: $c=\CloseAScan$ (\CloseAScanSig{} standard deviations) between $2''$ and $4''$
+and $\CloseBScan$ between $4''$ and $8''$. At low ecliptic latitude the scan directions of Gaia fall into two groups, on either side of the ecliptic meridian and up to $45^\circ$ from it (the angle between the spin axis of the satellite and the direction to the Sun). For the pairs at $|\beta|<20^\circ$ the position angles $\psi$ relative to the meridian are concentrated towards these two groups:
+the fourth harmonic is $\langle\cos4\psi\rangle=\CloseAFour$ (\CloseAFourSig{} standard deviations; \CloseAFourN{} pairs with $2''$ to $4''$). A physical alignment of this size has no measurable fourth harmonic.
+Described by a single tensor, the \OptNClose{} pairs with $2''$ to $8''$ have their largest eigenvalue \OptAxisEcl$^\circ$ from the ecliptic pole (68 per cent interval \OptAxisEclLo$^\circ$ to \OptAxisEclHi$^\circ$), with a component along that pole of $\OptBelowAEcl$ and $\OptBelowBEcl$ in the two bins.
+A dependence of the separation directions of close Gaia pairs on the scanning pattern is known below about $2''$ \citep{Hwang2022}, and the apparent sense of rotation of close pairs noted in Section~\ref{sec:spin} is a related effect.
+With the cuts of our star table the pattern is strong between $2''$ and $4''$ and weak beyond.
+
+\textit{It has a component along the Galactic plane.} Fitted alone, an alignment with the plane, $Q=Q_g\,\mathrm{diag}(-\tfrac12,-\tfrac12,1)$, has the amplitude $Q_g=\CloseAGal$ between $2''$ and $4''$, as large as that of the binaries.
+It is concentrated towards the inner Galaxy ($|l|<45^\circ$: $\CloseAInner$; elsewhere: $\CloseAElse$) and on pairs of a bright and a much fainter star ($\Delta G\ge3$: $\CloseADGLarge$; $\Delta G<1$: $\CloseADGSmall$).
+Towards the inner Galaxy at $|b|<15^\circ$ the position angles peak between $90^\circ$ and $105^\circ$ from Galactic north (\ClosePeakPlane\ per cent above a uniform distribution, with a statistical error of \ClosePeakErr\ per cent) and, more weakly, between $15^\circ$ and $30^\circ$ (\ClosePeakOther\ per cent).
+The mean axis of the scan directions in that region lies \OptScanInnerAxis$^\circ$ from Galactic north, along the ecliptic meridian; the two groups of scan directions on either side of it reach to about $10^\circ$ and $100^\circ$, and the second nearly coincides with the direction of the plane.
+A term linear in the published scan statistics does not remove the component ($Q_g=\CloseAGalJoint$ when $c$ is fitted jointly). Those statistics count the transits per direction; they do not describe the effect of a transit on a neighbouring source, and we have not modelled the pattern further.
+Its fourth harmonic and its dependence on separation, direction and magnitude difference identify it as an effect of the measurement. Why the scan direction along the plane dominates is not established here.
+
+\textit{Range.} Towards the inner Galaxy the component along the plane is still present between $8''$ and $11''$ ($Q_g=\PlaneInnerA$) and between $11''$ and $15''$ ($\PlaneInnerB$), and absent beyond ($\PlaneInnerC$ between $15''$ and $21''$, $\PlaneInnerD$ from $30''$ to $240''$).
+Elsewhere it is absent from $4''$ on ($\PlaneElseB$ between $4''$ and $8''$). The bins from $8''$ to $15''$ are part of the pre-specified test, in which they carry the weight of the \OptBinClosePct\ per cent of the binaries with $\theta<15''$.
+
+\textit{The binaries show none of these properties} (Table~\ref{tab:close}): no alignment with the scan axis ($c=\CloseBinScan$), no fourth harmonic ($\CloseBinFour$), the same amplitude towards the inner Galaxy and elsewhere ($\CloseBinInner$ and $\CloseBinElse$), and no concentration on large magnitude differences.
+The \CloseBinFifteenN{} binaries with $\theta\ge15''$, a range in which unrelated pairs show no trace of the pattern, give $Q_g=\CloseBinFifteenGal$, and the \CloseBinThirtyN{} binaries with $\theta\ge30''$ give $\CloseBinThirtyGal$ (observed values).
+The quadrupole tensor of the binaries has no component along the ecliptic pole ($\OptBinEcl$), and the axis of its smallest eigenvalue lies \OptBinAxisGal$^\circ$ from the Galactic pole (\OptBinAxisGalLo$^\circ$ to \OptBinAxisGalHi$^\circ$). Described by a single amplitude, a pure alignment with the Galactic plane leaves $\chi^2=\OptPatPlaneChi$
+for four degrees of freedom, whereas the tensor of the optical pairs with $2''$ to $8''$ leaves $\chi^2=\OptPatScanChi$ (no quadrupole: \OptPatZeroChi).
+
+\begin{table}[htbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{5}{c}{$Q_g\times10^3$} \\
+\cmidrule(l){5-9}
+Sample & pairs & $c\times10^3$ & $\langle\cos4\psi\rangle\times10^3$ & all & $|l|<45^\circ$ & elsewhere & $\Delta G<1$ & $\Delta G\ge3$ \\
+\midrule
+\tab{tab_optical_close.tex}
+\bottomrule
+\end{tabular}
+\caption{Exploratory comparison of close optical pairs (unrelated stars) and binaries, in units of $10^{-3}$. $c$: alignment with the local scan axis of Gaia; $\langle\cos4\psi\rangle$: fourth harmonic of the position angles relative to the ecliptic meridian for $|\beta|<20^\circ$;
+$Q_g$: alignment with the Galactic plane fitted alone, for all pairs, by direction and by magnitude difference of the two stars. Binaries: observed values, not corrected for chance alignments.}\label{tab:close}
+\end{table}
+
+The Gaia measurement can thus align close pairs with the Galactic plane, and the argument that an effect of the scanning pattern would follow the ecliptic or the equatorial frame (Section~\ref{sec:sys}) is not sufficient by itself.
+What excludes such an effect for the binaries is the direct comparison: unrelated pairs with the separations, magnitudes and latitudes of the binaries are not aligned, and the alignment of the binaries is undiminished at separations at which unrelated pairs show no pattern at all.
+
+\subsection{Scope}
+
+The test addresses effects that act on pairs of sources irrespective of their physical association: detection, cross-matching, astrometric solution, quality cuts, and the anisotropy of the stellar surface density.
+It does not address the selection of bound pairs by parallax and proper motion, which is covered by the injection test and by the comparison of two selection methods, and it says nothing about the physical origin of the alignment.

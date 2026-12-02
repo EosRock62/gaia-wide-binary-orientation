@@ -1,0 +1,7 @@
+seam l=0, b=+20                            stars    6940  real pairs: direct     36, grid     36, identical: True   cross pairs: direct      9, grid      9, identical: True
+north polar cap                            stars    3598  real pairs: direct     18, grid     18, identical: True   cross pairs: direct      0, grid      0, identical: True
+south polar cap                            stars    4086  real pairs: direct     17, grid     17, identical: True   cross pairs: direct      0, grid      0, identical: True
+mid latitude                               stars    2437  real pairs: direct     14, grid     14, identical: True   cross pairs: direct      0, grid      0, identical: True
+low latitude                               stars     980  real pairs: direct      6, grid      6, identical: True   cross pairs: direct      2, grid      2, identical: True
+nearby stars, all sky (parallax > 20 mas)  stars   30708  real pairs: direct    334, grid    334, identical: True   cross pairs: direct      0, grid      0, identical: True
+BRUTE-FORCE VALIDATION: PASSED

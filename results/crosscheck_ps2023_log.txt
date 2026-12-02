@@ -1,0 +1,6 @@
+columns used: ['ra_i1', 'ra_i2', 'dec_i1', 'dec_i2', 'rp_AU', 'Dvp_kms', 'distance_i1', 'distance_i2', 'VcNrp_MassEDR3_kms']
+pairs: 73087  separation 10-50 kAU: 6159  of which vtilde<2.5: 4323
+  TEST 10-50 kAU, vtilde<2.5                : N=  4323  Q_zz = -0.0109 ± 0.0109   Q_xx-Q_yy = +0.0049 ± 0.0161
+  10-50 kAU, no velocity cut                : N=  6159  Q_zz = -0.0134 ± 0.0090   Q_xx-Q_yy = -0.0073 ± 0.0136
+  10-50 kAU, vtilde<1.5                     : N=  3687  Q_zz = -0.0096 ± 0.0118   Q_xx-Q_yy = +0.0052 ± 0.0174
+  control 2-8 kAU, vtilde<2.5, theta>=8     : N= 13692  Q_zz = +0.0016 ± 0.0062   Q_xx-Q_yy = -0.0110 ± 0.0089

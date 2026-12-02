@@ -1,0 +1,18 @@
+== T_newton: status ok/collision/escaped = [10362, 101, 1537]
+  x bin      N(samples)    Q_xx-Q_yy   Q_zz     (formal errors underestimated: samples of one orbit are correlated)
+   0.6- 1.0    153537   -0.0034    -0.0057   (± 0.0016 formal)
+   1.0- 1.5    191261   +0.0054    -0.0112   (± 0.0015 formal)
+   1.5- 2.5    261588   +0.0006    -0.0102   (± 0.0013 formal)
+   2.5- 4.0    236743   -0.0053    -0.0041   (± 0.0013 formal)
+   4.0- 8.0    329153   -0.0038    -0.0017   (± 0.0011 formal)
+   2.5- 8.0    565896   -0.0044    -0.0027   (± 0.0009 formal)
+   8.0-20.0    322066   +0.0150    -0.0358   (± 0.0011 formal)
+== T_newton_big: status ok/collision/escaped = [29262, 603, 6135]
+  x bin      N(samples)    Q_xx-Q_yy   Q_zz     (formal errors underestimated: samples of one orbit are correlated)
+   0.6- 1.0    236770   -0.0021    -0.0001   (± 0.0013 formal)
+   1.0- 1.5    375223   -0.0019    -0.0001   (± 0.0011 formal)
+   1.5- 2.5    779624   -0.0005    -0.0010   (± 0.0007 formal)
+   2.5- 4.0    807099   -0.0027    -0.0016   (± 0.0007 formal)
+   4.0- 8.0   1140255   +0.0023    -0.0053   (± 0.0006 formal)
+   2.5- 8.0   1947354   +0.0002    -0.0038   (± 0.0005 formal)
+   8.0-20.0   1070410   +0.0143    -0.0304   (± 0.0006 formal)

@@ -1,0 +1,11 @@
+rows: 1730237  missing columns: []
+pairs beyond 1 kpc with R<0.1 and angular separation >= 8": 47509
+MAIN TEST  s = 10-80 kAU, d > 1 kpc: N = 43561   Q_zz = -0.0102 ± 0.0027   (-3.8 sigma from 0; +0.1 sigma from the discovery value -0.0105)   Q_xx-Q_yy = +0.0019 ± 0.0066
+control    s = 8-10 kAU: N = 3801   Q_zz = -0.0185 ± 0.0088
+   s 10-20 kAU: N =  30060   Q_zz = -0.0089 ± 0.0032
+   s 20-40 kAU: N =  11844   Q_zz = -0.0116 ± 0.0053
+   s 40-80 kAU: N =   1657   Q_zz = -0.0305 ± 0.0153
+   d 1000-1500 pc: N =  31492   Q_zz = -0.0105 ± 0.0031
+   d 1500-2500 pc: N =  11501   Q_zz = -0.0097 ± 0.0052
+   d 2500-5000 pc: N =    568   Q_zz = -0.0025 ± 0.0249
+cross-check within 1 kpc (same stars as the discovery): N = 92861   Q_zz = -0.0098 ± 0.0019

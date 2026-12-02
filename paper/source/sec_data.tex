@@ -1,0 +1,72 @@
+\section{Data and samples}\label{sec:data}
+
+\subsection{Catalogues}
+
+Table~\ref{tab:data} lists the catalogues and tables on which the analysis is based. All of them are public.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}p{3.0cm}p{7.6cm}rp{2.4cm}@{}}
+\toprule
+Short name & Source & Rows & Use \\
+\midrule
+Discovery catalogue & \citet{ElBadry2021}, Gaia EDR3, stars within about 1\,kpc; Zenodo record 4435257, file \file{all_columns_catalog.fits.gz} & \NCat & MOND test, discovery \\
+Chance pairs & same source, file \file{all_columns_catalog_shift.fits.gz}: search with artificially displaced positions, contains chance alignments only & \NShift & control \\
+5\,kpc catalogue & \citet{Shariat2026}, Gaia DR3; Zenodo record 17957444, file \file{wide_binaries_5kpc_clean.fits.gz}; same search method, out to 5\,kpc & \NShariat & replication \\
+PS23 catalogue & \citet{PittordisSutherland2023}, Gaia EDR3, within 300\,pc; Zenodo record 7629240; different search method & \NPS & cross-check \\
+Gaia DR3 source table & \citet{GaiaDR3}; ESA Gaia archive, $\varpi>1$\,mas, $\varpi/\sigma_\varpi>5$, $G<19$ & \IndNDownload & independent selection (Section~\ref{sec:independent}) \\
+Mass table & \citet{PecautMamajek2013}, version 2022.04.16 & -- & masses \\
+\bottomrule
+\end{tabular}
+\caption{Data used. The MD5 checksums of the downloaded catalogue files agree with those given at Zenodo (file \file{data/SOURCES.md} of the supplementary package).}\label{tab:data}
+\end{table}
+
+\subsection{Derived quantities}
+
+For each pair with stars 1 and 2 we compute from the catalogue values the weighted parallax $\bar\varpi$ and the distance $d$,
+the projected separation $s$ from the angular separation $\theta$, the absolute magnitudes $M_{G,i}$, the MOND radius $r_M$ and the scaled separation $x$:
+\begin{align}
+\bar\varpi &= \frac{\varpi_1/\sigma_1^2+\varpi_2/\sigma_2^2}{1/\sigma_1^2+1/\sigma_2^2}, & d&=\frac{1000\,\mathrm{pc}}{\bar\varpi/\mathrm{mas}},\\
+s &= \theta\, d,\\
+M_{G,i} &= G_i+5\log_{10}(\bar\varpi/\mathrm{mas})-10,\\
+r_M &= \sqrt{GM/a_0}=7029\,\mathrm{AU}\,\sqrt{M/\Msun}, & x&=\frac{s}{r_M},
+\end{align}
+with $a_0=1.2\times10^{-10}\,\mathrm{m\,s^{-2}}$ and the total mass $M=M_1+M_2$. The individual masses follow from $M_{G,i}$ by linear interpolation in the main-sequence table
+(\MassNodes{} nodes). Stars with $M_G>3.25\,(G_\mathrm{BP}-G_\mathrm{RP})+9.625$ are treated as white dwarfs and assigned $0.6\,\Msun$.
+For the pairs with $R<0.1$ the median total mass is \MedianMass\,$\Msun$ and the median MOND radius is \MedianRM\,kAU.
+The separation computed in this way agrees with the catalogue column to a median ratio of \SepRatio; the rotation matrix from equatorial to Galactic coordinates deviates from the catalogue values by at most
+\MatrixDev\,arcsec.
+
+For the velocity tests the proper motions of both stars are formed as vectors in space,
+$\bm\mu_i=\mu_{\alpha*,i}\,\e_{\alpha,i}+\mu_{\delta,i}\,\e_{\delta,i}$ with the local unit vectors at the position of each star, and then subtracted.
+This avoids a spurious effect from the different orientation of the coordinate axes at the two positions. The relative velocity is
+$\bm v=4.74047\,\mathrm{km\,s^{-1}}\,\Delta\bm\mu\,[\mathrm{mas\,yr^{-1}}]/\bar\varpi\,[\mathrm{mas}]$; its components along and perpendicular to the separation vector are $v_\parallel$ and $v_\perp$.
+The scaled velocity is $\tilde v=|\bm v|/\sqrt{GM/s}$.
+
+\subsection{Samples}\label{sec:samples}
+
+\begin{itemize}
+\item \textit{Main sample S1 (MOND test, pre-specified):} chance-alignment probability from the catalogue $R<0.1$; angular separation $\theta\ge 8''$; $0.1\le x<8$.
+These are \NSone{} pairs, of which \NSoneWide{} have $x\ge 1$. The cut at $8''$ excludes the range in which Gaia resolves close pairs in an orientation-dependent way
+(control C2b in Section~\ref{sec:controls}; cf.\ \citealt{Hwang2022}, who found the separation directions of Gaia pairs to be non-uniform below about $2''$).
+\item \textit{Discovery sample (post hoc):} discovery catalogue, $R<0.1$, $\theta\ge 8''$, $10\le s<80$\,kAU: \NDisc{} pairs.
+\item \textit{Replication sample (pre-specified):} 5\,kpc catalogue, distance $d>1$\,kpc, $R<0.1$, $\theta\ge 8''$, $10\le s<80$\,kAU: \NRepl{} pairs.
+No star of this sample belongs to the discovery sample (\OverlapStars{} common stars). In the complete discovery catalogue with all \NCat{} candidate pairs,
+\OverlapStarsAll{} of these pairs occur with one of their stars, none as a pair; removing them changes nothing ($Q_{zz}=\QReplNoOv$).
+\item \textit{Chance pairs:} in the catalogue of chance pairs the stored coordinates are the unshifted ones. The shift (0.5$^\circ$ in right ascension, divided by $\cos\delta$) was reconstructed from the stored
+pair distance; this succeeds for \ShiftRecon\ per cent of the pairs, and only these are used.
+\item \textit{Independent sample:} pairs selected directly from the Gaia DR3 source table with a different procedure (Section~\ref{sec:independent}).
+\end{itemize}
+
+\subsection{Pre-specification and blinding}\label{sec:prespec}
+
+We distinguish throughout between tests whose sample, statistic and decision rule were written down before the relevant data were inspected, and post hoc (exploratory) analyses.
+Pre-specified are: the MOND test (Section~\ref{sec:mondtest}; plan of 22 November 2026), the tests of the sense of rotation and of the orbital planes and the rule for the comparison with the
+dynamical model (Sections~\ref{sec:spin} and \ref{sec:models}; supplementary plan), the replication of the alignment with the plane beyond 1\,kpc (Section~\ref{sec:repl}; replication plan, written before the
+5\,kpc catalogue was opened), the cross-check with the PS23 catalogue, the test on the independently selected sample (Section~\ref{sec:independent}; plan of 23 November 2026), and the null test with unrelated pairs of stars (Section~\ref{sec:optical}; plan of 23 November 2026).
+Post hoc are: the discovery of the alignment with the plane itself, all splits into sub-samples, and the search for dependences.
+
+The preparation script computes all quantities and prints sample sizes only. The expected error of the amplitude ($\sigma_A=0.061$) was computed from the sky positions alone and is stated in the plan.
+Only the test script, whose checksum is recorded with the plan, evaluates orientations. The plan documents and their SHA-256 checksums are part of the supplementary package (Appendix~\ref{sec:sha}).
+The plans were not deposited with an external registry; the pre-specification therefore rests on the documented sequence of files. For the forthcoming Gaia DR4 the analysis is fixed publicly in
+Section~\ref{sec:dr4}.

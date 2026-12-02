@@ -1,0 +1,1 @@
+B_simple_fq0: 5566.8 s; status ok/collision/escaped: [11806, 192, 2]

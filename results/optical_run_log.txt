@@ -1,0 +1,9 @@
+star table: 46695676 stars; optical pairs: 2" <= theta < 240", unrelated by parallax (4 sigma, 5 pc) or proper motion (4 sigma, 10 km/s)
+T1: primaries of the 10-80 kAU binaries as centres: centres 96191, optical pairs 1444777   [1 s]
+   by angular separation (2, 4, 8, 11, 15, 21, 30, 42, 60, 85, 120, 170, 240"): 278 1213 1401 2640 5479 11622 21735 46235 90627 180458 363449 719640
+T1: primaries of the 2-10 kAU binaries as centres: centres 130633, optical pairs 1854831   [0 s]
+   by angular separation (2, 4, 8, 11, 15, 21, 30, 42, 60, 85, 120, 170, 240"): 324 1538 1888 3385 6799 14585 27858 58920 116795 230496 467348 924895
+T2: all stars as centres: centres 46695676, optical pairs 463648644   [65 s]
+   by angular separation (2, 4, 8, 11, 15, 21, 30, 42, 60, 85, 120, 170, 240"): 95761 387407 460055 838781 1739736 3698494 6961988 14788649 29193944 57776680 116723802 230983347
+binaries in the cells (8" <= theta < 240"): 94620 of 96191 (10-80 kAU), 130606 of 130633 (2-10 kAU)
+written: optical_acc.npz

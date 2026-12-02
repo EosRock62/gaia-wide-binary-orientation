@@ -1,0 +1,3 @@
+random angles                         : A_x = +0.010 ± 0.058 (scatter), A_y = +0.007, A_z = -0.013
+injected MOND alignment (A=1)         : A_x = +1.013 ± 0.053 (scatter), A_y = -0.389, A_z = -0.558
+injected A=0.5                        : A_x = +0.508 ± 0.049 (scatter), A_y = -0.222, A_z = -0.260

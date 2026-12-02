@@ -1,0 +1,7 @@
+pairs: 1817594
+fraction with |v_perp|/error >= 2 (all): 0.30986567957420635
+  x 0.1-0.6: N=76609, fraction S/N>=2: 0.53, S/N>=3: 0.41; median error of v_perp = 0.112 km/s; with radial velocity: 1.00
+  x 0.6-1.5: N=144981, fraction S/N>=2: 0.26, S/N>=3: 0.14; median error of v_perp = 0.301 km/s; with radial velocity: 1.00
+  x 1.5-2.5: N=44403, fraction S/N>=2: 0.19, S/N>=3: 0.09; median error of v_perp = 0.288 km/s; with radial velocity: 1.00
+  x 2.5-8.0: N=27748, fraction S/N>=2: 0.16, S/N>=3: 0.07; median error of v_perp = 0.191 km/s; with radial velocity: 1.00
+check of the modulus: median |vvec| / vp(first preparation) = 0.9999996280198655

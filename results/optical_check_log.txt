@@ -1,0 +1,11 @@
+1. grid search against a direct search over the complete star table
+   direct search finished   [19 s]
+   random                 primaries  30   optical pairs: direct    241, grid    241, identical: True
+   south Galactic pole    primaries  15   optical pairs: direct     45, grid     45, identical: True
+   north Galactic pole    primaries  15   optical pairs: direct     49, grid     49, identical: True
+   meridian l = 0         primaries  20   optical pairs: direct    325, grid    325, identical: True
+   Galactic equator       primaries  20   optical pairs: direct    277, grid    277, identical: True
+   total: 100 primaries, 937 pairs
+2. accumulated normal equations against quad_fit (binaries of the independent selection, 10-80 kAU)
+   pairs 96191; Q_zz quad_fit -0.009967, accumulator -0.009967; largest difference of a component 3.0e-16; largest relative difference of the covariance 3.0e-14; identical: True
+CHECK: PASSED

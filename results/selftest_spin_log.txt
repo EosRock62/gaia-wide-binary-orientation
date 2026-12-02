@@ -1,0 +1,3 @@
+all angular momenta towards the north Galactic pole: d_z = +2.992 (expected +3.0), d_x = -0.005, d_y = -0.008
+random angular momenta: d_z = +0.0011 ± 0.0077
+no relative motion, 80 km/s systemic motion: median |v_perp| = 0.01106 km/s, median |v_par| = 0.02824 km/s (perspective effect only along the separation vector)

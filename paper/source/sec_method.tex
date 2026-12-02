@@ -1,0 +1,173 @@
+\section{Orientation statistics}\label{sec:method}
+
+\subsection{Notation}
+
+We use Galactic Cartesian axes: $\bm{\hat x}$ towards the Galactic centre $(l,b)=(0,0)$, $\bm{\hat y}$ in the direction of Galactic rotation
+$(90^\circ,0)$, and $\zh$ towards the north Galactic pole. With $\n_1,\n_2$ the unit vectors towards the two stars of a pair we define
+\begin{equation}
+\n=\frac{\n_1+\n_2}{|\n_1+\n_2|},\qquad \bm\Delta=\n_2-\n_1,\qquad \s=\frac{\bm\Delta}{|\bm\Delta|},\qquad \theta=|\bm\Delta| .
+\end{equation}
+Since $|\n_1|=|\n_2|=1$, $\bm\Delta\cdot\n=0$ holds exactly: $\s$ lies in the plane of the sky at $\n$ and points from star~1 to star~2.
+$|\bm\Delta|=2\sin(\theta_\mathrm{true}/2)$ differs from the true angular separation by less than $10^{-6}$ for the angles that occur.
+Only the axis of $\s$ matters; the order of the stars is irrelevant.
+In the plane of the sky we use the unit vectors towards Galactic east and north,
+\begin{equation}
+\e_E=\frac{\zh\times\n}{|\zh\times\n|}=(-\sin l,\ \cos l,\ 0),\qquad \e_N=\n\times\e_E=(-\sin b\cos l,\ -\sin b\sin l,\ \cos b),
+\end{equation}
+and the Galactic position angle $\varphi_g$ of the separation vector, $\s=\cos\varphi_g\,\e_N+\sin\varphi_g\,\e_E$.
+
+\subsection{The statistic \texorpdfstring{$X$}{X}}
+
+\begin{minipage}[t]{0.60\textwidth}
+For a fixed axis $\e$ (unit vector) the statistic of a pair is
+\begin{equation}\label{eq:X}
+X_e=(\s\cdot\e)^2-\frac{1-(\n\cdot\e)^2}{2}.
+\end{equation}
+Let $\psi$ be the angle between the line of sight and the axis, $\cos\psi=\n\cdot\e$, and $\varphi$ the angle on the sky between the separation
+vector and the axis projected onto the sky, $\e_\perp=\e-(\n\cdot\e)\,\n$ (Fig.~\ref{fig:sketch}).
+\begin{prop}\label{prop:X}
+$X_e=\tfrac12\sin^2\!\psi\,\cos 2\varphi$. If the position angles at a given sky position are uniformly distributed, then
+\[
+\E[X_e]=0,\qquad \Var[X_e]=\tfrac18\sin^4\!\psi
+\]
+at that position.
+\end{prop}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\textwidth}
+\vspace{0pt}\centering
+\includegraphics[width=\textwidth]{figures/fig_sketch.pdf}
+\captionof{figure}{Geometry of the statistic $X_e$ in the plane of the sky.}\label{fig:sketch}
+\end{minipage}
+
+\begin{proof}
+$\s$ is perpendicular to $\n$, hence $\s\cdot\e=\s\cdot\e_\perp=|\e_\perp|\cos\varphi=\sin\psi\cos\varphi$. Inserting into \eqref{eq:X} gives
+$X_e=\sin^2\!\psi\cos^2\!\varphi-\tfrac12\sin^2\!\psi=\tfrac12\sin^2\!\psi\,(2\cos^2\!\varphi-1)$. For uniform $\varphi$, $\E[\cos2\varphi]=0$ and $\E[\cos^2 2\varphi]=\tfrac12$.
+\end{proof}
+
+The expectation vanishes at every sky position separately. The distribution of the sample over the sky, which is strongly non-uniform for Gaia,
+therefore cannot produce a spurious signal. A spurious signal can only arise if the position angles themselves are non-uniform at a given
+position, for instance through the scanning direction of Gaia for close pairs; this is addressed by the control tests.
+
+\subsection{From a spatial anisotropy to position angles}
+
+The physics determines the distribution of the three-dimensional separation direction $\rh$; observed is its projection.
+
+\begin{prop}\label{prop:proj}
+Let the spatial directions be distributed with the density
+\begin{equation}\label{eq:f}
+f(\rh)=\frac{1}{4\pi}\left(1+\rh^{\mathsf T}\!A\,\rh\right),\qquad A \text{ symmetric and traceless},
+\end{equation}
+independently of the separation $r$, and let the separations follow $\dd N/\dd r\propto r^{-\gamma}$. Consider a sample of fixed projected separation observed along $\n$.
+With a right-handed basis $(\bm u_1,\bm u_2)$ of the plane of the sky and the position angle $\varphi$ measured from $\bm u_1$, the distribution of position angles is, to first order in $A$,
+\begin{equation}\label{eq:pphi}
+p(\varphi)=\frac{1}{2\pi}\left[1+\frac{\rho}{2}\,(A_{11}-A_{22})\cos2\varphi+\rho\,A_{12}\sin2\varphi\right],\qquad \rho=\frac{\gamma+1}{\gamma+2},
+\end{equation}
+with $A_{jk}=\bm u_j^{\mathsf T}A\,\bm u_k$. For $\gamma=1$ (equal numbers per logarithmic interval of separation, \"Opik's law), $\rho=\tfrac23$ and \eqref{eq:pphi} is exact.
+\end{prop}
+
+\begin{proof}
+Let $\alpha$ be the angle between $\rh$ and the line of sight, $\rh=\cos\alpha\,\n+\sin\alpha\,(\cos\varphi\,\bm u_1+\sin\varphi\,\bm u_2)$, and $s=r\sin\alpha$.
+At fixed $s$ the density of $\alpha$ is proportional to the solid-angle element $\sin\alpha$, to the separation density at $r=s/\sin\alpha$ and to the Jacobian $|\partial r/\partial s|=1/\sin\alpha$:
+$w(\alpha)\propto \sin\alpha\,(s/\sin\alpha)^{-\gamma}/\sin\alpha\propto\sin^{\gamma}\!\alpha$. Furthermore
+\[
+\rh^{\mathsf T}\!A\,\rh=\cos^2\!\alpha\,A_{nn}+\sin^2\!\alpha\left(A_{11}\cos^2\!\varphi+A_{22}\sin^2\!\varphi+A_{12}\sin2\varphi\right)+\sin2\alpha\,(\dots),
+\]
+where the last term drops out on integration over $\alpha\in[0,\pi]$ because $w$ is symmetric about $\pi/2$. With $I_k=\int_0^\pi\sin^k\!\alpha\,\dd\alpha$ one has $I_{\gamma+2}/I_\gamma=(\gamma+1)/(\gamma+2)=\rho$.
+Using $A_{nn}=-(A_{11}+A_{22})$ and $A_{11}\cos^2\!\varphi+A_{22}\sin^2\!\varphi=\tfrac12(A_{11}+A_{22})+\tfrac12(A_{11}-A_{22})\cos2\varphi$,
+\[
+\int w\,(1+\rh^{\mathsf T}\!A\,\rh)\,\dd\alpha=I_\gamma\left[1+\left(1-\tfrac32\rho\right)A_{nn}+\tfrac{\rho}{2}(A_{11}-A_{22})\cos2\varphi+\rho A_{12}\sin2\varphi\right].
+\]
+Normalisation yields \eqref{eq:pphi} up to the factor $1/[1+(1-\tfrac32\rho)A_{nn}]$, which deviates from unity at first order in $A$ and equals unity exactly for $\rho=\tfrac23$.
+\end{proof}
+
+\begin{cor}[Axial symmetry]\label{cor:axis}
+For $f(\rh)=\frac{1}{4\pi}\,[1+a\,P_2(\rh\cdot\e)]$ with $P_2(\mu)=\tfrac12(3\mu^2-1)$ one has $A=\tfrac32 a\,(\e\e^{\mathsf T}-\tfrac13\mathbf{1})$. With $\gamma=1$ and $\varphi$ measured from the projected axis,
+\begin{equation}\label{eq:axis}
+p(\varphi)=\frac{1}{2\pi}\left[1+\frac a2\sin^2\!\psi\,\cos2\varphi\right],\quad \E[\cos2\varphi]=\frac a4\sin^2\!\psi,\quad \E[X_e]=\frac a8\sin^4\!\psi .
+\end{equation}
+Averaged over a uniformly covered sky, $\langle\sin^4\!\psi\rangle=\tfrac{8}{15}$, so that
+\begin{equation}\label{eq:eps}
+\varepsilon:=\langle X_e\rangle=\frac{a}{15},\qquad \E[X_e\,|\,\n]=\varepsilon\,h(\psi),\quad h(\psi)=\tfrac{15}{8}\sin^4\!\psi .
+\end{equation}
+\end{cor}
+\begin{proof}
+In the basis with $\bm u_1=\e_\perp/\sin\psi$ one finds $A_{11}=\tfrac32a(\sin^2\!\psi-\tfrac13)$, $A_{22}=-\tfrac12a$, $A_{12}=0$, hence $A_{11}-A_{22}=\tfrac32a\sin^2\!\psi$; with $\rho=\tfrac23$ this gives \eqref{eq:axis},
+and Proposition~\ref{prop:X} gives the expectation of $X_e$. Finally $\langle\sin^4\!\psi\rangle=\tfrac12\int_0^\pi\sin^5\!\psi\,\dd\psi=\tfrac{8}{15}$.
+\end{proof}
+
+The assumption $\gamma=1$ only affects the conversion between the observed quantity and the spatial strength $a$; the tests themselves use the observed quantities.
+In the samples used here the number of pairs falls more steeply beyond $10^4$\,AU ($\gamma\approx2.5$ to 3, cf.\ Table~\ref{tab:sep}); then $\rho\approx0.78$ to $0.80$ instead of $0.67$, and for a
+given measurement the spatial strength is smaller by about one sixth.
+
+\subsection{The quadrupole tensor \texorpdfstring{$Q$}{Q}}\label{sec:Q}
+
+Without prescribing an axis, the distribution of position angles is described by a symmetric traceless tensor $Q$, defined through
+\begin{equation}\label{eq:Qdef}
+\E[\cos2\varphi_g\,|\,\n]=w\left(\e_N^{\mathsf T}Q\,\e_N-\e_E^{\mathsf T}Q\,\e_E\right),\qquad \E[\sin2\varphi_g\,|\,\n]=2w\,\e_N^{\mathsf T}Q\,\e_E ,
+\end{equation}
+where $w$ is a weight per pair (unity, or the template of Section~\ref{sec:template}). By Proposition~\ref{prop:proj} with $\gamma=1$ this corresponds to $Q=A/6$.
+$Q$ has five free components $\bm q=(Q_{xx},Q_{yy},Q_{xy},Q_{xz},Q_{yz})$, with $Q_{zz}=-Q_{xx}-Q_{yy}$. The expectations \eqref{eq:Qdef} are linear in $\bm q$:
+$\E[\cos2\varphi_{g,i}]=\bm m_{1i}\cdot\bm q$, $\E[\sin2\varphi_{g,i}]=\bm m_{2i}\cdot\bm q$. Under isotropy $\cos2\varphi_g$ and $\sin2\varphi_g$ each have variance $\tfrac12$ and are uncorrelated.
+The least-squares estimate and its covariance are therefore
+\begin{equation}\label{eq:Qfit}
+\hat{\bm q}=F^{-1}\sum_i\left(\bm m_{1i}\cos2\varphi_{g,i}+\bm m_{2i}\sin2\varphi_{g,i}\right),\quad F=\sum_i\left(\bm m_{1i}\bm m_{1i}^{\mathsf T}+\bm m_{2i}\bm m_{2i}^{\mathsf T}\right),\quad
+\operatorname{Cov}(\hat{\bm q})=\tfrac12F^{-1}.
+\end{equation}
+The test statistic against isotropy is $\chi^2=\hat{\bm q}^{\mathsf T}\operatorname{Cov}^{-1}\hat{\bm q}$ with five degrees of freedom. Two combinations are reported throughout:
+\begin{itemize}
+\item $Q_{zz}$: negative if the separation vectors avoid the direction perpendicular to the Galactic plane. For a distribution that is rotationally symmetric about $\zh$, \eqref{eq:Qdef} gives
+$\E[\cos2\varphi_g]=\tfrac32\,Q_{zz}\cos^2 b$, and Corollary~\ref{cor:axis} gives $Q_{zz}=a/6$.
+\item $Q_{xx}-Q_{yy}$: positive for an alignment with the direction of the Galactic centre, zero for any distribution that is rotationally symmetric about $\zh$.
+This quantity separates the MOND prediction from an alignment with the plane.
+\end{itemize}
+
+\subsection{Amplitude relative to a prediction}
+
+A prediction supplies, for each class of pairs of scaled separation $x$, the sky-averaged value $\varepsilon_0(x)$ along the axis towards the Galactic centre (Section~\ref{sec:template}).
+The model for the data is $\E[X_i]=A\,\varepsilon_0(x_i)\,h(\psi_i)$ with an amplitude $A$: $A=1$ for the prediction, $A=0$ for Newtonian gravity.
+With the variance $v_i=\tfrac18\sin^4\!\psi_i=h_i/15$ from Proposition~\ref{prop:X} the best linear unbiased estimator is
+\begin{equation}\label{eq:A}
+\hat A=\frac{\sum_i\varepsilon_0(x_i)\,h_i\,X_i/v_i}{\sum_i\varepsilon_0(x_i)^2h_i^2/v_i}=\frac{\sum_i\varepsilon_0(x_i)\,X_i}{\sum_i\varepsilon_0(x_i)^2\,h_i},\qquad
+\sigma_A^2=\frac{\sum_i\varepsilon_0^2\,v_i}{\left(\sum_i\varepsilon_0^2\,h_i\right)^2}=\frac{8/225}{\sum_i\varepsilon_0(x_i)^2\sin^4\!\psi_i}.
+\end{equation}
+The error depends only on sky positions and separations, not on the measured orientations, and can therefore be computed blind. In addition it is estimated by bootstrap resampling (300 realisations).
+
+\subsection{An illustrative quantity}
+
+For a distribution that is rotationally symmetric about $\zh$, \eqref{eq:axis} with $\sin\psi=\cos b$ gives the fraction of pairs whose separation vector on the sky is closer to the direction of the plane
+than to its normal ($\varphi$ between $45^\circ$ and $135^\circ$ from Galactic north):
+\begin{equation}\label{eq:frac}
+P_\parallel(b)=2\int_{\pi/4}^{3\pi/4}p(\varphi)\,\dd\varphi=\frac12-\frac{a}{2\pi}\cos^2 b=\frac12-\frac{3\,Q_{zz}}{\pi}\cos^2 b .
+\end{equation}
+
+\subsection{Sense of rotation and orbital planes}\label{sec:spinformulae}
+
+\textit{Sense of rotation.} The sign $\sigma=\operatorname{sgn}(v_\perp)$ of the line-of-sight component of the orbital angular momentum $\bm L=\bm r\times\bm v$ is observable; with $\hat{\bm t}=\n\times\s$ and $v_\perp=\bm v\cdot\hat{\bm t}$ one has
+$\bm L\cdot\n=s\,v_\perp$, because $\s\times\hat{\bm t}=\n$. If the angular-momentum directions are distributed as $p(\hat{\bm L})=\frac{1}{4\pi}(1+d\,\hat{\bm L}\cdot\e)$, then
+\begin{equation}
+\E[\sigma\,|\,\n]=\frac{1}{4\pi}\int\operatorname{sgn}(\hat{\bm L}\cdot\n)\,d\,(\hat{\bm L}\cdot\e)\,\dd\Omega=\frac d2\,(\n\cdot\e),
+\qquad \hat d=\frac{2\sum_i\sigma_i c_i}{\sum_i c_i^2},\quad \sigma_d=\frac{2}{\sqrt{\sum_ic_i^2}},\quad c_i=\n_i\cdot\e ,
+\end{equation}
+where the integral follows from $\frac{1}{4\pi}\int|\cos\vartheta|\,\dd\Omega=\tfrac12$. $d_z>0$ means that angular momenta point preferentially towards the north Galactic pole. The angular momentum of Galactic rotation points
+towards the south pole, so $d_z>0$ corresponds to orbits revolving against Galactic rotation.
+
+\textit{Orbital planes.} Let $\gamma_v$ be the angle on the sky between the separation vector and the relative motion, $\sin^2\!\gamma_v=v_\perp^2/(v_\perp^2+v_\parallel^2)$. For a circular orbit of inclination $i$ to the plane of the sky the mean over the orbit is
+\begin{equation}
+\langle\sin^2\!\gamma_v\rangle=\frac{2\,|\cos i|}{1+\cos^2 i},
+\end{equation}
+since with $\bm s\propto(\cos\phi,\ \sin\phi\cos i)$ and $\bm v\propto(-\sin\phi,\ \cos\phi\cos i)$ one finds $\sin^2\!\gamma_v=c/[c+\tfrac14(1-c)^2\sin^22\phi]$ with $c=\cos^2 i$, and
+$\frac{1}{2\pi}\int_0^{2\pi}\frac{c\,\dd\phi}{c+k\sin^22\phi}=\sqrt{c/(c+k)}$. Orbits seen face-on have large, orbits seen edge-on small $\sin^2\!\gamma_v$.
+If the orbital planes lie preferentially in the Galactic plane, with normals distributed as $1+\kappa P_2(\hat{\bm L}\cdot\zh)$, then $\sin^2\!\gamma_v$ increases towards the Galactic poles:
+\begin{equation}
+\E[\sin^2\!\gamma_v\,|\,b]=\ln2+\kappa\left(\tfrac32-2\ln2\right)P_2(\sin b)\quad\text{(circular orbits)},\qquad Q_{zz}=-\frac{\kappa}{12}.
+\end{equation}
+The test estimates the slope of $\sin^2\!\gamma_v$ against $P_2(\sin b)$ by linear regression, with the error taken from the residuals. Eccentric orbits and measurement errors reduce the slope.
+
+\subsection{Dependence on separation and mass}\label{sec:regformula}
+
+To examine what the alignment with the plane depends on, we consider $y_i=\cos2\varphi_{g,i}$ for each pair. For a distribution that is rotationally symmetric about $\zh$, $\E[y_i]=\tfrac32\cos^2b_i\;Q_{zz}$. We fit
+\begin{equation}\label{eq:reg}
+Q_{zz}(s,M)=\alpha+\beta\ln\frac{s}{\num{20000}\,\mathrm{AU}}+\kappa_M\ln\frac{M}{1.3\,\Msun}
+\end{equation}
+by least squares (variance of $y_i$ equal to $\tfrac12$). If the alignment depends on the separation only, $\kappa_M=0$; if it depends only on the internal acceleration, i.e.\ on $s/\sqrt M$, then $\kappa_M=-\beta/2$;
+if it depends only on the binding energy per unit mass, i.e.\ on $s/M$, then $\kappa_M=-\beta$.

@@ -1,0 +1,2 @@
+chunks: 192; stars downloaded: 53019526; after RUWE < 1.4 and finite proper motions: 46695676
+star table written: <dir>/table

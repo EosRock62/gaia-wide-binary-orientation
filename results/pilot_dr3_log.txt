@@ -1,0 +1,59 @@
+
+--- MAIN SAMPLE S1 (R<0.1, theta>=8", 0.1<=x<8): N = 293741 ---
+  x bin        N       <X_x> (GC)          <X_y> (rotation)     <X_z> (north pole)  QUMOND expectation <X_x>
+  0.1-0.3    18296  -0.00225 ± 0.00189  -0.00086 ± 0.00187  +0.00310 ± 0.00197    +0.00000
+  0.3-0.6    58313  -0.00066 ± 0.00105  -0.00115 ± 0.00102  +0.00181 ± 0.00115    +0.00000
+  0.6-1.0    85576  +0.00094 ± 0.00086  -0.00013 ± 0.00081  -0.00081 ± 0.00098    +0.00269
+  1.0-1.5    59405  +0.00035 ± 0.00104  +0.00034 ± 0.00097  -0.00070 ± 0.00118    +0.00770
+  1.5-2.5    44403  +0.00118 ± 0.00121  +0.00247 ± 0.00113  -0.00365 ± 0.00134    +0.01271
+  2.5-4.0    18662  +0.00520 ± 0.00189  +0.00313 ± 0.00174  -0.00832 ± 0.00204    +0.01505
+  4.0-8.0     9086  +0.00463 ± 0.00273  +0.00273 ± 0.00252  -0.00735 ± 0.00287    +0.01617
+  Amplitudes (S1; A = 1: QUMOND minimum prediction, A = 0: Newton):
+    axis x (Galactic centre)     : A = +0.185 ± 0.061 (bootstrap ± 0.061)  -> +3.0 sigma from 0, -13.3 sigma from QUMOND
+    axis y (rotation)            : A = +0.193 ± 0.066 (bootstrap ± 0.065)  -> +2.9 sigma from 0, +10.5 sigma from QUMOND
+    axis z (north Galactic pole) : A = -0.290 ± 0.056 (bootstrap ± 0.054)  -> -5.2 sigma from 0, +3.8 sigma from QUMOND
+  Free quadrupole fit (x>=0.6, weight = template): QUMOND expects Q_xx=+0.040, Q_yy=-0.020, others 0
+    Q_xx, Q_yy, Q_xy, Q_xz, Q_yz = +0.0055±0.0025, +0.0062±0.0027, -0.0017±0.0023, -0.0029±0.0020, -0.0033±0.0021
+    eigenvalues [-0.0128  0.0052  0.0076], principal axis (l,b) = (305.9, 2.8), chi2 against isotropy = 32.4 for 5 degrees of freedom
+
+================ CONTROL TESTS ================
+C2 close pairs (x<0.6, theta>=8"): N=76609: -0.00104 ± 0.00091  -0.00108 ± 0.00089  +0.00212 ± 0.00099
+C2b close pairs without angular cut: N=698648: -0.00167 ± 0.00030  +0.00101 ± 0.00028  +0.00066 ± 0.00034
+C3 control with the angular-separation distribution of the signal sample (x<0.6 reweighted, N_eff=2088): -0.01163 ± 0.00482  +0.00828 ± 0.00592  +0.00335 ± 0.00611
+C5 sub-samples (amplitude A_x, axis towards the Galactic centre):
+    R<0.01                 N= 215180  A_x = +0.080 ± 0.084
+    d<500 pc               N= 172252  A_x = +0.136 ± 0.091
+    d<300 pc               N=  80687  A_x = +0.051 ± 0.151
+    d>=500 pc              N= 121489  A_x = +0.225 ± 0.083
+    |b|>=30                N= 108720  A_x = +0.127 ± 0.090
+    |b|<30                 N= 185021  A_x = +0.234 ± 0.084
+    b>0                    N= 142504  A_x = +0.067 ± 0.088
+    b<0                    N= 151237  A_x = +0.296 ± 0.086
+    l<180                  N= 146505  A_x = +0.093 ± 0.087
+    l>=180                 N= 147236  A_x = +0.276 ± 0.087
+    |ecl. latitude|<30     N= 128580  A_x = +0.280 ± 0.118
+    |ecl. latitude|>=30    N= 165161  A_x = +0.149 ± 0.072
+    MS+MS only             N= 284043  A_x = +0.181 ± 0.062
+    Sigma18 < median       N= 146813  A_x = +0.078 ± 0.081
+    total mass < 1.2       N= 134935  A_x = +0.053 ± 0.091
+    total mass >= 1.2      N= 158806  A_x = +0.295 ± 0.083
+    theta >= 20"           N= 103443  A_x = +0.184 ± 0.070
+    no angular cut         N= 940673  A_x = +0.182 ± 0.061
+C4 axis scan (104 independent directions): scatter of the amplitudes = 0.161, min = -0.317, max = +0.222; fraction of axes with a larger amplitude than the GC axis: 0.15
+    axis north celestial pole (equatorial): A = +0.075 ± 0.064
+    axis north ecliptic pole           : A = -0.018 ± 0.065
+C1 chance pairs (shifted catalogue, theta>=8", 0.1<=x<8): N=50233
+    axis x (Galactic centre)     : A = +0.014 ± 0.082
+    axis y (rotation)            : A = +0.098 ± 0.086
+    axis z (north Galactic pole) : A = -0.054 ± 0.059
+    x 0.3-0.6: N=     71 -0.00621 ± 0.02630  -0.03354 ± 0.02800  +0.03975 ± 0.03795
+    x 0.6-1.0: N=    604 -0.00813 ± 0.00949  +0.00270 ± 0.00913  +0.00543 ± 0.01300
+    x 1.0-1.5: N=   1365 +0.00507 ± 0.00638  +0.00134 ± 0.00598  -0.00641 ± 0.00869
+    x 1.5-2.5: N=   3831 -0.00424 ± 0.00377  +0.00628 ± 0.00358  -0.00204 ± 0.00522
+    x 2.5-4.0: N=   8249 +0.00168 ± 0.00256  +0.00219 ± 0.00246  -0.00387 ± 0.00355
+    x 4.0-8.0: N=  36111 +0.00018 ± 0.00123  +0.00043 ± 0.00117  -0.00061 ± 0.00170
+
+================ SECONDARY TEST: VELOCITY ================
+  x 0.1-0.6: N= 27714, median vtilde = 0.604, slope b = +0.011 ± 0.016
+  x 0.6-1.5: N=  9212, median vtilde = 0.649, slope b = -0.038 ± 0.028
+  x 1.5-8.0: N=  3898, median vtilde = 0.666, slope b = -0.033 ± 0.043
